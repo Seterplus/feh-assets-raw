@@ -700,6 +700,22 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nGrants weapon-triangle advantage against\ncolorless foes, and inflicts weapon-triangle\ndisadvantage on colorless foes during combat.\n\nAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts【Atk Shackle】,\n【Res Shackle】, and【Discord】on closest\nfoes and any foe within 2 spaces of those foes\nthrough their next actions.\n\nAs combat begins, deals damage to foe = X%\nof the greater of unit's or foe's Atk (if unit has\nweapon-triangle advantage or if unit's Res >\nfoe's Res, X = 40; otherwise, X = 20; activates\nonly when unit can attack in combat; effects\nthat reduce damage \"during combat\" do not\napply; will not reduce foe's HP below 1).\n\nGrants Atk/Def/Res+16 to unit, unit deals +25\ndamage (excluding area-of-effect Specials),\nand reduces damage from foe's attacks by\n15 during combat (excluding area-of-effect\nSpecials)."
   },
   {
+    "key": "MSID_H_黒白ナグルファル_SKWINFO",
+    "value": "【Atk Shackle】\nMSKW_攻撃の枷_短_Data_v1004c_legend\n【Res Shackle】\nMSKW_魔防の枷_短_Data_v1004c_legend\n【Discord】\nMSKW_不和_短_Data_v1004c_legend"
+  },
+  {
+    "key": "MSKW_攻撃の枷_短_Data_v1004c_legend",
+    "value": "Inflicts penalty on unit's Atk during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSKW_魔防の枷_短_Data_v1004c_legend",
+    "value": "Inflicts penalty on unit's Res during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSKW_不和_短_Data_v1004c_legend",
+    "value": "Inflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5)."
+  },
+  {
     "key": "MSID_H_邪竜ノ波動",
     "value": "$aAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res.\n\nGrants Atk/Def/Res+16 to unit, neutralizes foe's\nbonuses, unit deals +25 damage (excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by 15 (excluding area-of-effect\nSpecials), reduces damage from foe's Specials\nby an additional 15 (excluding area-of-effect\nSpecials), and unit makes a guaranteed\nfollow-up attack during combat.\n\nUnit can use the following【Style】:\n―――――― Howling Beam Style ――――――\nUnit can attack foes within 5 spaces of unit\nand 3 rows or 3 columns centered on unit\nregardless of unit's range. Damage dealt by\nunit's attacks and damage from foe's attacks\nduring that combat are reduced to 0, and foes'\nSavior effects will not trigger. (Røkkr take at\nleast 1 damage.)\n\nAfter combat, deals 20 damage to foe and\nfoes within 2 spaces of that foe and inflicts\n【Deep Wounds】on those foes, and applies\n【Divine Vein (Haze)】on foe's space and on\neach space within 2 spaces of that space\nfor 1 turn.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored,\nfoe can counterattack regardless of unit's\nrange, or foe's Range is the same as the\ndistance between unit and foe.\n\nUnit cannot move or attack structures,\nafter-combat movement effects do not occur,\nunit's area-of-effect Specials cannot be\ntriggered, and remaining movement granted\nfrom Canto is treated as 0. Skill effect's Range\nis treated as 1. This Style can be used only\nonce per turn.\n――――――――――――――――――――――――\n\n【Style】\nChange Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style.\n\n【Deep Wounds】\nUnit's HP cannot be healed through its\nnext action.\n\n【Divine Vein (Haze)】\nApplies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses during combat."
   },
@@ -708,12 +724,48 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res.\n\nGrants Atk/Def/Res+16 to unit, neutralizes foe's\nbonuses, unit deals +25 damage (excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by 15 (excluding area-of-effect\nSpecials), reduces damage from foe's Specials\nby an additional 15 (excluding area-of-effect\nSpecials), and unit makes a guaranteed\nfollow-up attack during combat.\n\nUnit can use the following【Style】:\n―――――― Howling Beam Style ――――――\nUnit can attack foes within 5 spaces of unit\nand 3 rows or 3 columns centered on unit\nregardless of unit's range. Damage dealt by\nunit's attacks and damage from foe's attacks\nduring that combat are reduced to 0, and foes'\nSavior effects will not trigger. (Røkkr take at\nleast 1 damage.)\n\nAfter combat, deals 20 damage to foe and\nfoes within 2 spaces of that foe and inflicts\n【Deep Wounds】on those foes, and applies\n【Divine Vein (Haze)】on foe's space and on\neach space within 2 spaces of that space\nfor 1 turn.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored,\nfoe can counterattack regardless of unit's\nrange, or foe's Range is the same as the\ndistance between unit and foe.\n\nUnit cannot move or attack structures,\nafter-combat movement effects do not occur,\nunit's area-of-effect Specials cannot be\ntriggered, and remaining movement granted\nfrom Canto is treated as 0. Skill effect's Range\nis treated as 1. This Style can be used only\nonce per turn.\n――――――――――――――――――――――――"
   },
   {
+    "key": "MSID_H_邪竜ノ波動_SKWINFO",
+    "value": "【Style】\nMSKW_スタイル_短_Data_v1004c_legend\n【Deep Wounds】\nMSKW_回復不可_Data_v1004c_legend\n【Divine Vein (Haze)】\nMSKW_天脈・瘴気_短_Data_v1004c_legend"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1004c_legend",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style."
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1004c_legend",
+    "value": "Unit's HP cannot be healed through its\nnext action."
+  },
+  {
+    "key": "MSKW_天脈・瘴気_短_Data_v1004c_legend",
+    "value": "Applies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses during combat."
+  },
+  {
     "key": "MSID_H_真鈍色の迷夢",
     "value": "$aGrants Atk/Def/Res+10. When unit is in combat,\nfoes' Savior effects will not trigger.\n\nAt start of player phase or enemy phase,\ngrants【Anathema】and【Creation Pulse】\nto unit and allies within 2 spaces of unit\nfor 1 turn.\n\nGrants bonus to unit's Atk = unit's maximum\nSpecial cooldown count × 3 and reduces\ndamage from foe's attacks by 7 during combat\n(excluding area-of-effect Specials).\n\nIf unit initiates combat, after combat, inflicts\n\"after start-of-turn skills trigger, action ends\nimmediately\" (for foes who have not yet taken\nan action in Summoner Duels, instead of\ninflicting this effect, ends their action\nimmediately),【Gravity】and【Share Spoils+】on\nfoes with the highest Spd within 3 spaces of\ntarget foe (excluding target) through their\nnext actions.\n\n【Anathema】\nInflicts Spd/Def/Res-4 on foes within 3 spaces\nof unit during combat.\n\n【Creation Pulse】\nIf unit's attack can trigger unit's Special, grants\nSpecial cooldown count-X before unit's first\nattack during combat (X = number of Penalty\neffects active on foe, excluding stat penalties;\nmax 2).\n(For 1 turn.)\n\n【Gravity】\nRestricts target's movement to 1 space through\nits next action.\n\n【Share Spoils+】\nInflicts Atk/Spd/Def/Res-5 on unit during\ncombat and neutralizes \"reduces damage\nby X%\" effects from unit's non-Special skills\n(excluding area-of-effect Specials).\n\nOnce per turn for the entire map, if foe\ninitiates combat and if unit is defeated in\ncombat, grants another action to that foe\nafter combat (this effect has priority over\nother similar effects aside from Share Spoils;\nif this status and Share Spoils are both active\nat the same time, they are both treated as\nhaving been triggered; other similar effects\naside from Share Spoils are treated as not\nhaving triggered)."
   },
   {
     "key": "MSID_H_真鈍色の迷夢_NOSKW",
     "value": "$aGrants Atk/Def/Res+10. When unit is in combat,\nfoes' Savior effects will not trigger.\n\nAt start of player phase or enemy phase,\ngrants【Anathema】and【Creation Pulse】\nto unit and allies within 2 spaces of unit\nfor 1 turn.\n\nGrants bonus to unit's Atk = unit's maximum\nSpecial cooldown count × 3 and reduces\ndamage from foe's attacks by 7 during combat\n(excluding area-of-effect Specials).\n\nIf unit initiates combat, after combat, inflicts\n\"after start-of-turn skills trigger, action ends\nimmediately\" (for foes who have not yet taken\nan action in Summoner Duels, instead of\ninflicting this effect, ends their action\nimmediately),【Gravity】and【Share Spoils+】on\nfoes with the highest Spd within 3 spaces of\ntarget foe (excluding target) through their\nnext actions."
+  },
+  {
+    "key": "MSID_H_真鈍色の迷夢_SKWINFO",
+    "value": "【Anathema】\nMSKW_赤の呪い_Data_v1004c_legend\n【Creation Pulse】\nMSKW_開闢の鼓動_補足短_Data_v1004c_legend\n【Gravity】\nMSKW_グラビティ_Data_v1004c_legend\n【Share Spoils+】\nMSKW_戦果移譲・広域_Data_v1004c_legend"
+  },
+  {
+    "key": "MSKW_赤の呪い_Data_v1004c_legend",
+    "value": "Inflicts Spd/Def/Res-4 on foes within 3 spaces\nof unit during combat."
+  },
+  {
+    "key": "MSKW_開闢の鼓動_補足短_Data_v1004c_legend",
+    "value": "If unit's attack can trigger unit's Special, grants\nSpecial cooldown count-X before unit's first\nattack during combat (X = number of Penalty\neffects active on foe, excluding stat penalties;\nmax 2).\n(For 1 turn.)"
+  },
+  {
+    "key": "MSKW_グラビティ_Data_v1004c_legend",
+    "value": "Restricts target's movement to 1 space through\nits next action."
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1004c_legend",
+    "value": "Inflicts Atk/Spd/Def/Res-5 on unit during\ncombat and neutralizes \"reduces damage\nby X%\" effects from unit's non-Special skills\n(excluding area-of-effect Specials).\n\nOnce per turn for the entire map, if foe\ninitiates combat and if unit is defeated in\ncombat, grants another action to that foe\nafter combat (this effect has priority over\nother similar effects aside from Share Spoils;\nif this status and Share Spoils are both active\nat the same time, they are both treated as\nhaving been triggered; other similar effects\naside from Share Spoils are treated as not\nhaving triggered)."
   },
   {
     "key": "MSID_H_攻守魔の竜尾",
@@ -728,12 +780,48 @@
     "value": "$aEnables【Canto (１)】.\n\nFor foes on the map whose Res < unit's Res at\nstart of combat, inflicts Atk/Res-X (max 7)\nduring combat and those foes cannot recover\nHP during or after combat (when an effect\nsuch as【Feud】is triggered for allies,\nexcluding unit, that effect will also neutralize\nthis skill's \"cannot recover HP after combat\"\neffect on their foes; X = number of types of\n【Bonus】effects, excluding stat bonuses, and\n【Penalty】effects, excluding stat penalties,\nactive on player team and enemy team).\n\nInflicts Atk/Res-4 on foe, deals damage = 20%\nof unit's Res (excluding area-of-effect Specials),\nand reduces damage from foe's attacks by 20%\nof unit's Res during combat (excluding\narea-of-effect Specials)."
   },
   {
+    "key": "MSID_H_攻撃魔防の疑惧_SKWINFO",
+    "value": "【Canto (１)】\nMSKW_再移動_１_Data_v1004c_legend\n【Feud】\nMSKW_暗闘_Data_v1004c_legend\n【Bonus】\nMSKW_有利な状態_Data_v1004c_legend\n【Penalty】\nMSKW_不利な状態異常_Data_v1004c_legend"
+  },
+  {
+    "key": "MSKW_再移動_１_Data_v1004c_legend",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move １ space(s).\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
+  },
+  {
+    "key": "MSKW_暗闘_Data_v1004c_legend",
+    "value": "Disables all ally skills (excluding unit's) during\ncombat through unit's next action."
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1004c_legend",
+    "value": "All effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
+  },
+  {
+    "key": "MSKW_不利な状態異常_Data_v1004c_legend",
+    "value": "All effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
+  },
+  {
     "key": "MSID_H_常闇の結界",
     "value": "$aUnit's Savior effects will not trigger.\n\nAt start of player phase or enemy phase, grants\n【Dark Emblem】to allies on the map for 1 turn\nand grants【Imbue】and \"reduces damage from\narea-of-effect Specials by 80% (excluding\nRøkkr area-of-effect Specials)\" to unit and\nallies within 2 spaces of unit for 1 turn.\n\nNeutralizes【Dark Emblem】granted to unit.\n\nGrants bonus to unit's Atk/Def/Res = number of\nallies on the map with【Dark Emblem】active\n× 2, + 5 (max 11), unit deals +7 damage\n(excluding area-of-effect Specials), reduces\ndamage from foe's attacks by 7 (excluding\narea-of-effect Specials), and grants Special\ncooldown count-2 to unit before foe's first\nattack during combat.\n\nIf there is an ally on the map with【Dark Emblem】\nactive and if none of the units on player team\nhave been defeated on the current turn (player\nphase and enemy phase counted separately),\ncalculates damage from foe's attacks at 50%\n(excluding area-of-effect Specials; this\ncalculation stacks with other effects that\ncalculate damage at X% such as Potent\nFollow), and any \"reduces damage by X%\"\neffect that can be triggered a limited number\nof times by unit's equipped Special can be\ntriggered multiple times without limitation\nduring combat (includes effects such as the\n\"once per combat\" from Armored Floe and\n\"twice per combat\" from Armored Ice Cap;\ndoes not include damage reductions for the\n\"first attack,\" etc.; excludes boosted Special\neffects from engaging).\n\n【Dark Emblem】\nGrants Atk/Spd/Def/Res+5 during combat.\n\n【Imbue】\nReduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack).\n\n【Deep Wounds】\nUnit's HP cannot be healed through its\nnext action."
   },
   {
     "key": "MSID_H_常闇の結界_NOSKW",
     "value": "$aUnit's Savior effects will not trigger.\n\nAt start of player phase or enemy phase, grants\n【Dark Emblem】to allies on the map for 1 turn\nand grants【Imbue】and \"reduces damage from\narea-of-effect Specials by 80% (excluding\nRøkkr area-of-effect Specials)\" to unit and\nallies within 2 spaces of unit for 1 turn.\n\nNeutralizes【Dark Emblem】granted to unit.\n\nGrants bonus to unit's Atk/Def/Res = number of\nallies on the map with【Dark Emblem】active\n× 2, + 5 (max 11), unit deals +7 damage\n(excluding area-of-effect Specials), reduces\ndamage from foe's attacks by 7 (excluding\narea-of-effect Specials), and grants Special\ncooldown count-2 to unit before foe's first\nattack during combat.\n\nIf there is an ally on the map with【Dark Emblem】\nactive and if none of the units on player team\nhave been defeated on the current turn (player\nphase and enemy phase counted separately),\ncalculates damage from foe's attacks at 50%\n(excluding area-of-effect Specials; this\ncalculation stacks with other effects that\ncalculate damage at X% such as Potent\nFollow), and any \"reduces damage by X%\"\neffect that can be triggered a limited number\nof times by unit's equipped Special can be\ntriggered multiple times without limitation\nduring combat (includes effects such as the\n\"once per combat\" from Armored Floe and\n\"twice per combat\" from Armored Ice Cap;\ndoes not include damage reductions for the\n\"first attack,\" etc.; excludes boosted Special\neffects from engaging)."
+  },
+  {
+    "key": "MSID_H_常闇の結界_SKWINFO",
+    "value": "【Dark Emblem】\nMSKW_闇の紋章士_Data_v1004c_legend\n【Imbue】\nMSKW_治癒_Data_v1004c_legend"
+  },
+  {
+    "key": "MSKW_治癒_Data_v1004c_legend_SKWINFO",
+    "value": "【Deep Wounds】\nMSKW_回復不可_Data_v1004c_legend"
+  },
+  {
+    "key": "MSKW_闇の紋章士_Data_v1004c_legend",
+    "value": "Grants Atk/Spd/Def/Res+5 during combat."
+  },
+  {
+    "key": "MSKW_治癒_Data_v1004c_legend",
+    "value": "Reduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack)."
   },
   {
     "key": "MID_STAGE_HONOR_L0100",

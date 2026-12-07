@@ -712,12 +712,44 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, restores 40% of unit's or\nally's max HP as their combat begins (triggers\nafter effects that deal damage as combat\nbegins; only highest value applied; does not\nstack), grants Atk/Spd/Def/Res+X (for unit,\nX = 15; for allies, X = 5), reduces the effect of\n【Deep Wounds】by 50%, and neutralizes\neffects that grant \"Special cooldown charge +X\"\nto foe or inflict \"Special cooldown charge -X\" on\nunit or ally during combat.\n\nUnit deals +25 damage (excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by 15 (excluding area-of-effect\nSpecials), and reduces damage from foe's\nSpecials by an additional 15 (excluding\narea-of-effect Specials) during combat.\n\nUnit can use the following【Style】:\n―――――― Binding Blade Style ――――――\nUnit can attack foes 2 spaces away\n(unit cannot attack adjacent foes).\n\nDecreases Spd difference necessary for unit to\nmake a follow-up attack by 10 during combat.\n\nCannot move through spaces within 2 spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill). Unit\nsuffers a counterattack if any of the following\nconditions are met: foe is armored with\nRange = 1, foe can counterattack regardless\nof unit's range, or foe's Range is the same as\nthe distance between unit and foe.\n\nAfter-combat movement effects do not occur.\nSkill effect's Range is treated as 1.\nThis Style can be used only once per turn.\n――――――――――――――――――――――――"
   },
   {
+    "key": "MSID_H_若き獅子の剣_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1005c_legend\n【Deep Wounds】\nMSKW_回復不可_Data_v1005c_legend\n【Style】\nMSKW_スタイル_短_Data_v1005c_legend"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1005c_legend",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)"
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1005c_legend",
+    "value": "Unit's HP cannot be healed through its\nnext action."
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1005c_legend",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style."
+  },
+  {
     "key": "MSID_H_獅子紅蓮焔舞",
     "value": "$aWhen Special triggers, boosts damage by unit's\nSpd.\n\nAt start of player phase or enemy phase, grants\n【Reflex】and \"increases Spd difference necessary\nfor foe to make a follow-up attack by 10 during\ncombat\" to unit and allies within 2 spaces of\nunit for 1 turn.\n\nReduces damage from foe's attacks by\n40% (excluding area-of-effect Specials), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat, and\nalso, if unit's HP > 1 and foe would reduce\nunit's HP to 0, unit survives with 1 HP (once\nper combat; does not stack with other similar\neffects; when this effect triggers, other similar\neffects granted to unit are considered triggered\nand vice-versa).\n\nIf decreasing the Spd difference necessary\nto make a follow-up attack by 10 would allow\nunit to trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\nIf unit initiates combat, applies\n【Divine Vein (Flame)】on 5 spaces in a line\ncentered on foe's space and on the 5 spaces\nbehind those spaces (based on direction unit is\nfacing) for 1 turn after combat (this effect does\nnot trigger if unit has not triggered Special\nand unit is defeated during combat).\n\n【Reflex】\nReduces damage from foe's first attack by 7\nduring combat (\"first attack\" normally means\nonly the first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes) and unit's next attack deals damage =\ntotal damage reduced from foe's first attack\n(by any source, including other skills; resets at\nend of combat). (For 1 turn.)\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack).\n\n【Divine Vein (Flame)】\nApplies the following effects on space: Acts as\ndifficult terrain for foes with Range = 2 (moving\nover this space costs +1 movement; does not\napply to \"cannot be slowed by terrain\" effects;\nmovement cost cannot exceed unit's allowed\nmovement). At start of enemy phase, deals\n7 damage to foe, and also, as combat begins,\ndeals an additional 7 damage to foe (effects\nthat reduce damage \"during combat\" do not\napply; will not reduce foe's HP below 1)."
   },
   {
     "key": "MSID_H_獅子紅蓮焔舞_NOSKW",
     "value": "$aWhen Special triggers, boosts damage by unit's\nSpd.\n\nAt start of player phase or enemy phase, grants\n【Reflex】and \"increases Spd difference necessary\nfor foe to make a follow-up attack by 10 during\ncombat\" to unit and allies within 2 spaces of\nunit for 1 turn.\n\nReduces damage from foe's attacks by\n40% (excluding area-of-effect Specials), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat, and\nalso, if unit's HP > 1 and foe would reduce\nunit's HP to 0, unit survives with 1 HP (once\nper combat; does not stack with other similar\neffects; when this effect triggers, other similar\neffects granted to unit are considered triggered\nand vice-versa).\n\nIf decreasing the Spd difference necessary\nto make a follow-up attack by 10 would allow\nunit to trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\nIf unit initiates combat, applies\n【Divine Vein (Flame)】on 5 spaces in a line\ncentered on foe's space and on the 5 spaces\nbehind those spaces (based on direction unit is\nfacing) for 1 turn after combat (this effect does\nnot trigger if unit has not triggered Special\nand unit is defeated during combat)."
+  },
+  {
+    "key": "MSID_H_獅子紅蓮焔舞_SKWINFO",
+    "value": "【Reflex】\nMSKW_反射_Data_v1005c_legend\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1005c_legend\n【Divine Vein (Flame)】\nMSKW_天脈・炎_補足短_Data_v1005c_legend"
+  },
+  {
+    "key": "MSKW_反射_Data_v1005c_legend",
+    "value": "Reduces damage from foe's first attack by 7\nduring combat (\"first attack\" normally means\nonly the first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes) and unit's next attack deals damage =\ntotal damage reduced from foe's first attack\n(by any source, including other skills; resets at\nend of combat). (For 1 turn.)"
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1005c_legend",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
+  },
+  {
+    "key": "MSKW_天脈・炎_補足短_Data_v1005c_legend",
+    "value": "Applies the following effects on space: Acts as\ndifficult terrain for foes with Range = 2 (moving\nover this space costs +1 movement; does not\napply to \"cannot be slowed by terrain\" effects;\nmovement cost cannot exceed unit's allowed\nmovement). At start of enemy phase, deals\n7 damage to foe, and also, as combat begins,\ndeals an additional 7 damage to foe (effects\nthat reduce damage \"during combat\" do not\napply; will not reduce foe's HP below 1)."
   },
   {
     "key": "MSID_H_超越1",

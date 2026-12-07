@@ -12,6 +12,14 @@
     "value": "$aGrants Atk/Spd/Def/Res+5 to unit and unit\ndeals +10 damage during combat (excluding\narea-of-effect Specials), and if unit initiated\ncombat, enables【Cadenza】against any foe\nwithin X spaces of unit after combat (excluding\nafter【Cadenza】; X = unit's attack range +1;\n【Cadenza】can only be enabled by this effect\nonce per turn for the entire map).\n(For 1 turn.)"
   },
   {
+    "key": "MID_ENHANCE_FORMAL_HELP_119_SKWINFO",
+    "value": "【Cadenza】\nMSKW_再攻撃_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_再攻撃_Data_v1010a_halloween",
+    "value": "After combat initiated by unit (after\npost-combat skills are triggered; before\npost-action skills and Canto are triggered;\nPenalty effects that last through unit's action\nare neutralized), unit can attack foe again\nonce, within a specified distance, regardless\nof unit's Range.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe can\ncounterattack regardless of unit's Range,\nunit's Range = foe's Range, or foe's Range is\nthe same as the distance between unit and\nfoe. Skill effect's Range is determined by\nunit's weapon's Range. Unit's space before\nmovement and unit's remaining movement\nreferenced by the skill remain the same as\nbefore Cadenza. Unit cannot move, use Style,\nor attack structures; unit's area-of-effect\nSpecials cannot be triggered, and after-combat\nmovement effects do not occur. If unit uses\nCadenza on foe that is within range of another\nCadenza effect, Cadenza is treated as if having\nbeen triggered, including the other effect.\nOnly highest value applied; does not stack.\nDoes not trigger when affected by effects of\nForesight Snare or traps in Aether Raids.\nCadenza can be used only once per turn for\nplayer team in Summoner Duels. Does not\ntrigger in Pawns of Loki."
+  },
+  {
     "key": "MID_ENHANCE_HELP_119",
     "value": "Enables Cadenza against surrounding foes\n  (once per turn for the entire map)"
   },
@@ -552,12 +560,36 @@
     "value": "$aUnit attacks twice (even if foe initiates combat,\nunit attacks twice).\n\nGrants Atk/Spd/Def/Res+5 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's Specials by an additional 15 during\ncombat (excluding area-of-effect Specials).\n\nIf foe initiates combat, triggers the following\neffect when determining weapon triangle:\nif foe is counted as blue, unit is counted as\ngreen (if number of spaces from unit's space\nto foe's space ≤ 3, this effect triggers in up to\n2 combat instances per turn; otherwise, this\neffect triggers any number of times; does not\nstack with other similar effects; when this\neffect triggers, other similar effects granted to\nunit are considered triggered and vice-versa.\nDoes not affect skill effects that trigger based\non attribute, such as \"if in combat against a\ngreen foe\").\n\nIf foe initiates combat, neutralizes effects that\nboost values along with weapon-triangle\nadvantage or reduce values along with\nweapon-triangle disadvantage (Triangle Adept)\non unit and foe.\n\nUnit can use the following【Style】:\n―――― Weapon Triangle: Green Style ―――――\nWhen determining weapon triangle, counts\nunit as green (does not affect skill effects\nthat trigger based on attribute, such as \"if\nin combat against a green foe\"). This Style\ncan be used only once per turn.\n―――――――――――――――――――――――――"
   },
   {
+    "key": "MSID_H_イザークの黒剣_SKWINFO",
+    "value": "【Style】\nMSKW_スタイル_短_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1010a_halloween",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style."
+  },
+  {
     "key": "MSID_H_自称怪盗の暗器",
     "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Def-7,\n【Exposure】, and【Sabotage】on closest foes\nand foes within 2 spaces of those foes through\ntheir next actions.\n\nGrants Atk/Spd/Def/Res+5 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and neutralizes effects\nthat guarantee foe's follow-up attacks and\neffects that prevent unit's follow-up attacks\nduring combat.\n\nEffect:【Dagger 7】\n\n【Exposure】\nFoe's attacks deal +10 damage.\n\n【Sabotage】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently.\n\n【Dagger 7】\nAfter combat, if unit attacked, inflicts\nDef/Res-7 on target and foes within\n2 spaces of target through their next actions."
   },
   {
     "key": "MSID_H_自称怪盗の暗器_NOSKW",
     "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Def-7,\n【Exposure】, and【Sabotage】on closest foes\nand foes within 2 spaces of those foes through\ntheir next actions.\n\nGrants Atk/Spd/Def/Res+5 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and neutralizes effects\nthat guarantee foe's follow-up attacks and\neffects that prevent unit's follow-up attacks\nduring combat.\n\nEffect:【Dagger 7】"
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器_SKWINFO",
+    "value": "【Exposure】\nMSKW_弱点露呈_Data_v1010a_halloween\n【Sabotage】\nMSKW_混乱_短_Data_v1010a_halloween\n【Dagger 7】\nMSKW_暗器_7_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1010a_halloween",
+    "value": "Foe's attacks deal +10 damage."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1010a_halloween",
+    "value": "Inflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently."
+  },
+  {
+    "key": "MSKW_暗器_7_Data_v1010a_halloween",
+    "value": "After combat, if unit attacked, inflicts\nDef/Res-7 on target and foes within\n2 spaces of target through their next actions."
   },
   {
     "key": "MSID_H_蒼炎の勇者の剣R",
@@ -572,12 +604,28 @@
     "value": "$aUnit can counterattack regardless of foe's range.\n\nAt start of player phase or enemy phase,\ngrants【Divinely Inspiring】and \"neutralizes\nfoe's bonuses during combat\" to unit and\nallies within 2 spaces of unit for 1 turn.\n\nUnit deals +25 damage during combat\n(excluding area-of-effect Specials)."
   },
   {
+    "key": "MSID_H_神竜の体術R_SKWINFO",
+    "value": "【Divinely Inspiring】\nMSKW_神竜の結束_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_神竜の結束_Data_v1010a_halloween",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nX × 3 (X = number of allies with the Divinely\nInspiring effect within 3 spaces of unit,\nexcluding unit; max 2), grants Special\ncooldown count-X to unit before foe's first\nattack, and when unit deals damage to foe\nduring combat, restores X × 4 HP to unit\nduring combat."
+  },
+  {
     "key": "MSID_H_夏陰の霊杖R",
     "value": "$aIf a Rally or movement Assist skill is used by\nunit, grants【Coax】to target for 1 turn and\ngrants another action to unit (once per turn).\n\nAllies on the map with【Coax】active deal\n+7 damage during combat (excluding\narea-of-effect Specials). If Savior has not\ntriggered, those allies attack twice during\ncombat.\n\nGrants Atk/Spd/Def/Res+10 to unit and unit\ndeals +25 damage during combat (excluding\narea-of-effect Specials), and also, if unit's\nSpd > foe's Spd or if unit is not adjacent to an\nally with an active【Coax】effect, unit attacks\ntwice during combat.\n\n【Coax】\nGrants a status that can trigger certain skill\neffects to unit."
   },
   {
     "key": "MSID_H_夏陰の霊杖R_NOSKW",
     "value": "$aIf a Rally or movement Assist skill is used by\nunit, grants【Coax】to target for 1 turn and\ngrants another action to unit (once per turn).\n\nAllies on the map with【Coax】active deal\n+7 damage during combat (excluding\narea-of-effect Specials). If Savior has not\ntriggered, those allies attack twice during\ncombat.\n\nGrants Atk/Spd/Def/Res+10 to unit and unit\ndeals +25 damage during combat (excluding\narea-of-effect Specials), and also, if unit's\nSpd > foe's Spd or if unit is not adjacent to an\nally with an active【Coax】effect, unit attacks\ntwice during combat."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖R_SKWINFO",
+    "value": "【Coax】\nMSKW_おねだり_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_おねだり_Data_v1010a_halloween",
+    "value": "Grants a status that can trigger certain skill\neffects to unit."
   },
   {
     "key": "MSID_H_芽生えし心の竜石R",
@@ -588,12 +636,44 @@
     "value": "$aAt start of player phase or enemy phase, grants\nDef/Res+6,【Draconic Hex】, and【Imbue】to\nunit and allies within 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and grants Special cooldown count-2\nto unit before foe's first attack during combat."
   },
   {
+    "key": "MSID_H_芽生えし心の竜石R_SKWINFO",
+    "value": "【Draconic Hex】\nMSKW_竜呪_Data_v1010a_halloween\n【Imbue】\nMSKW_治癒_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_治癒_Data_v1010a_halloween_SKWINFO",
+    "value": "【Deep Wounds】\nMSKW_回復不可_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_竜呪_Data_v1010a_halloween",
+    "value": "Inflicts Atk/Spd/Def/Res-5 on foe during\ncombat and inflicts penalty on each of those\nstats = 5 - current penalty on each of those\nstats during combat for 1 turn (min 0;\ncalculates each stat penalty independently)."
+  },
+  {
+    "key": "MSKW_治癒_Data_v1010a_halloween",
+    "value": "Reduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack)."
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1010a_halloween",
+    "value": "Unit's HP cannot be healed through its\nnext action."
+  },
+  {
     "key": "MSID_H_武人の鉄剣R",
     "value": "$aAt start of player phase or enemy phase, grants\nAtk/Spd+6,【Bulwark】, and【Union】to unit\nand allies within 3 spaces of unit for 1 turn.\n\nIf unit or allies within 3 spaces of unit have\nbonuses to Atk/Spd/Def/Res after start-of-turn\nskills trigger, or, if defending in Aether Raids,\nafter start-of-turn skills trigger at the start of\nturn 1 of enemy phase, grants an additional +3\nto each corresponding stat for unit and those\nallies for 1 turn (calculates each stat bonus\nindependently; max 10).\n\nGrants Atk/Spd/Def/Res+10 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's Specials by an additional 15 during\ncombat (excluding area-of-effect Specials).\n\n【Bulwark】\nFoes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills).\n\n【Union】\nGrants Atk/Spd/Def/Res+X to unit during\ncombat (X = number of allies on the map\nwith Union active, including unit, × 2; max 8).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Union to target ally\nor targeting ally for 1 turn.\n\nIf unit initiates combat, grants Union to allies\nwithin 3 spaces of unit after combat for 1 turn.\n\nIf ally within 3 spaces of unit initiates combat,\ngrants Union to that ally after their combat for\n1 turn."
   },
   {
     "key": "MSID_H_武人の鉄剣R_NOSKW",
     "value": "$aAt start of player phase or enemy phase, grants\nAtk/Spd+6,【Bulwark】, and【Union】to unit\nand allies within 3 spaces of unit for 1 turn.\n\nIf unit or allies within 3 spaces of unit have\nbonuses to Atk/Spd/Def/Res after start-of-turn\nskills trigger, or, if defending in Aether Raids,\nafter start-of-turn skills trigger at the start of\nturn 1 of enemy phase, grants an additional +3\nto each corresponding stat for unit and those\nallies for 1 turn (calculates each stat bonus\nindependently; max 10).\n\nGrants Atk/Spd/Def/Res+10 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's Specials by an additional 15 during\ncombat (excluding area-of-effect Specials)."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣R_SKWINFO",
+    "value": "【Bulwark】\nMSKW_防壁_短_Data_v1010a_halloween\n【Union】\nMSKW_団結_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_防壁_短_Data_v1010a_halloween",
+    "value": "Foes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills)."
+  },
+  {
+    "key": "MSKW_団結_Data_v1010a_halloween",
+    "value": "Grants Atk/Spd/Def/Res+X to unit during\ncombat (X = number of allies on the map\nwith Union active, including unit, × 2; max 8).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Union to target ally\nor targeting ally for 1 turn.\n\nIf unit initiates combat, grants Union to allies\nwithin 3 spaces of unit after combat for 1 turn.\n\nIf ally within 3 spaces of unit initiates combat,\ngrants Union to that ally after their combat for\n1 turn."
   },
   {
     "key": "MSID_H_イザークの黒剣R",
@@ -612,12 +692,40 @@
     "value": "$aWhen Special triggers, boosts damage by\npercentage of unit's Atk = number of times\nfoe has attacked during this combat × 10,\n+ 50.\n\nAt start of player phase or enemy phase, grants\n【Radiant Hero】,【Atk Liberate】, and\n【Def Liberate】to unit and allies within 2\nspaces of unit for 1 turn.\n\nIf unit initiates combat, foe can counterattack\nbefore unit's first attack. If foe can perform a\nfollow-up attack, foe can make a follow-up\nattack before unit's next attack during combat.\n\nReduces damage from foe's attacks by 40%,\nbut if unit receives consecutive attacks, reduces\ndamage from foe's second attack onward by\n70% during combat (excluding area-of-effect\nSpecials).\n\nGrants Special cooldown count-X to unit after\nthe first time this Special triggers each combat\n(X = number of times foe has attacked during\nthis combat, + 1), and also, if this Special is\ntriggered during combat, deals 5 damage to\nfoes within 3 rows or 3 columns centered on\nunit, inflicts Special cooldown count+1 on those\nfoes (cannot exceed the foe's maximum Special\ncooldown), and restores Y HP to unit after\ncombat (Y = number of foes within 3 rows or 3\ncolumns centered on unit × 5, + 10; max: 50%\nof unit's max HP)."
   },
   {
+    "key": "MSID_H_覇克・天空・紋_SKWINFO",
+    "value": "【Radiant Hero】\nMSKW_蒼炎の勇者_Data_v1010a_halloween\n【Atk Liberate】\nMSKW_攻撃の解放_短_Data_v1010a_halloween\n【Def Liberate】\nMSKW_守備の解放_短_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_蒼炎の勇者_Data_v1010a_halloween",
+    "value": "Unit can counterattack regardless of foe's range.\n\nGrants Atk/Spd/Def/Res+5 to unit and reduces\ndamage from foe's first attack by 10 during\ncombat (\"first attack\" normally means only the\nfirst strike; for effects that grant \"unit attacks\ntwice,\" it means the first and second strikes),\nand also, when Special triggers, deals\ndamage = unit's max Special cooldown count\nvalue × 4 (excluding area-of-effect Specials)."
+  },
+  {
+    "key": "MSKW_攻撃の解放_短_Data_v1010a_halloween",
+    "value": "Grants bonus to Atk during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_守備の解放_短_Data_v1010a_halloween",
+    "value": "Grants bonus to Def during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
     "key": "MSID_H_神竜破・承",
     "value": "$aBoosts damage by 60% of unit's Spd when\nSpecial triggers.\n\nAt start of turn, grants \"unit can move 1 extra\nspace\" to unit and support partner (that turn\nonly; does not stack).\n\nAt start of player phase or, if defending in\nAether Raids, at the start of turn 1 of enemy\nphase, if there is no support partner on the map,\ngrants【Bonded】and \"unit can move 1 extra\nspace\" (that turn only; does not stack) to allies\nwith the highest Atk at start of battle (\"at start\nof battle\" excludes increases to Atk granted\nafter ally is deployed, such as Legendary Effects,\nMythic Effects, Bonus Heroes, Great Talent,\netc.).\n\nFor unit, support partner, and any allies with an\nactive【Bonded】effect, when Special triggers,\nneutralizes foe's \"reduces damage by X%\"\neffects from foe's non-Special skills during\ncombat (excluding area-of-effect Specials).\n\nFor support partner and for allies with the\n【Bonded】effect active, reduces damage from\nfoe's attacks by 40% during combat (excluding\narea-of-effect Specials; counts as if damage\nreduction is from a Special; this effect triggers\nonly once per turn if foe initiates combat and\nthe number of spaces from ally's space to foe's\nspace ≤ 3; this effect\ntriggers any number of times if ally initiates\ncombat or if foe initiates combat and the\nnumber of spaces from ally's space to foe's\nspace ≥ 4).\n\nReduces damage from foe's attacks by 40%\n(excluding area-of-effect Specials) and\nneutralizes effects that grant \"Special cooldown\ncharge +X\" to foe or inflict \"Special cooldown\ncharge -X\" on unit during combat, and also, if\ndecreasing the Spd difference necessary to\nmake a follow-up attack by 10 would allow unit\nto trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\n【Bonded】\nGrants a status that can trigger certain skill\neffects to unit for 1 turn.\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
   {
     "key": "MSID_H_神竜破・承_NOSKW",
     "value": "$aBoosts damage by 60% of unit's Spd when\nSpecial triggers.\n\nAt start of turn, grants \"unit can move 1 extra\nspace\" to unit and support partner (that turn\nonly; does not stack).\n\nAt start of player phase or, if defending in\nAether Raids, at the start of turn 1 of enemy\nphase, if there is no support partner on the map,\ngrants【Bonded】and \"unit can move 1 extra\nspace\" (that turn only; does not stack) to allies\nwith the highest Atk at start of battle (\"at start\nof battle\" excludes increases to Atk granted\nafter ally is deployed, such as Legendary Effects,\nMythic Effects, Bonus Heroes, Great Talent,\netc.).\n\nFor unit, support partner, and any allies with an\nactive【Bonded】effect, when Special triggers,\nneutralizes foe's \"reduces damage by X%\"\neffects from foe's non-Special skills during\ncombat (excluding area-of-effect Specials).\n\nFor support partner and for allies with the\n【Bonded】effect active, reduces damage from\nfoe's attacks by 40% during combat (excluding\narea-of-effect Specials; counts as if damage\nreduction is from a Special; this effect triggers\nonly once per turn if foe initiates combat and\nthe number of spaces from ally's space to foe's\nspace ≤ 3; this effect\ntriggers any number of times if ally initiates\ncombat or if foe initiates combat and the\nnumber of spaces from ally's space to foe's\nspace ≥ 4).\n\nReduces damage from foe's attacks by 40%\n(excluding area-of-effect Specials) and\nneutralizes effects that grant \"Special cooldown\ncharge +X\" to foe or inflict \"Special cooldown\ncharge -X\" on unit during combat, and also, if\ndecreasing the Spd difference necessary to\nmake a follow-up attack by 10 would allow unit\nto trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat."
+  },
+  {
+    "key": "MSID_H_神竜破・承_SKWINFO",
+    "value": "【Bonded】\nMSKW_縁_Data_v1010a_halloween\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_縁_Data_v1010a_halloween",
+    "value": "Grants a status that can trigger certain skill\neffects to unit for 1 turn."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
   {
     "key": "MSID_H_獣人王子王女の佳肴",
@@ -628,12 +736,40 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts【Spd Shackle】,\n【Res Shackle】, and 【Discord】on closest\nfoes and foes within 2 spaces of those foes\nthrough their next actions.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\nIf unit initiates combat, triggers the following\neffects after combat (excluding after【Cadenza】);\ninflicts【Spd Shackle】,【Res Shackle】, and\n【Discord】on foes within 3 rows and 3\ncolumns centered on target through their next\nactions: applies Divine Vein (Flame) to spaces\nwithin 3 rows and 3 columns centered on target\nfor 1 turn; enables【Cadenza】against foes\nwithin 3 rows and 3 columns centered on target\n(once per turn).\n\nUnit can use the following Style:\n――――――― Ennea Fire EX Style ――――――――\nUnit can attack foes within 6 spaces of unit and\n3 rows or 3 columns centered on unit regardless\nof unit's range.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored\nwith Range = 2, foe can counterattack\nregardless of unit's range, or foe's Range is the\nsame as the distance between unit and foe.\n\nUnit cannot move or attack structures,\nafter-combat movement effects do not occur,\nunit's area-of-effect Specials cannot be\ntriggered, and remaining movement granted\nfrom Canto is treated as 0. Skill effect's Range\nis treated as 2. This Style can be used only\nonce per turn.\n――――――――――――――――――――――――――"
   },
   {
+    "key": "MSID_H_獣人王子王女の佳肴_SKWINFO",
+    "value": "【Spd Shackle】\nMSKW_速さの枷_短_Data_v1010a_halloween\n【Res Shackle】\nMSKW_魔防の枷_短_Data_v1010a_halloween\n【Discord】\nMSKW_不和_短_Data_v1010a_halloween\n【Cadenza】\nMSKW_再攻撃_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_速さの枷_短_Data_v1010a_halloween",
+    "value": "Inflicts penalty on unit's Spd during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSKW_魔防の枷_短_Data_v1010a_halloween",
+    "value": "Inflicts penalty on unit's Res during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSKW_不和_短_Data_v1010a_halloween",
+    "value": "Inflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5)."
+  },
+  {
     "key": "MSID_H_魔器・収穫祭の灯火",
     "value": "$aAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res.\n\nAt start of player phase or enemy phase, grants\nSpd/Res+6,【Empathy】, and \"grants\nSpecial cooldown charge +1 per attack during\ncombat (only highest value applied; does not\nstack)\" to unit and allies within 2 spaces of unit\nfor 1 turn.\n\nGrants Atk/Spd/Def/Res+16 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials\nby an additional 15 during combat (excluding\narea-of-effect Specials), and restores 10 HP\nafter combat.\n\nUnit can use the following【Arcane Style】:\n――――――― Arcane Lantern Style ―――――――\nUnit can attack foes 2 spaces away\n(unit cannot attack adjacent foes).\n\nUnit deals +10 damage during combat\n(excluding area-of-effect Specials).\n\nCannot move through spaces within 2 spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill). Unit\nsuffers a counterattack if any of the following\nconditions are met: foe is armored with\nRange = 1, foe can counterattack regardless\nof unit's range, or foe's Range is the\nsame as the distance between unit and foe.\n\nAfter-combat movement effects do not occur.\nSkill effect's Range is treated as 1.\nThis Style can be used only once per turn.\n―――――――――――――――――――――――――\n\n【Empathy】\nGrants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7).\n\n【Arcane Style】\nChange Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit is\ntaking an action. If unit is deployed using\nPair Up or is equipped with skills (excluding\nstatus effects) that can trigger other Styles,\nthis arcane weapon's Style does not take\neffect (the Styles of the other skills can\nstill be triggered)."
   },
   {
     "key": "MSID_H_魔器・収穫祭の灯火_NOSKW",
     "value": "$aAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res.\n\nAt start of player phase or enemy phase, grants\nSpd/Res+6,【Empathy】, and \"grants\nSpecial cooldown charge +1 per attack during\ncombat (only highest value applied; does not\nstack)\" to unit and allies within 2 spaces of unit\nfor 1 turn.\n\nGrants Atk/Spd/Def/Res+16 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials\nby an additional 15 during combat (excluding\narea-of-effect Specials), and restores 10 HP\nafter combat.\n\nUnit can use the following【Arcane Style】:\n――――――― Arcane Lantern Style ―――――――\nUnit can attack foes 2 spaces away\n(unit cannot attack adjacent foes).\n\nUnit deals +10 damage during combat\n(excluding area-of-effect Specials).\n\nCannot move through spaces within 2 spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill). Unit\nsuffers a counterattack if any of the following\nconditions are met: foe is armored with\nRange = 1, foe can counterattack regardless\nof unit's range, or foe's Range is the\nsame as the distance between unit and foe.\n\nAfter-combat movement effects do not occur.\nSkill effect's Range is treated as 1.\nThis Style can be used only once per turn.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_魔器・収穫祭の灯火_SKWINFO",
+    "value": "【Empathy】\nMSKW_多感_補足短_Data_v1010a_halloween\n【Arcane Style】\nMSKW_スタイル・魔器_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1010a_halloween",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7)."
+  },
+  {
+    "key": "MSKW_スタイル・魔器_Data_v1010a_halloween",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit is\ntaking an action. If unit is deployed using\nPair Up or is equipped with skills (excluding\nstatus effects) that can trigger other Styles,\nthis arcane weapon's Style does not take\neffect (the Styles of the other skills can\nstill be triggered)."
   },
   {
     "key": "MSID_H_収穫祭の飴の大鎌",
@@ -644,6 +780,14 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nAccelerates Special trigger (cooldown count-1).\n\nFor foes within 3 rows or 3 columns centered\non unit, inflicts Atk/Spd/Def/Res-X×5 and\nneutralizes foe's bonuses during combat, and\nalso, if foe's attack can trigger foe's Special,\ninflicts Special cooldown count + X on foe\nbefore foe's first attack during combat (cannot\nexceed the foe's maximum Special cooldown;\nif foe's Def ≥ foe's Res at start of combat,\nX = 2; otherwise, X = 1).\n\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\n+25 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), and reduces\ndamage from foe's Specials by an additional 15\nduring combat (excluding area-of-effect\nSpecials). If decreasing the Spd difference\nnecessary to make a follow-up attack by 10\nwould allow unit to trigger a follow-up attack\n(excluding guaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat."
   },
   {
+    "key": "MSID_H_収穫祭の飴の大鎌_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1010a_halloween\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1010a_halloween",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)"
+  },
+  {
     "key": "MSID_H_見守る千里眼の嘴爪",
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nAccelerates Special trigger (cooldown count-1).\n\nUnit and allies within 3 rows or 3 columns\ncentered on unit cannot be inflicted with【Feud】\n(excluding when deployed as a cohort using\nPair Up).\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+X\n(for unit, X = 15; for allies, X = 5) and reduces\nthe percentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% during combat\n(excluding area-of-effect Specials). Also, if\nunit's or ally's Spd > foe's Spd, neutralizes\neffects that guarantee foe's follow-up attacks\nand effects that prevent unit or ally's follow-up\nattacks during combat.\n\nUnit deals +25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials). If decreasing\nthe Spd difference necessary to make a\nfollow-up attack by 10 would allow unit to\ntrigger a follow-up attack (excluding\nguaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat.\n\nAt start of turn, if unit is adjacent to only beast\nor dragon allies or is not adjacent to any ally,\nunit transforms (otherwise, unit reverts). If unit\ntransforms, grants Atk+2 to unit, and unit can\nmove 1 extra space (that turn\nonly; does not stack).\n\n【Canto (Dist. +1; Max ４)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n【Feud】\nDisables all ally skills (excluding unit's)\nduring combat.\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
@@ -652,12 +796,40 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nAccelerates Special trigger (cooldown count-1).\n\nUnit and allies within 3 rows or 3 columns\ncentered on unit cannot be inflicted with【Feud】\n(excluding when deployed as a cohort using\nPair Up).\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+X\n(for unit, X = 15; for allies, X = 5) and reduces\nthe percentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% during combat\n(excluding area-of-effect Specials). Also, if\nunit's or ally's Spd > foe's Spd, neutralizes\neffects that guarantee foe's follow-up attacks\nand effects that prevent unit or ally's follow-up\nattacks during combat.\n\nUnit deals +25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials). If decreasing\nthe Spd difference necessary to make a\nfollow-up attack by 10 would allow unit to\ntrigger a follow-up attack (excluding\nguaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat.\n\nAt start of turn, if unit is adjacent to only beast\nor dragon allies or is not adjacent to any ally,\nunit transforms (otherwise, unit reverts). If unit\ntransforms, grants Atk+2 to unit, and unit can\nmove 1 extra space (that turn\nonly; does not stack)."
   },
   {
+    "key": "MSID_H_見守る千里眼の嘴爪_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1010a_halloween\n【Feud】\nMSKW_暗闘_短_Data_v1010a_halloween\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_暗闘_短_Data_v1010a_halloween",
+    "value": "Disables all ally skills (excluding unit's)\nduring combat."
+  },
+  {
     "key": "MSID_H_再来の魔女の聖具",
     "value": "$aEnables Canto (Dist.; Max 3, Min 1).\nAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\ngrants【Time Dilation】,【Preempt Pulse】, and\n【Null Follow-Up】to unit and allies\nwithin 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials). If decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\n【Time Dilation】\nGrants Atk/Spd/Def/Res+5 to unit and unit\ndeals +10 damage during combat (excluding\narea-of-effect Specials), and if unit initiated\ncombat, enables【Cadenza】against any foe\nwithin X spaces of unit after combat (excluding\nafter【Cadenza】; X = unit's attack range +1;\n【Cadenza】can only be enabled by this effect\nonce per turn for the entire map).\n\n【Preempt Pulse】\nGrants Special cooldown count-1 to unit\nbefore unit's first attack during combat.\n\n【Null Follow-Up】\nIf unit's Spd > foe's Spd, neutralizes effects\nthat guarantee foe's follow-up attacks and\neffects that prevent unit's follow-up\nattacks during combat.\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack).\n\n【Cadenza】\nAfter combat initiated by unit (after\npost-combat skills are triggered; before\npost-action skills and Canto are triggered;\nPenalty effects that last through unit's action\nare neutralized), unit can attack foe again\nonce, within a specified distance, regardless\nof unit's Range.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe can\ncounterattack regardless of unit's Range,\nunit's Range = foe's Range, or foe's Range is\nthe same as the distance between unit and\nfoe. Skill effect's Range is determined by\nunit's weapon's Range. Unit's space before\nmovement and unit's remaining movement\nreferenced by the skill remain the same as\nbefore Cadenza. Unit cannot move, use Style,\nor attack structures; unit's area-of-effect\nSpecials cannot be triggered, and after-combat\nmovement effects do not occur. If unit uses\nCadenza on foe that is within range of another\nCadenza effect, Cadenza is treated as if having\nbeen triggered, including the other effect.\nOnly highest value applied; does not stack.\nDoes not trigger when affected by effects of\nForesight Snare or traps in Aether Raids.\nCadenza can be used only once per turn for\nplayer team in Summoner Duels. Does not\ntrigger in Pawns of Loki."
   },
   {
     "key": "MSID_H_再来の魔女の聖具_NOSKW",
     "value": "$aEnables Canto (Dist.; Max 3, Min 1).\nAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\ngrants【Time Dilation】,【Preempt Pulse】, and\n【Null Follow-Up】to unit and allies\nwithin 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials). If decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】during combat."
+  },
+  {
+    "key": "MSID_H_再来の魔女の聖具_SKWINFO",
+    "value": "【Time Dilation】\nMSKW_時の加速_Data_v1010a_halloween\n【Preempt Pulse】\nMSKW_初撃の鼓動_Data_v1010a_halloween\n【Null Follow-Up】\nMSKW_見切り・追撃効果_短_Data_v1010a_halloween\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_時の加速_Data_v1010a_halloween_SKWINFO",
+    "value": "【Cadenza】\nMSKW_再攻撃_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_時の加速_Data_v1010a_halloween",
+    "value": "Grants Atk/Spd/Def/Res+5 to unit and unit\ndeals +10 damage during combat (excluding\narea-of-effect Specials), and if unit initiated\ncombat, enables【Cadenza】against any foe\nwithin X spaces of unit after combat (excluding\nafter【Cadenza】; X = unit's attack range +1;\n【Cadenza】can only be enabled by this effect\nonce per turn for the entire map)."
+  },
+  {
+    "key": "MSKW_初撃の鼓動_Data_v1010a_halloween",
+    "value": "Grants Special cooldown count-1 to unit\nbefore unit's first attack during combat."
+  },
+  {
+    "key": "MSKW_見切り・追撃効果_短_Data_v1010a_halloween",
+    "value": "If unit's Spd > foe's Spd, neutralizes effects\nthat guarantee foe's follow-up attacks and\neffects that prevent unit's follow-up\nattacks during combat."
   },
   {
     "key": "MSID_H_竜の氷茨",
@@ -670,6 +842,14 @@
   {
     "key": "MSID_H_ナーガ様のために_NOSKW",
     "value": "$aNeutralizes \"effective against flying\" bonuses.\n\nAt start of player phase or enemy phase,\ngrants【Draconic Hex】and \"neutralizes\npenalties on unit during combat\" to unit and\nallies within 2 spaces of unit for 1 turn.\n\nAt start of enemy phase (except for in Pawns\nof Loki), if there are no Divine Vein ice effects\n(such as Ice or Icicle) currently applied by unit\nor allies, applies【Divine Vein (Ice)】to spaces\n2 spaces away from the foes with the lowest\nRes among those that are closest to unit for\n1 turn (excludes spaces occupied by a foe,\ndestructible terrain other than Divine Vein, or\nwarp spaces in Rival Domains).\n\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and grants\nSpecial cooldown count-2 to unit before foe's\nfirst attack during combat. If decreasing the\nSpd difference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】during combat."
+  },
+  {
+    "key": "MSID_H_ナーガ様のために_SKWINFO",
+    "value": "【Draconic Hex】\nMSKW_竜呪_Data_v1010a_halloween\n【Divine Vein (Ice)】\nMSKW_天脈・氷_Data_v1010a_halloween\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_天脈・氷_Data_v1010a_halloween",
+    "value": "Applies the following status on space: Foes\ntreat space as impassable terrain while status\nis active, but status is destructible (with 1 HP).\nAllies can move into and occupy space. If any\nallies occupy spaces with Divine Vein (Ice)\napplied, attacks targeting those spaces will hit\nthe ally over destroying the Divine Vein (Ice).\n(Divine Vein effects do not stack; replaces any\nexisting Divine Vein effect; Divine Vein effects\napplied simultaneously cancel each other out.\nDoes not count as defensive terrain. Does not\ntrigger in Pawns of Loki.)"
   },
   {
     "key": "MSID_H_攻速無欠・攻め立て",
@@ -688,6 +868,14 @@
     "value": "$aIf a skill compares unit's Res to a foe's or ally's\nRes, treats unit's Res as if granted +5.\n\nAt start of player phase or enemy phase, grants\n【Atk Liberate】,【Spd Liberate】, and\n\"neutralizes foe's bonuses during combat\" to\nunit and allies within 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals +7\ndamage (excluding area-of-effect Specials),\nneutralizes effects that inflict \"Special cooldown\ncharge -X\" on unit, and grants Special cooldown\ncount -2 to unit before unit's first follow-up\nattack during combat. If decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】during combat."
   },
   {
+    "key": "MSID_H_いつか必ず祖国を_SKWINFO",
+    "value": "【Atk Liberate】\nMSKW_攻撃の解放_短_Data_v1010a_halloween\n【Spd Liberate】\nMSKW_速さの解放_短_Data_v1010a_halloween\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_速さの解放_短_Data_v1010a_halloween",
+    "value": "Grants bonus to Spd during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
     "key": "MSID_H_比翼クルト",
     "value": "Grants another action to unit, and if Canto has\nalready been triggered, re-enables Canto.\nIf unit is equipped with their character-specific\nweapon skill, re-enables use of that weapon\nskill's Style if it has already been used.\n(May be used only if unit has already entered\ncombat during the current turn.)"
   },
@@ -698,6 +886,10 @@
   {
     "key": "MSID_H_蒼炎の勇者の剣改_NOSKW",
     "value": "$aAccelerates Special trigger (cooldown count-1).\nGrants Spd+15.\n\nUnit can counterattack regardless of foe's\nrange.\n\nGrants Atk+16 to unit, inflicts Atk-16 on\nfoe, neutralizes penalties on unit, neutralizes\neffects that prevent unit's counterattacks,\nand neutralizes effects that inflict \"Special\ncooldown charge -X\" on unit during combat.\n\nUnit can use the following【Style】:\n――――――― Emblem Ragnell Style ――――――\nUnit can attack foes 2 spaces away (unit\ncannot attack adjacent foes).\n\nUnit deals +10 damage during combat\n(excluding area-of-effect Specials).\n\nCannot move through spaces within 2 spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill). Unit\nsuffers a counterattack if any of the following\nconditions are met: foe is armored with\nRange = 1, foe can counterattack regardless\nof unit's range, or foe's Range is the same as\nthe distance between unit and foe.\n\nAfter-combat movement effects do not occur.\nSkill effect's Range is treated as 1. This Style\ncan be used only once per turn.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣改_SKWINFO",
+    "value": "【Style】\nMSKW_スタイル_短_Data_v1010a_halloween"
   },
   {
     "key": "MSID_H_神竜の体術改",
@@ -712,12 +904,28 @@
     "value": "$aEnables【Canto (２)】.\n\nAccelerates Special trigger (cooldown\ncount-1; max cooldown count value cannot\nbe reduced below 1).\n\nCalculates damage from staff like other\nweapons.\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+6 and\ngrants Special cooldown charge +1 to unit or\nally per attack during combat (only highest\nvalue applied; does not stack), and also, if\nunit's or ally's Spd > foe's Spd, neutralizes\neffects that guarantee foe's follow-up\nattacks and effects that prevent unit's or\nally's follow-up attacks during combat.\n\nReduces damage from foe's attacks by 15\nduring combat (excluding area-of-effect\nSpecials)."
   },
   {
+    "key": "MSID_H_夏陰の霊杖改_SKWINFO",
+    "value": "【Canto (２)】\nMSKW_再移動_補足短_２_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_再移動_補足短_２_Data_v1010a_halloween",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move ２ space(s).\n(Once per turn. Only highest value applied.\nDoes not stack.)"
+  },
+  {
     "key": "MSID_H_芽生えし心の竜石改",
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nEffective against armored foes. Neutralizes\n\"effective against armored\" bonuses.\nIf foe's Range = 2, calculates damage using\nthe lower of foe's Def or Res.\n\nUnit cannot be inflicted with any【Penalty】\n(excluding when deployed as a cohort using\nPair Up).\n\nGrants Atk/Spd/Def/Res+10 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), reduces damage from\nfoe's Specials by an additional 15 (excluding\narea-of-effect Specials), and foe cannot make\na follow-up attack during combat.\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
   {
     "key": "MSID_H_芽生えし心の竜石改_NOSKW",
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nEffective against armored foes. Neutralizes\n\"effective against armored\" bonuses.\nIf foe's Range = 2, calculates damage using\nthe lower of foe's Def or Res.\n\nUnit cannot be inflicted with any【Penalty】\n(excluding when deployed as a cohort using\nPair Up).\n\nGrants Atk/Spd/Def/Res+10 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), reduces damage from\nfoe's Specials by an additional 15 (excluding\narea-of-effect Specials), and foe cannot make\na follow-up attack during combat."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石改_SKWINFO",
+    "value": "【Penalty】\nMSKW_不利な状態異常_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_不利な状態異常_Data_v1010a_halloween",
+    "value": "All effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
   {
     "key": "MSID_H_武人の鉄剣改",

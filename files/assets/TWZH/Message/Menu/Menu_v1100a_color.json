@@ -1,0 +1,70 @@
+[
+  {
+    "key": "MID_BLESSINGMAP_HELP_DIALOG_02_v1100a",
+    "value": "◆四天庭園之限制１◆\n・在水之庭園中，\n　只有被賦予水之祝福的英雄、\n　水的傳承英雄，\n　或水的救世英雄才可出擊。\n\n・風、地、火之庭園亦有相同限制。"
+  },
+  {
+    "key": "MID_CONFIG_SKILL_KEYWORD_TAP",
+    "value": "點觸"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v1100",
+    "value": "◆可成為夥伴的英雄◆\n僅可讓版本「１」～「８」的英雄\n成為夥伴。\n\n自己派遣的英雄，\n以及活動開始時最初的４人\n（阿爾馮斯、夏蓉、安娜、艾緒）\n無法成為夥伴。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING11",
+    "value": "第１１部開頭影片"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V1100A",
+    "value": "為紀念第１１部開始，\n已贈送城堡畫面特殊主題\n「滅世之狼之城」\n給各位玩家作為紀念！\n\n請確認本次贈送的新主題外觀。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V1100A_DIALOG",
+    "value": "要將城堡畫面變更為確認中的主題\n「滅世之狼之城」嗎？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V1100A_REVERT_AFTER",
+    "value": "於之後想變更時，\n請從「菁英之城」＞「變更主題」中，\n選擇「滅世之狼之城」進行變更。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202612",
+    "value": "薔薇風暴的到來"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65554",
+    "value": "滅世之狼之城"
+  },
+  {
+    "key": "MID_SCF_救世の魔導書の像",
+    "value": "救世之魔道書像"
+  },
+  {
+    "key": "MID_SCF_救世の魔導書の像_HELP",
+    "value": "飛空城特別活動的物品\n以繼承了世界意志的維洛妮卡的魔道書為原型設計\n看著就能從一片寂靜之中，感受到凜然的氣息……"
+  },
+  {
+    "key": "MID_SCF_終末の赤狼の像",
+    "value": "剛腕的滅世之狼像"
+  },
+  {
+    "key": "MID_SCF_終末の赤狼の像_HELP",
+    "value": "飛空城特別活動的物品\n以剛腕的「滅世之狼」的化身為原型設計\n可從獨特的剛腕上，感受到莫名的壓迫……"
+  },
+  {
+    "key": "MID_SCF_終末の白狼の像",
+    "value": "妖豔的滅世之狼像"
+  },
+  {
+    "key": "MID_SCF_終末の白狼の像_HELP",
+    "value": "飛空城特別活動的物品\n以妖豔的「滅世之狼」的化身為原型設計\n可從獨特的妖豔尾巴上，感受到莫名的誘惑……"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202612",
+    "value": "冬之飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202612",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  }
+]

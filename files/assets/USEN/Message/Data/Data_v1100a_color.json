@@ -1,0 +1,1514 @@
+[
+  {
+    "key": "MDAID_碧き薔薇の髪飾り",
+    "value": "Blue Rose Bow"
+  },
+  {
+    "key": "MDAID_H_碧き薔薇の髪飾り",
+    "value": "A bow from Olympia made of\nhigh-quality fabric. Its subdued blue\ncolor lends an air of elegance."
+  },
+  {
+    "key": "MDAID_碧き薔薇の髪飾り・極",
+    "value": "Blue Rose Bow EX"
+  },
+  {
+    "key": "MDAID_H_碧き薔薇の髪飾り・極",
+    "value": "A bow from Olympia made of\nhigh-quality fabric. The feathers lend\na glamorous aura fitting a performer."
+  },
+  {
+    "key": "MDAID_吟遊詩人の帽子",
+    "value": "Bard's Hat"
+  },
+  {
+    "key": "MDAID_H_吟遊詩人の帽子",
+    "value": "A stylish hat from Sirocco. The large\nfeather and offbeat design somehow\nevoke the feeling of the wind."
+  },
+  {
+    "key": "MDAID_吟遊詩人の帽子・極",
+    "value": "Bard's Hat EX"
+  },
+  {
+    "key": "MDAID_H_吟遊詩人の帽子・極",
+    "value": "A stylish hat from Sirocco. Its\nmysterious charm makes its wearer\nwant to break into song."
+  },
+  {
+    "key": "MDAID_男装少女のバンダナ",
+    "value": "Spunky Bandana"
+  },
+  {
+    "key": "MDAID_H_男装少女のバンダナ",
+    "value": "A simple bandana from Mu. Used as\npart of her disguise, it can be quite\ncute depending on how you tie it."
+  },
+  {
+    "key": "MDAID_男装少女のバンダナ・極",
+    "value": "Spunky Bandana EX"
+  },
+  {
+    "key": "MDAID_H_男装少女のバンダナ・極",
+    "value": "A simple bandana from Mu. The\nattached ornament is made from\nprocessed seashell."
+  },
+  {
+    "key": "MDAID_鬼熊の料理頭巾",
+    "value": "Chef's Wrap"
+  },
+  {
+    "key": "MDAID_H_鬼熊の料理頭巾",
+    "value": "A large head wrap from Buccar. Used\nto cover one's hair while cooking."
+  },
+  {
+    "key": "MDAID_鬼熊の料理頭巾・極",
+    "value": "Chef's Wrap EX"
+  },
+  {
+    "key": "MDAID_H_鬼熊の料理頭巾・極",
+    "value": "A large head wrap from Buccar. It\ngrants its wearer a mysterious\nconfidence in their cooking ability."
+  },
+  {
+    "key": "MDAID_白夜の饅頭笠・金",
+    "value": "Gold Hoshidan Hat"
+  },
+  {
+    "key": "MDAID_H_白夜の饅頭笠・金",
+    "value": "Proof of victory over Chosen Hero\nVeronica and New Heroes Olympia,\nSirocco, and Mu."
+  },
+  {
+    "key": "MID_HOME_TALK_NAVIGATION_0011",
+    "value": "$WmMPID_救世ヴェロニカ,ch00_04_Veronica_F_SAVIOR01,Face|Loki said the Kingdom of Askr and the\nEmblian Empire are to be destroyed.\nWe cannot let that happen.$k$p"
+  },
+  {
+    "key": "MID_HOME_TALK_NAVIGATION_DIALOG_0011",
+    "value": "Gain Veronica as an ally by\nclearing Book XI, Chapter 1:\nPart 5 on Normal difficulty."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_TITLE",
+    "value": "Book XI Begins"
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A1",
+    "value": "Clear Book XI, 1-1"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A1",
+    "value": "Clear Book XI, Chapter 1: Part 1."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A2",
+    "value": "Clear Book XI, 1-2"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A2",
+    "value": "Clear Book XI, Chapter 1: Part 2."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A3",
+    "value": "Clear Book XI, 1-3"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A3",
+    "value": "Clear Book XI, Chapter 1: Part 3."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A4",
+    "value": "Clear Book XI, 1-4"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A4",
+    "value": "Clear Book XI, Chapter 1: Part 4."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A5",
+    "value": "Clear Book XI, 1-5"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A5",
+    "value": "Clear Book XI, Chapter 1: Part 5."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A6",
+    "value": "Clear 2-1"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A6",
+    "value": "Clear Book XI, Chapter 2: Part 1 with Chosen\nHero Veronica on your team. (Allies deployed\nas cohorts using Pair Up do not count.)"
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A7",
+    "value": "Clear 2-2"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A7",
+    "value": "Clear Book XI, Chapter 2: Part 2 with Chosen\nHero Veronica on your team. (Allies deployed\nas cohorts using Pair Up do not count.)"
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A8",
+    "value": "Clear 2-3"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A8",
+    "value": "Clear Book XI, Chapter 2: Part 3 with Chosen\nHero Veronica on your team. (Allies deployed\nas cohorts using Pair Up do not count.)"
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A9",
+    "value": "Clear 2-4"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A9",
+    "value": "Clear Book XI, Chapter 2: Part 4 with Chosen\nHero Veronica on your team. (Allies deployed\nas cohorts using Pair Up do not count.)"
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A10",
+    "value": "Clear 2-5"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A10",
+    "value": "Clear Book XI, Chapter 2: Part 5 with Chosen\nHero Veronica on your team. (Allies deployed\nas cohorts using Pair Up do not count.)"
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A11",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A11",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A12",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A12",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A13",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A13",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A14",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A14",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A15",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A15",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A16",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A16",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A17",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A17",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A18",
+    "value": "KO w/Chosen Veronica"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A18",
+    "value": "Defeat a foe with Chosen Hero Veronica."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A19",
+    "value": "Win Arena Duel"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A19",
+    "value": "Win an Arena Duel at any difficulty."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A20",
+    "value": "Win Arena Duel"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A20",
+    "value": "Win an Arena Duel at any difficulty."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A21",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A21",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612KINEN01_A22",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612KINEN01_A22",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_TITLE",
+    "value": "Aether Raids"
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A1",
+    "value": "KO Foe w/Sword"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A1",
+    "value": "Defeat a foe with a sword ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A2",
+    "value": "KO Foe w/Lance"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A2",
+    "value": "Defeat a foe with a lance ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A3",
+    "value": "KO Foe w/Axe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A3",
+    "value": "Defeat a foe with an axe ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A4",
+    "value": "KO Foe w/Colorless Bow"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A4",
+    "value": "Defeat a foe with a colorless bow ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A5",
+    "value": "KO Foe w/Colorless Dagger"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A5",
+    "value": "Defeat a foe with a colorless dagger ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A6",
+    "value": "KO Foe w/Red Tome"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A6",
+    "value": "Defeat a foe with a red tome ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A7",
+    "value": "KO Foe w/Blue Tome"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A7",
+    "value": "Defeat a foe with a blue tome ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A8",
+    "value": "KO Foe w/Green Tome"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A8",
+    "value": "Defeat a foe with a green tome ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A9",
+    "value": "KO Foe w/Staff"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A9",
+    "value": "Defeat a foe with a staff ally."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A10",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A10",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A11",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A11",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A12",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A12",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A13",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A13",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A14",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A14",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SKY01_A15",
+    "value": "AR: Attack Successfully"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SKY01_A15",
+    "value": "Successfully attack in Aether Raids."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_TITLE",
+    "value": " Feh Pass"
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A1",
+    "value": "KO Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A1",
+    "value": "Defeat a foe."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A2",
+    "value": "KO Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A2",
+    "value": "Defeat a foe."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A3",
+    "value": "KO Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A3",
+    "value": "Defeat a foe."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A4",
+    "value": "Win Arena Duel"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A4",
+    "value": "Win an Arena Duel at any difficulty."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A5",
+    "value": "Win Arena Duel"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A5",
+    "value": "Win an Arena Duel at any difficulty."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A6",
+    "value": "KO Armored Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A6",
+    "value": "Defeat an armored foe."
+  },
+  {
+    "key": "MID_MISSION_S202612SUBSC01_A7",
+    "value": "KO Flying Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612SUBSC01_A7",
+    "value": "Defeat a flying foe."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_TITLE",
+    "value": "Green Hostiles"
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A1",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A1",
+    "value": "Defeat a green foe."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A2",
+    "value": "KO Green Foe w/Sword"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A2",
+    "value": "Defeat a green foe with a sword ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A3",
+    "value": "KO Green Foe w/R Tome"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A3",
+    "value": "Defeat a green foe with a red tome ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A4",
+    "value": "KO Green Foe w/R Infantry"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A4",
+    "value": "Defeat a green foe with a red infantry ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A5",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A5",
+    "value": "Defeat a green foe that is level 10 or higher\nwith an axe ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A6",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A6",
+    "value": "Defeat a green foe that is level 10 or higher\nwith a green tome ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A7",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A7",
+    "value": "Defeat a green foe that is level 10 or higher\nwith a green armored ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A8",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A8",
+    "value": "Defeat a green foe that is level 20 or higher\nwith a lance ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A9",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A9",
+    "value": "Defeat a green foe that is level 20 or higher\nwith a blue tome ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A10",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A10",
+    "value": "Defeat a green foe that is level 20 or higher\nwith a blue cavalry ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A11",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A11",
+    "value": "Defeat a green foe that is level 30 or higher\nwith a colorless bow ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A12",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A12",
+    "value": "Defeat a green foe that is level 30 or higher\nwith a colorless dagger ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A13",
+    "value": "KO Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A13",
+    "value": "Defeat a green foe that is level 30 or higher\nwith a colorless flying ally."
+  },
+  {
+    "key": "MID_MISSION_S202612VSTYPE01_A14",
+    "value": "KO Level 40+ Green Foe"
+  },
+  {
+    "key": "MID_MISSION_H_S202612VSTYPE01_A14",
+    "value": "Defeat a green foe that is level 40 or higher."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C01_TITLE",
+    "value": "Ragnarök: Stage 2"
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C01_A1",
+    "value": "Clear 1-1 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C01_A1",
+    "value": "Clear Book XI, Chapter 1: Part 1 on Lunatic\ndifficulty with a sword ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C01_A2",
+    "value": "Clear 1-2 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C01_A2",
+    "value": "Clear Book XI, Chapter 1: Part 2 on Lunatic\ndifficulty with a lance ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C01_A3",
+    "value": "Clear 1-3 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C01_A3",
+    "value": "Clear Book XI, Chapter 1: Part 3 on Lunatic\ndifficulty with an axe ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C01_A4",
+    "value": "Clear 1-4 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C01_A4",
+    "value": "Clear Book XI, Chapter 1: Part 4 on Lunatic\ndifficulty with a sword ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C01_A5",
+    "value": "Clear 1-5 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C01_A5",
+    "value": "Clear Book XI, Chapter 1: Part 5 on Lunatic\ndifficulty with a lance ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C02_TITLE",
+    "value": "Annihilation"
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C02_A1",
+    "value": "Clear 2-1 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C02_A1",
+    "value": "Clear Book XI, Chapter 2: Part 1 on Lunatic\ndifficulty with a lance ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C02_A2",
+    "value": "Clear 2-2 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C02_A2",
+    "value": "Clear Book XI, Chapter 2: Part 2 on Lunatic\ndifficulty with an axe ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C02_A3",
+    "value": "Clear 2-3 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C02_A3",
+    "value": "Clear Book XI, Chapter 2: Part 3 on Lunatic\ndifficulty with a sword ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C02_A4",
+    "value": "Clear 2-4 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C02_A4",
+    "value": "Clear Book XI, Chapter 2: Part 4 on Lunatic\ndifficulty with a lance ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MISSION_W_S202612STORY_C02_A5",
+    "value": "Clear 2-5 on Lunatic"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202612STORY_C02_A5",
+    "value": "Clear Book XI, Chapter 2: Part 5 on Lunatic\ndifficulty with an axe ally on your team. (Allies\ndeployed as cohorts using Pair Up do not\ncount.) All four allies must survive."
+  },
+  {
+    "key": "MID_MUSIC_NAME_BGM_MNS_FE18_12",
+    "value": "Past the Tumult"
+  },
+  {
+    "key": "MID_MUSIC_NAME_BGM_MNS_FE13_15",
+    "value": "\"Grima. It's all over...\""
+  },
+  {
+    "key": "MPID_響心オリンピア",
+    "value": "Olympia"
+  },
+  {
+    "key": "MPID_SEARCH_響心オリンピア",
+    "value": "Olympia"
+  },
+  {
+    "key": "MPID_魔器シロッコ",
+    "value": "Sirocco"
+  },
+  {
+    "key": "MPID_SEARCH_魔器シロッコ",
+    "value": "Sirocco"
+  },
+  {
+    "key": "MPID_ムウ",
+    "value": "Mu"
+  },
+  {
+    "key": "MPID_SEARCH_ムウ",
+    "value": "Mu"
+  },
+  {
+    "key": "MPID_救世ヴェロニカ",
+    "value": "Veronica"
+  },
+  {
+    "key": "MPID_SEARCH_救世ヴェロニカ",
+    "value": "Veronica"
+  },
+  {
+    "key": "MPID_バッカニア",
+    "value": "Buccar"
+  },
+  {
+    "key": "MPID_SEARCH_バッカニア",
+    "value": "Buccar"
+  },
+  {
+    "key": "MEID_スコール",
+    "value": "Sköll"
+  },
+  {
+    "key": "MPID_町娘",
+    "value": "Town Girl"
+  },
+  {
+    "key": "MPID_SEARCH_町娘",
+    "value": "Town Girl"
+  },
+  {
+    "key": "MPID_HONOR_響心オリンピア",
+    "value": "Bluest of Roses"
+  },
+  {
+    "key": "MPID_HONOR_魔器シロッコ",
+    "value": "The Fiery Wind"
+  },
+  {
+    "key": "MPID_HONOR_ムウ",
+    "value": "Young Seeker"
+  },
+  {
+    "key": "MPID_HONOR_救世ヴェロニカ",
+    "value": "Closing Miracle"
+  },
+  {
+    "key": "MPID_HONOR_バッカニア",
+    "value": "Demon Bear"
+  },
+  {
+    "key": "MEID_HONOR_スコール",
+    "value": "Ruinous Hunger"
+  },
+  {
+    "key": "MPID_H_響心オリンピア",
+    "value": "A beautiful priest of Kalla's temple. Feels a fiery\nsense of rivalry with Leda. Appears in Fire\nEmblem: Fortune's Weave."
+  },
+  {
+    "key": "MPID_H_魔器シロッコ",
+    "value": "A vulkan of Kalla's temple. A philanderer like no\nother. Easygoing though he is, his reverence for\nKalla is real. Appears in Fire Emblem: Fortune's\nWeave."
+  },
+  {
+    "key": "MPID_H_ムウ",
+    "value": "Traveling in search of her mother, whose letters\nhave stopped coming. Has a knack for creating\nrecipes for meals with medicinal qualities.\nAppears in Fire Emblem: Fortune's Weave."
+  },
+  {
+    "key": "MPID_H_救世ヴェロニカ",
+    "value": "Imperial princess of the Emblian Empire. Fights\nfor the world with power granted by Embla."
+  },
+  {
+    "key": "MPID_H_バッカニア",
+    "value": "An experienced warrior and bodyguard to Leda.\nThough he is taciturn, he is compassionate.\nAppears in Fire Emblem: Fortune's Weave."
+  },
+  {
+    "key": "MEID_H_スコール",
+    "value": "One of a pair who are together the second of\nthree stages of Ragnarök, the wolf of\nannihilation, the disaster that consumes\nthe realms. Partakes with gratitude and respect."
+  },
+  {
+    "key": "MPID_VOICE_響心オリンピア",
+    "value": "Madeline Dorroh"
+  },
+  {
+    "key": "MPID_VOICE_魔器シロッコ",
+    "value": "Daman Mills"
+  },
+  {
+    "key": "MPID_VOICE_ムウ",
+    "value": "Asante Mango"
+  },
+  {
+    "key": "MPID_VOICE_救世ヴェロニカ",
+    "value": "Wendee Lee"
+  },
+  {
+    "key": "MPID_VOICE_バッカニア",
+    "value": "Chris Okawa"
+  },
+  {
+    "key": "MEID_VOICE_スコール",
+    "value": "Tyler Yamabe"
+  },
+  {
+    "key": "MPID_VOICE_総選挙マリアンヌEX01",
+    "value": "Xanthe Huynh"
+  },
+  {
+    "key": "MPID_ILLUST_響心オリンピア",
+    "value": "Manabi Okada (岡田学彌)"
+  },
+  {
+    "key": "MPID_ILLUST_魔器シロッコ",
+    "value": "otton (オットン)"
+  },
+  {
+    "key": "MPID_ILLUST_ムウ",
+    "value": "∀ir"
+  },
+  {
+    "key": "MPID_ILLUST_救世ヴェロニカ",
+    "value": "Kozaki Yusuke (コザキユースケ)"
+  },
+  {
+    "key": "MPID_ILLUST_バッカニア",
+    "value": "so-taro (創-taro)"
+  },
+  {
+    "key": "MEID_ILLUST_スコール",
+    "value": "Maeshima Shigeki (前嶋重機)"
+  },
+  {
+    "key": "MPID_ILLUST_総選挙マリアンヌEX01",
+    "value": "TAKUBON (たくぼん)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1100a_color_01_救世ヴェロニカ",
+    "value": "Isolates foes and prevents them from\nhealing. Grants Cadenza to allies to\nhelp forge the future!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1100a_color_01_響心オリンピア",
+    "value": "Frequently triggers her powerful\nSpecial! The Blue Rose's zeal boosts\nallies' attack power!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1100a_color_01_魔器シロッコ",
+    "value": "If unit's and foe's HP are both odd or\neven, reduces damage from foe to 1.\nFollow-up attacks trigger Specials!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1100a_color_01_ムウ",
+    "value": "Quickly builds up her own and allies'\nAtk/Spd Great Talent! Able to deal up\nto +77 damage!"
+  },
+  {
+    "key": "MSID_第113迷宮の覇者1",
+    "value": "Squad Ace DI 1"
+  },
+  {
+    "key": "MSID_SEARCH_第113迷宮の覇者1",
+    "value": "Squad Ace DI 1"
+  },
+  {
+    "key": "MSID_第113迷宮の覇者2",
+    "value": "Squad Ace DI 2"
+  },
+  {
+    "key": "MSID_SEARCH_第113迷宮の覇者2",
+    "value": "Squad Ace DI 2"
+  },
+  {
+    "key": "MSID_第113迷宮の覇者3",
+    "value": "Squad Ace DI 3"
+  },
+  {
+    "key": "MSID_SEARCH_第113迷宮の覇者3",
+    "value": "Squad Ace DI 3"
+  },
+  {
+    "key": "MSID_妹思いの兄の槍",
+    "value": "Caring Lance"
+  },
+  {
+    "key": "MSID_SEARCH_妹思いの兄の槍",
+    "value": "Caring Lance"
+  },
+  {
+    "key": "MSID_男装の闘士の斧",
+    "value": "Disguise Axe"
+  },
+  {
+    "key": "MSID_SEARCH_男装の闘士の斧",
+    "value": "Disguise Axe"
+  },
+  {
+    "key": "MSID_歴戦の武の斧",
+    "value": "Veteran's Axe"
+  },
+  {
+    "key": "MSID_SEARCH_歴戦の武の斧",
+    "value": "Veteran's Axe"
+  },
+  {
+    "key": "MSID_閉ざせし救世の書",
+    "value": "Chosen Tome"
+  },
+  {
+    "key": "MSID_SEARCH_閉ざせし救世の書",
+    "value": "Chosen Tome"
+  },
+  {
+    "key": "MSID_魔器・銀雹の書",
+    "value": "Arcane Silverhail"
+  },
+  {
+    "key": "MSID_SEARCH_魔器・銀雹の書",
+    "value": "Arcane Silverhail"
+  },
+  {
+    "key": "MSID_碧き薔薇のビウエラ",
+    "value": "Bluest Vihuela"
+  },
+  {
+    "key": "MSID_SEARCH_碧き薔薇のビウエラ",
+    "value": "Bluest Vihuela"
+  },
+  {
+    "key": "MSID_食の連鎖の顎",
+    "value": "Apex Maw"
+  },
+  {
+    "key": "MSID_SEARCH_食の連鎖の顎",
+    "value": "Apex Maw"
+  },
+  {
+    "key": "MSID_正真・閉界",
+    "value": "Entombment"
+  },
+  {
+    "key": "MSID_SEARCH_正真・閉界",
+    "value": "Entombment"
+  },
+  {
+    "key": "MSID_風任せ",
+    "value": "Wind's Caprice"
+  },
+  {
+    "key": "MSID_SEARCH_風任せ",
+    "value": "Wind's Caprice"
+  },
+  {
+    "key": "MSID_攻撃魔防の吟詠",
+    "value": "Atk/Res Verse"
+  },
+  {
+    "key": "MSID_SEARCH_攻撃魔防の吟詠",
+    "value": "Atk/Res Verse"
+  },
+  {
+    "key": "MSID_負けず嫌い",
+    "value": "Competitive Zeal"
+  },
+  {
+    "key": "MSID_SEARCH_負けず嫌い",
+    "value": "Competitive Zeal"
+  },
+  {
+    "key": "MSID_魔刃使い・追撃鼓動",
+    "value": "Hexblade Pulse F"
+  },
+  {
+    "key": "MSID_SEARCH_魔刃使い・追撃鼓動",
+    "value": "Hexblade Pulse F"
+  },
+  {
+    "key": "MSID_真奮激・不治の幻煙",
+    "value": "Truly Instigated"
+  },
+  {
+    "key": "MSID_SEARCH_真奮激・不治の幻煙",
+    "value": "Truly Instigated"
+  },
+  {
+    "key": "MSID_霹靂閃電・追撃鼓動",
+    "value": "Thunder Pulse F"
+  },
+  {
+    "key": "MSID_SEARCH_霹靂閃電・追撃鼓動",
+    "value": "Thunder Pulse F"
+  },
+  {
+    "key": "MSID_響・魔の神髄・枷",
+    "value": "Demonic Echo"
+  },
+  {
+    "key": "MSID_SEARCH_響・魔の神髄・枷",
+    "value": "Demonic Echo"
+  },
+  {
+    "key": "MSID_H_第113迷宮の覇者1",
+    "value": "Grants HP+4, Atk/Res+2."
+  },
+  {
+    "key": "MSID_H_第113迷宮の覇者2",
+    "value": "Grants HP+5, Atk/Res+3."
+  },
+  {
+    "key": "MSID_H_第113迷宮の覇者3",
+    "value": "Grants HP+6, Atk/Res+4."
+  },
+  {
+    "key": "MSID_H_妹思いの兄の槍",
+    "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Atk/Def-7,\n【Sabotage】, and status preventing\ncounterattacks on closest foes and any foe\nwithin 2 spaces of those foes through their\nnext actions.\n\nGrants Atk/Spd/Def/Res+10 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), reduces damage from\nfoe's Specials by an additional 15 (excluding\narea-of-effect Specials), and restores 7 HP to\nunit when unit deals damage to foe during\ncombat.\n\n【Sabotage】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently."
+  },
+  {
+    "key": "MSID_H_妹思いの兄の槍_NOSKW",
+    "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Atk/Def-7,\n【Sabotage】, and status preventing\ncounterattacks on closest foes and any foe\nwithin 2 spaces of those foes through their\nnext actions.\n\nGrants Atk/Spd/Def/Res+10 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), reduces damage from\nfoe's Specials by an additional 15 (excluding\narea-of-effect Specials), and restores 7 HP to\nunit when unit deals damage to foe during\ncombat."
+  },
+  {
+    "key": "MSID_H_妹思いの兄の槍_SKWINFO",
+    "value": "【Sabotage】\nMSKW_混乱_短_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1100a_color",
+    "value": "Inflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently."
+  },
+  {
+    "key": "MSID_H_夏夜の夢の角R",
+    "value": "Grants Atk+11 to unit, inflicts Atk-11 on foe,\nunit deals +25 damage (excluding area-of-effect\nSpecials), and grants Special cooldown count-2\nto unit before foe's first attack during combat."
+  },
+  {
+    "key": "MSID_H_雷神トールハンマーR",
+    "value": "For unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+X\n(for unit, X = 10; for allies, X = 5) and decreases\nSpd difference necessary to make a follow-up\nattack by 10 during combat, and also, if unit or\nally initiates combat, unit or ally can make a\nfollow-up attack before foe's next attack.\n\nReduces damage from foe's attacks by 15\nduring combat (excluding area-of-effect\nSpecials)."
+  },
+  {
+    "key": "MSID_H_死斧グリトニルR",
+    "value": "$aAt start of player phase or enemy phase, grants\nAtk/Def+6,【Truly Incited】, and \"neutralizes\nfoe's bonuses during combat\" to unit and allies\nwithin 2 spaces of unit for 1 turn.\n\nInflicts Atk/Spd/Def-5 on foe, unit deals +25\ndamage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials).\n\n【Truly Incited】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8)."
+  },
+  {
+    "key": "MSID_H_死斧グリトニルR_NOSKW",
+    "value": "$aAt start of player phase or enemy phase, grants\nAtk/Def+6,【Truly Incited】, and \"neutralizes\nfoe's bonuses during combat\" to unit and allies\nwithin 2 spaces of unit for 1 turn.\n\nInflicts Atk/Spd/Def-5 on foe, unit deals +25\ndamage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials)."
+  },
+  {
+    "key": "MSID_H_死斧グリトニルR_SKWINFO",
+    "value": "【Truly Incited】\nMSKW_真奮激_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1100a_color",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8)."
+  },
+  {
+    "key": "MSID_H_軍師の諫言の杖R",
+    "value": "$aFor foes on the map whose Res < unit's Res at\nstart of combat, inflicts Atk/Def/Res-X\n(X = number of types of Bonus effects,\nexcluding stat bonuses, and Penalty effects,\nexcluding stat penalties, active on player team\nand enemy team; max 7) and reduces the\npercentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% during combat\n(excluding area-of-effect Specials), and those\nfoes cannot recover HP during or after combat\n(when an effect such as 【Feud】is triggered\nfor allies, excluding unit, that effect will also\nneutralize this skill's \"cannot recover HP after\ncombat\" effect on their foes).\n\nGrants Atk/Spd/Def/Res+10 to unit and unit\ndeals +25 damage during combat (excluding\narea-of-effect Specials).\n\n【Feud】\nDisables all ally skills (excluding unit's)\nduring combat."
+  },
+  {
+    "key": "MSID_H_軍師の諫言の杖R_NOSKW",
+    "value": "$aFor foes on the map whose Res < unit's Res at\nstart of combat, inflicts Atk/Def/Res-X\n(X = number of types of Bonus effects,\nexcluding stat bonuses, and Penalty effects,\nexcluding stat penalties, active on player team\nand enemy team; max 7) and reduces the\npercentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% during combat\n(excluding area-of-effect Specials), and those\nfoes cannot recover HP during or after combat\n(when an effect such as 【Feud】is triggered\nfor allies, excluding unit, that effect will also\nneutralize this skill's \"cannot recover HP after\ncombat\" effect on their foes).\n\nGrants Atk/Spd/Def/Res+10 to unit and unit\ndeals +25 damage during combat (excluding\narea-of-effect Specials)."
+  },
+  {
+    "key": "MSID_H_軍師の諫言の杖R_SKWINFO",
+    "value": "【Feud】\nMSKW_暗闘_短_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_暗闘_短_Data_v1100a_color",
+    "value": "Disables all ally skills (excluding unit's)\nduring combat."
+  },
+  {
+    "key": "MSID_H_妹思いの兄の槍R",
+    "value": "$aEnables【Canto (Dist. +1; Max ４)】.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+25 damage (excluding area-of-effect Specials),\nand unit makes a guaranteed follow-up attack\nduring combat.\n\n【Canto (Dist. +1; Max ４)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)"
+  },
+  {
+    "key": "MSID_H_妹思いの兄の槍R_NOSKW",
+    "value": "$aEnables【Canto (Dist. +1; Max ４)】.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+25 damage (excluding area-of-effect Specials),\nand unit makes a guaranteed follow-up attack\nduring combat."
+  },
+  {
+    "key": "MSID_H_妹思いの兄の槍R_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1100a_color",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)"
+  },
+  {
+    "key": "MSID_H_男装の闘士の斧",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of turn, grants Atk/Spd\n【Great Talent】+2 to unit and allies within 3\nrows or 3 columns centered on unit.\n\nAfter combat, if unit attacked, grants\nAtk/Spd【Great Talent】+4 to unit and allies\nwithin 3 rows or 3 columns centered on unit.\n\nGrants Atk/Spd/Def/Res+15 to unit, neutralizes\nfoe's bonuses, and unit deals damage = 25 +\ntotal value of Atk/Spd【Great Talent】(excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by 15 (excluding area-of-effect\nSpecials), reduces damage from foe's Specials\nby an additional 15 (excluding area-of-effect\nSpecials), and reduces the percentage of foe's\nnon-Special \"reduce damage by X%\" skills by\n50% during combat (excluding area-of-effect\nSpecials).\n\n(This skill grants max of【Great Talent】+20\nfor unit and【Great Talent】+10 for allies.)\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
+  },
+  {
+    "key": "MSID_H_男装の闘士の斧_NOSKW",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of turn, grants Atk/Spd\n【Great Talent】+2 to unit and allies within 3\nrows or 3 columns centered on unit.\n\nAfter combat, if unit attacked, grants\nAtk/Spd【Great Talent】+4 to unit and allies\nwithin 3 rows or 3 columns centered on unit.\n\nGrants Atk/Spd/Def/Res+15 to unit, neutralizes\nfoe's bonuses, and unit deals damage = 25 +\ntotal value of Atk/Spd【Great Talent】(excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by 15 (excluding area-of-effect\nSpecials), reduces damage from foe's Specials\nby an additional 15 (excluding area-of-effect\nSpecials), and reduces the percentage of foe's\nnon-Special \"reduce damage by X%\" skills by\n50% during combat (excluding area-of-effect\nSpecials).\n\n(This skill grants max of【Great Talent】+20\nfor unit and【Great Talent】+10 for allies.)"
+  },
+  {
+    "key": "MSID_H_男装の闘士の斧_SKWINFO",
+    "value": "【Great Talent】\nMSKW_大器_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_大器_Data_v1100a_color",
+    "value": "Adds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
+  },
+  {
+    "key": "MSID_H_歴戦の武の斧",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\ngrants Atk/Def+6,【Fringe Bonus】,\nand \"Special cooldown charge +1 per attack\nduring combat (only highest value applied;\ndoes not stack)\" to unit and allies within 2\nspaces of unit for 1 turn.\n\nAt start of enemy phase, grants\n【Physical Twin Save】to unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials),\nreduces damage from foe's Specials by an\nadditional 15 (excluding area-of-effect\nSpecials), and unit makes a guaranteed\nfollow-up attack during combat. If foe initiates\ncombat, calculates damage from unit's attacks\nat 150% and calculates damage from foe's\nattacks at 80% during combat (excluding\narea-of-effect Specials; this calculation stacks\nwith other effects that calculate damage at X%\nsuch as Potent Follow).\n\n【Fringe Bonus】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently.\n\n【Physical Twin Save】\nIf a sword, lance, axe, bow, dagger, or beast\nfoe initiates combat against an ally within 2\nspaces of unit, triggers Savior on unit (triggers\nonly if unit is not equipped with a skill that can\ntrigger another Savior effect; if unit is granted\nmultiple statuses that enable \"Savior\" effects to\ntrigger, Savior will not trigger).\n\nIf foe uses sword, lance, axe, bow, dagger,\nor beast damage, disables foe's effects that\n\"calculate damage using the lower of foe's\nDef or Res\" (including area-of-effect Specials),\nand any \"reduces damage by X%\" effect that\ncan be triggered only once per combat by\nunit's equipped Special skill can be triggered\nup to twice per combat during combat\n(excludes boosted Special effects from\nengaging; only highest value applied; does\nnot stack)."
+  },
+  {
+    "key": "MSID_H_歴戦の武の斧_NOSKW",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\ngrants Atk/Def+6,【Fringe Bonus】,\nand \"Special cooldown charge +1 per attack\nduring combat (only highest value applied;\ndoes not stack)\" to unit and allies within 2\nspaces of unit for 1 turn.\n\nAt start of enemy phase, grants\n【Physical Twin Save】to unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials),\nreduces damage from foe's Specials by an\nadditional 15 (excluding area-of-effect\nSpecials), and unit makes a guaranteed\nfollow-up attack during combat. If foe initiates\ncombat, calculates damage from unit's attacks\nat 150% and calculates damage from foe's\nattacks at 80% during combat (excluding\narea-of-effect Specials; this calculation stacks\nwith other effects that calculate damage at X%\nsuch as Potent Follow)."
+  },
+  {
+    "key": "MSID_H_歴戦の武の斧_SKWINFO",
+    "value": "【Fringe Bonus】\nMSKW_真強化増幅_Data_v1100a_color\n【Physical Twin Save】\nMSKW_護り手・理・双_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_真強化増幅_Data_v1100a_color",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently."
+  },
+  {
+    "key": "MSKW_護り手・理・双_Data_v1100a_color",
+    "value": "If a sword, lance, axe, bow, dagger, or beast\nfoe initiates combat against an ally within 2\nspaces of unit, triggers Savior on unit (triggers\nonly if unit is not equipped with a skill that can\ntrigger another Savior effect; if unit is granted\nmultiple statuses that enable \"Savior\" effects to\ntrigger, Savior will not trigger).\n\nIf foe uses sword, lance, axe, bow, dagger,\nor beast damage, disables foe's effects that\n\"calculate damage using the lower of foe's\nDef or Res\" (including area-of-effect Specials),\nand any \"reduces damage by X%\" effect that\ncan be triggered only once per combat by\nunit's equipped Special skill can be triggered\nup to twice per combat during combat\n(excludes boosted Special effects from\nengaging; only highest value applied; does\nnot stack)."
+  },
+  {
+    "key": "MSID_H_閉ざせし救世の書",
+    "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\nAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\ngrants【Resonance: Blades】,【Anathema】,\nand【Preempt Pulse】to unit and allies\nwithin 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\nUnit can use the following【Range+ Style】:\n――――――― Chosen Tome Style ―――――――\nUnit can attack foes 3 spaces away (unit\ncannot attack foes 2 spaces away).\n\nDecreases Spd difference necessary for unit to\nmake a follow-up attack by 10 during combat.\nThis Style can be used only once per turn.\n―――――――――――――――――――――――――\n\n【Canto (Dist.; Max ３, Min １)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)\n\n【Resonance: Blades】\nGrants Atk/Spd+4 during combat.\n\n【Anathema】\nInflicts Spd/Def/Res-4 on foes within 3 spaces\nof unit during combat.\n\n【Preempt Pulse】\nGrants Special cooldown count-1 to unit\nbefore unit's first attack during combat.\n\n【Range+ Style】\nChange Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style.\n\nCannot move through spaces within X spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill;\nX = unit's Range when using this Style).\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored\nwith Range = unit's Range prior to using this\nStyle, foe can counterattack regardless of\nunit's range, or foe's Range is the same as the\ndistance between unit and foe. After-combat\nmovement effects do not occur. Skill effect's\nRange is treated as the unit's Range prior to\nusing this Style."
+  },
+  {
+    "key": "MSID_H_閉ざせし救世の書_NOSKW",
+    "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\nAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\ngrants【Resonance: Blades】,【Anathema】,\nand【Preempt Pulse】to unit and allies\nwithin 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\nUnit can use the following【Range+ Style】:\n――――――― Chosen Tome Style ―――――――\nUnit can attack foes 3 spaces away (unit\ncannot attack foes 2 spaces away).\n\nDecreases Spd difference necessary for unit to\nmake a follow-up attack by 10 during combat.\nThis Style can be used only once per turn.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_閉ざせし救世の書_SKWINFO",
+    "value": "【Canto (Dist.; Max ３, Min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1100a_color\n【Resonance: Blades】\nMSKW_双界効果・刃_短_Data_v1100a_color\n【Anathema】\nMSKW_赤の呪い_Data_v1100a_color\n【Preempt Pulse】\nMSKW_初撃の鼓動_Data_v1100a_color\n【Range+ Style】\nMSKW_スタイル_射程＋_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1100a_color",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)"
+  },
+  {
+    "key": "MSKW_双界効果・刃_短_Data_v1100a_color",
+    "value": "Grants Atk/Spd+4 during combat."
+  },
+  {
+    "key": "MSKW_赤の呪い_Data_v1100a_color",
+    "value": "Inflicts Spd/Def/Res-4 on foes within 3 spaces\nof unit during combat."
+  },
+  {
+    "key": "MSKW_初撃の鼓動_Data_v1100a_color",
+    "value": "Grants Special cooldown count-1 to unit\nbefore unit's first attack during combat."
+  },
+  {
+    "key": "MSKW_スタイル_射程＋_Data_v1100a_color",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style.\n\nCannot move through spaces within X spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill;\nX = unit's Range when using this Style).\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored\nwith Range = unit's Range prior to using this\nStyle, foe can counterattack regardless of\nunit's range, or foe's Range is the same as the\ndistance between unit and foe. After-combat\nmovement effects do not occur. Skill effect's\nRange is treated as the unit's Range prior to\nusing this Style."
+  },
+  {
+    "key": "MSID_H_魔器・銀雹の書",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\n\nAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Res-7,\n【Exposure】, and【Sabotage】on closest foes\nand any foes within 2 spaces of those foes\nthrough their next actions.\n\nGrants Atk/Spd/Def/Res+16 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials), and restores 10 HP to\nunit after combat.\n\nUnit can use the following【Range+ Arcane Style】:\n―――――― Arcane Silverhail Style ―――――――\nUnit can attack foes 3 spaces away\n(unit cannot attack foes 2 spaces away).\n\nUnit deals +10 damage during combat\n(excluding area-of-effect Specials). This Style\ncan be used only once per turn.\n―――――――――――――――――――――――――\n\n【Exposure】\nFoe's attacks deal +10 damage.\n\n【Sabotage】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently.\n\n【Range+ Arcane Style】\nChange Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit is\ntaking an action. If unit is deployed using\nPair Up or is equipped with skills (excluding\nstatus effects) that can trigger other Styles,\nthis arcane weapon's Style does not take\neffect (the Styles of the other skills can\nstill be triggered).\n\nCannot move through spaces within X spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill;\nX = unit's Range when using this Style).\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored\nwith Range = unit's Range prior to using this\nStyle, foe can counterattack regardless of\nunit's range, or foe's Range is the same as the\ndistance between unit and foe. After-combat\nmovement effects do not occur. Skill effect's\nRange is treated as the unit's Range prior to\nusing this Style."
+  },
+  {
+    "key": "MSID_H_魔器・銀雹の書_NOSKW",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\n\nAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Res-7,\n【Exposure】, and【Sabotage】on closest foes\nand any foes within 2 spaces of those foes\nthrough their next actions.\n\nGrants Atk/Spd/Def/Res+16 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials), and restores 10 HP to\nunit after combat.\n\nUnit can use the following【Range+ Arcane Style】:\n―――――― Arcane Silverhail Style ―――――――\nUnit can attack foes 3 spaces away\n(unit cannot attack foes 2 spaces away).\n\nUnit deals +10 damage during combat\n(excluding area-of-effect Specials). This Style\ncan be used only once per turn.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_魔器・銀雹の書_SKWINFO",
+    "value": "【Exposure】\nMSKW_弱点露呈_Data_v1100a_color\n【Sabotage】\nMSKW_混乱_短_Data_v1100a_color\n【Range+ Arcane Style】\nMSKW_スタイル_魔器_射程＋_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1100a_color",
+    "value": "Foe's attacks deal +10 damage."
+  },
+  {
+    "key": "MSKW_スタイル_魔器_射程＋_Data_v1100a_color",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit is\ntaking an action. If unit is deployed using\nPair Up or is equipped with skills (excluding\nstatus effects) that can trigger other Styles,\nthis arcane weapon's Style does not take\neffect (the Styles of the other skills can\nstill be triggered).\n\nCannot move through spaces within X spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill;\nX = unit's Range when using this Style).\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored\nwith Range = unit's Range prior to using this\nStyle, foe can counterattack regardless of\nunit's range, or foe's Range is the same as the\ndistance between unit and foe. After-combat\nmovement effects do not occur. Skill effect's\nRange is treated as the unit's Range prior to\nusing this Style."
+  },
+  {
+    "key": "MSID_H_碧き薔薇のビウエラ",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase, grants\nAtk/Res+6,【Empathy】, and【Treachery】\nto unit and allies within 2 spaces of unit for 1\nturn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials). If unit's HP > 1 and\nfoe would reduce unit's HP to 0, unit survives\nwith 1 HP (once per combat; does not stack\nwith non-Special effects that allow unit to\nsurvive with 1 HP if foe's attack would reduce\nHP to 0).\n\nUnit can use the following【Range+ Style】:\n―――――― Ardent Nosferatu Style ――――――\nUnit can attack foes 3 spaces away (unit\ncannot attack foes 2 spaces away).\n\nGrants Atk+7 to unit, neutralizes【Deep Wounds】,\nand restores 10 HP to unit when unit deals\ndamage to foe during combat. This Style can\nbe used only once per turn.\n―――――――――――――――――――――――――\n\n【Empathy】\nGrants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7).\n\n【Treachery】\nUnit deals additional damage = total bonuses\non unit.\n\n【Range+ Style】\nChange Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style.\n\nCannot move through spaces within X spaces\nof foe that has triggered the Bulwark effect\n(does not apply if unit has a Pass skill;\nX = unit's Range when using this Style).\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe is armored\nwith Range = unit's Range prior to using this\nStyle, foe can counterattack regardless of\nunit's range, or foe's Range is the same as the\ndistance between unit and foe. After-combat\nmovement effects do not occur. Skill effect's\nRange is treated as the unit's Range prior to\nusing this Style.\n\n【Deep Wounds】\nUnit's HP cannot be healed through its\nnext action."
+  },
+  {
+    "key": "MSID_H_碧き薔薇のビウエラ_NOSKW",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase, grants\nAtk/Res+6,【Empathy】, and【Treachery】\nto unit and allies within 2 spaces of unit for 1\nturn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials). If unit's HP > 1 and\nfoe would reduce unit's HP to 0, unit survives\nwith 1 HP (once per combat; does not stack\nwith non-Special effects that allow unit to\nsurvive with 1 HP if foe's attack would reduce\nHP to 0).\n\nUnit can use the following【Range+ Style】:\n―――――― Ardent Nosferatu Style ――――――\nUnit can attack foes 3 spaces away (unit\ncannot attack foes 2 spaces away).\n\nGrants Atk+7 to unit, neutralizes【Deep Wounds】,\nand restores 10 HP to unit when unit deals\ndamage to foe during combat. This Style can\nbe used only once per turn.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_碧き薔薇のビウエラ_SKWINFO",
+    "value": "【Empathy】\nMSKW_多感_補足短_Data_v1100a_color\n【Treachery】\nMSKW_強化ダメージ＋_短_Data_v1100a_color\n【Range+ Style】\nMSKW_スタイル_射程＋_Data_v1100a_color\n【Deep Wounds】\nMSKW_回復不可_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1100a_color",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7)."
+  },
+  {
+    "key": "MSKW_強化ダメージ＋_短_Data_v1100a_color",
+    "value": "Unit deals additional damage = total bonuses\non unit."
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1100a_color",
+    "value": "Unit's HP cannot be healed through its\nnext action."
+  },
+  {
+    "key": "MSID_H_食の連鎖の顎",
+    "value": "$aEffect:【Beast (Armored)】\nAccelerates Special trigger (cooldown count-1).\n\nAt start of turn, grants Atk/Def/Res\n【Great Talent】+2 to unit and allies within 3 rows\nor 3 columns centered on unit.\n\nAfter combat, if unit attacked, grants\nAtk/Def/Res【Great Talent】+4 to unit and allies\nwithin 3 rows or 3 columns centered on unit.\n\nAt start of player phase or enemy phase,\ngrants Def/Res+6,【Fringe Bonus】, and【Drain Cancel】\nto unit and allies within 2 spaces of unit for\n1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials).\n\nIf unit initiates combat, if foe initiates combat\nand the number of spaces from unit's space\nto foe's space ≥ 4, or if it is unit's first or\nsecond combat this turn initiated by foe where\nthe number of spaces from unit's space to\nfoe's space ≤ 3, reduces damage from foe's\nfollow-up attack to a maximum of 1 during\ncombat.\n\n(This skill grants max of【Great Talent】+20\nfor unit and【Great Talent】+10 for allies.)\n\n【Beast (Armored)】\nAt start of turn, if unit is adjacent to only beast\nor dragon allies or if unit is not adjacent to any\nally, unit transforms (otherwise, unit reverts).\nIf unit transforms, grants Atk+2, and unit can\ncounterattack regardless of foe's range.\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects).\n\n【Fringe Bonus】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently.\n\n【Drain Cancel】\nGrants Atk/Spd/Def/Res+4 to unit during\ncombat.\n\nWhen a foe triggers both \"grants the Bonus\neffects active on foe\" and \"neutralizes any\nBonus active on foe\" effects from skills such\nas Essence Drain on unit with this status active,\nprevents those effects on unit and other targets\nand neutralizes any Bonus effects active on\nthat foe (does not neutralize Bonus effects\napplied at the same time)."
+  },
+  {
+    "key": "MSID_H_食の連鎖の顎_NOSKW",
+    "value": "$aEffect:【Beast (Armored)】\nAccelerates Special trigger (cooldown count-1).\n\nAt start of turn, grants Atk/Def/Res\n【Great Talent】+2 to unit and allies within 3 rows\nor 3 columns centered on unit.\n\nAfter combat, if unit attacked, grants\nAtk/Def/Res【Great Talent】+4 to unit and allies\nwithin 3 rows or 3 columns centered on unit.\n\nAt start of player phase or enemy phase,\ngrants Def/Res+6,【Fringe Bonus】, and【Drain Cancel】\nto unit and allies within 2 spaces of unit for\n1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials).\n\nIf unit initiates combat, if foe initiates combat\nand the number of spaces from unit's space\nto foe's space ≥ 4, or if it is unit's first or\nsecond combat this turn initiated by foe where\nthe number of spaces from unit's space to\nfoe's space ≤ 3, reduces damage from foe's\nfollow-up attack to a maximum of 1 during\ncombat.\n\n(This skill grants max of【Great Talent】+20\nfor unit and【Great Talent】+10 for allies.)"
+  },
+  {
+    "key": "MSID_H_食の連鎖の顎_SKWINFO",
+    "value": "【Beast (Armored)】\nMSKW_化身重装_Data_v1100a_color\n【Great Talent】\nMSKW_大器_Data_v1100a_color\n【Fringe Bonus】\nMSKW_真強化増幅_Data_v1100a_color\n【Drain Cancel】\nMSKW_状態奪取無効_短_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_化身重装_Data_v1100a_color",
+    "value": "At start of turn, if unit is adjacent to only beast\nor dragon allies or if unit is not adjacent to any\nally, unit transforms (otherwise, unit reverts).\nIf unit transforms, grants Atk+2, and unit can\ncounterattack regardless of foe's range."
+  },
+  {
+    "key": "MSKW_状態奪取無効_短_Data_v1100a_color",
+    "value": "Grants Atk/Spd/Def/Res+4 to unit during\ncombat.\n\nWhen a foe triggers both \"grants the Bonus\neffects active on foe\" and \"neutralizes any\nBonus active on foe\" effects from skills such\nas Essence Drain on unit with this status active,\nprevents those effects on unit and other targets\nand neutralizes any Bonus effects active on\nthat foe (does not neutralize Bonus effects\napplied at the same time)."
+  },
+  {
+    "key": "MSID_H_正真・閉界",
+    "value": "$aBoosts damage by X% of unit's Atk when\nSpecial triggers (if Penalty effects are\nactive on foe, X = 80; otherwise, X = 70).\n\nAt start of turn and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Res-7,\n【Feud】, and【Sabotage】on closest foes\nand any foes within 2 spaces of those foes\nthrough their next actions.\n\nReduces damage from foe's attacks by Y%\n(if unit initiates combat, Y = number of foes\nwithin 2 spaces of target with【Feud】active,\nincluding target, × 10, + 40, max 80; otherwise,\nY = 40; excluding area-of-effect Specials) and\ndisables skills of all foes excluding foe in\ncombat during combat. If decreasing the Spd\ndifference necessary to make a follow-up attack\nby 10 would allow unit to trigger a follow-up\nattack (excluding guaranteed or prevented\nfollow-ups), triggers【Potent Follow 100%】\nduring combat.\n\nIf unit or ally on the map initiates combat and\nthe Feud effect triggers on foe during that\ncombat, enables【Cadenza】against any foe\nwithin Z spaces of unit or ally after combat\n(excluding after【Cadenza】; Z = attack range\nof unit or ally who triggers Cadenza +1; once\nper turn for whole team; the \"Feud effect\"\napplies to both the【Feud】status effect and\nother effects that disable the skills of all foes\nexcept foe in combat, but not to effects that\ndisable skills of all foes of a certain color).\n\n【Feud】\nDisables all ally skills (excluding unit's)\nduring combat.\n\n【Sabotage】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently.\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack).\n\n【Cadenza】\nAfter combat initiated by unit (after\npost-combat skills are triggered; before\npost-action skills and Canto are triggered;\nPenalty effects that last through unit's action\nare neutralized), unit can attack foe again\nonce, within a specified distance, regardless\nof unit's Range.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe can\ncounterattack regardless of unit's Range,\nunit's Range = foe's Range, or foe's Range is\nthe same as the distance between unit and\nfoe. Skill effect's Range is determined by\nunit's weapon's Range. Unit's space before\nmovement and unit's remaining movement\nreferenced by the skill remain the same as\nbefore Cadenza. Unit cannot move, use Style,\nor attack structures; unit's area-of-effect\nSpecials cannot be triggered, and after-combat\nmovement effects do not occur. If unit uses\nCadenza on foe that is within range of another\nCadenza effect, Cadenza is treated as if having\nbeen triggered, including the other effect.\nOnly highest value applied; does not stack.\nDoes not trigger when affected by effects of\nForesight Snare or traps in Aether Raids.\nCadenza can be used only once per turn for\nplayer team in Summoner Duels. Does not\ntrigger in Pawns of Loki."
+  },
+  {
+    "key": "MSID_H_正真・閉界_NOSKW",
+    "value": "$aBoosts damage by X% of unit's Atk when\nSpecial triggers (if Penalty effects are\nactive on foe, X = 80; otherwise, X = 70).\n\nAt start of turn and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Res-7,\n【Feud】, and【Sabotage】on closest foes\nand any foes within 2 spaces of those foes\nthrough their next actions.\n\nReduces damage from foe's attacks by Y%\n(if unit initiates combat, Y = number of foes\nwithin 2 spaces of target with【Feud】active,\nincluding target, × 10, + 40, max 80; otherwise,\nY = 40; excluding area-of-effect Specials) and\ndisables skills of all foes excluding foe in\ncombat during combat. If decreasing the Spd\ndifference necessary to make a follow-up attack\nby 10 would allow unit to trigger a follow-up\nattack (excluding guaranteed or prevented\nfollow-ups), triggers【Potent Follow 100%】\nduring combat.\n\nIf unit or ally on the map initiates combat and\nthe Feud effect triggers on foe during that\ncombat, enables【Cadenza】against any foe\nwithin Z spaces of unit or ally after combat\n(excluding after【Cadenza】; Z = attack range\nof unit or ally who triggers Cadenza +1; once\nper turn for whole team; the \"Feud effect\"\napplies to both the【Feud】status effect and\nother effects that disable the skills of all foes\nexcept foe in combat, but not to effects that\ndisable skills of all foes of a certain color)."
+  },
+  {
+    "key": "MSID_H_正真・閉界_SKWINFO",
+    "value": "【Feud】\nMSKW_暗闘_短_Data_v1100a_color\n【Sabotage】\nMSKW_混乱_短_Data_v1100a_color\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1100a_color\n【Cadenza】\nMSKW_再攻撃_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1100a_color",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
+  },
+  {
+    "key": "MSKW_再攻撃_Data_v1100a_color",
+    "value": "After combat initiated by unit (after\npost-combat skills are triggered; before\npost-action skills and Canto are triggered;\nPenalty effects that last through unit's action\nare neutralized), unit can attack foe again\nonce, within a specified distance, regardless\nof unit's Range.\n\nUnit suffers a counterattack if any of the\nfollowing conditions are met: foe can\ncounterattack regardless of unit's Range,\nunit's Range = foe's Range, or foe's Range is\nthe same as the distance between unit and\nfoe. Skill effect's Range is determined by\nunit's weapon's Range. Unit's space before\nmovement and unit's remaining movement\nreferenced by the skill remain the same as\nbefore Cadenza. Unit cannot move, use Style,\nor attack structures; unit's area-of-effect\nSpecials cannot be triggered, and after-combat\nmovement effects do not occur. If unit uses\nCadenza on foe that is within range of another\nCadenza effect, Cadenza is treated as if having\nbeen triggered, including the other effect.\nOnly highest value applied; does not stack.\nDoes not trigger when affected by effects of\nForesight Snare or traps in Aether Raids.\nCadenza can be used only once per turn for\nplayer team in Summoner Duels. Does not\ntrigger in Pawns of Loki."
+  },
+  {
+    "key": "MSID_H_風任せ",
+    "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants【Drain Cancel】and\n\"neutralizes foe's bonuses during combat\" to\nunit, target or targeting ally, and allies within 2\nspaces of unit and target or targeting ally after\nmovement for 1 turn.\n\nAfter Canto (including cases where action is\nended due to Canto Control), if unit has used\nan Assist skill on the current turn, grants\nanother action to unit and re-enables Canto\n(once per turn; does not trigger when affected\nby effects of traps in Aether Raids during\nCanto).\n\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat. If\ndecreasing the Spd difference necessary to\nmake a follow-up attack by 10 would allow\nunit to trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\nAt start of combat, if unit's and foe's HP are\nboth odd or both even numbers, reduces\ndamage from foe's attacks to a maximum of 1\nduring combat (this effect triggers if unit\ninitiates combat or it is unit's first or second\ncombat this turn initiated by foe where the HP\nconditional is met; excluding area-of-effect\nSpecials).\n\n【Canto (Dist.; Max ３, Min １)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)\n\n【Drain Cancel】\nGrants Atk/Spd/Def/Res+4 to unit during\ncombat.\n\nWhen a foe triggers both \"grants the Bonus\neffects active on foe\" and \"neutralizes any\nBonus active on foe\" effects from skills such\nas Essence Drain on unit with this status active,\nprevents those effects on unit and other targets\nand neutralizes any Bonus effects active on\nthat foe (does not neutralize Bonus effects\napplied at the same time).\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
+  },
+  {
+    "key": "MSID_H_風任せ_NOSKW",
+    "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants【Drain Cancel】and\n\"neutralizes foe's bonuses during combat\" to\nunit, target or targeting ally, and allies within 2\nspaces of unit and target or targeting ally after\nmovement for 1 turn.\n\nAfter Canto (including cases where action is\nended due to Canto Control), if unit has used\nan Assist skill on the current turn, grants\nanother action to unit and re-enables Canto\n(once per turn; does not trigger when affected\nby effects of traps in Aether Raids during\nCanto).\n\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat. If\ndecreasing the Spd difference necessary to\nmake a follow-up attack by 10 would allow\nunit to trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\nAt start of combat, if unit's and foe's HP are\nboth odd or both even numbers, reduces\ndamage from foe's attacks to a maximum of 1\nduring combat (this effect triggers if unit\ninitiates combat or it is unit's first or second\ncombat this turn initiated by foe where the HP\nconditional is met; excluding area-of-effect\nSpecials)."
+  },
+  {
+    "key": "MSID_H_風任せ_SKWINFO",
+    "value": "【Canto (Dist.; Max ３, Min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1100a_color\n【Drain Cancel】\nMSKW_状態奪取無効_短_Data_v1100a_color\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1100a_color"
+  },
+  {
+    "key": "MSID_H_攻撃魔防の吟詠",
+    "value": "If unit initiates combat or is within 3 spaces of\nan ally, grants bonus to unit's Atk/Res = unit's\nmaximum Special cooldown count value + 8,\nunit deals damage = unit's maximum Special\ncooldown count value × X (excluding\narea-of-effect Specials; when Special triggers,\nX = 5; otherwise, X = 3), reduces damage from\nfoe's first attack by 7 (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first and\nsecond strikes), and neutralizes effects that\ninflict \"Special cooldown charge -X\" on unit\nduring combat."
+  },
+  {
+    "key": "MSID_H_負けず嫌い",
+    "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nIf a skill compares unit's Res to a foe's or ally's\nRes, treats unit's Res as if granted +5.\n\nFor foes on the map whose Res < unit's Res at\nstart of combat, inflicts Atk/Spd/Def/Res-Y\n(Y = number of types of Bonus effects,\nexcluding stat bonuses, and Penalty effects,\nexcluding stat penalties, active on player team\nand enemy team; max 7), reduces the\npercentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% (excluding\narea-of-effect Specials), and foe suffers +10\ndamage during combat (excluding\narea-of-effect Specials).\n\nGrants Atk+Z to unit (Z = unit's max Special\ncooldown count value × 4), inflicts\nAtk/Spd/Res-5 on foe, reduces damage from\nfoe's attacks by 20% of unit's Res (excluding\narea-of-effect Specials), grants Special\ncooldown count-2 to unit before unit's first\nattack, and grants Special cooldown count-2 to\nunit before unit's first follow-up attack during\ncombat. If unit's Spd + Res ≥ foe's Spd +\nRes - 10, triggers【Potent Follow X%】\nduring combat (if unit cannot perform follow-up\nand attack twice, X = 100; otherwise, X = 50).\n\n【Canto (Dist.; Max ３, Min １)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)\n\n【Potent Follow X%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = X% of unit's normal\nattack damage (if unit cannot make a follow-up\nattack, this effect triggers when the standard\nfollow-up attack would occur; this effect is\ntreated like a follow-up attack, so effects like\n\"reduce damage by X%\" still apply, but this\neffect is not affected by effects that prevent\nfollow-ups or \"attacks twice\" effects; only\nhighest value applied; does not stack)."
+  },
+  {
+    "key": "MSID_H_負けず嫌い_NOSKW",
+    "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nIf a skill compares unit's Res to a foe's or ally's\nRes, treats unit's Res as if granted +5.\n\nFor foes on the map whose Res < unit's Res at\nstart of combat, inflicts Atk/Spd/Def/Res-Y\n(Y = number of types of Bonus effects,\nexcluding stat bonuses, and Penalty effects,\nexcluding stat penalties, active on player team\nand enemy team; max 7), reduces the\npercentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% (excluding\narea-of-effect Specials), and foe suffers +10\ndamage during combat (excluding\narea-of-effect Specials).\n\nGrants Atk+Z to unit (Z = unit's max Special\ncooldown count value × 4), inflicts\nAtk/Spd/Res-5 on foe, reduces damage from\nfoe's attacks by 20% of unit's Res (excluding\narea-of-effect Specials), grants Special\ncooldown count-2 to unit before unit's first\nattack, and grants Special cooldown count-2 to\nunit before unit's first follow-up attack during\ncombat. If unit's Spd + Res ≥ foe's Spd +\nRes - 10, triggers【Potent Follow X%】\nduring combat (if unit cannot perform follow-up\nand attack twice, X = 100; otherwise, X = 50)."
+  },
+  {
+    "key": "MSID_H_負けず嫌い_SKWINFO",
+    "value": "【Canto (Dist.; Max ３, Min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1100a_color\n【Potent Follow X%】\nMSKW_神速追撃：ダメージ○％_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ○％_Data_v1100a_color",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = X% of unit's normal\nattack damage (if unit cannot make a follow-up\nattack, this effect triggers when the standard\nfollow-up attack would occur; this effect is\ntreated like a follow-up attack, so effects like\n\"reduce damage by X%\" still apply, but this\neffect is not affected by effects that prevent\nfollow-ups or \"attacks twice\" effects; only\nhighest value applied; does not stack)."
+  },
+  {
+    "key": "MSID_H_魔刃使い・追撃鼓動",
+    "value": "$aAt start of player phase or enemy phase, grants\n【Hexblade】and【Atk Liberate】to unit and\nsword, lance, axe, bow, dagger, or beast allies\nwithin 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+4 to unit, unit deals\n+5 damage (excluding area-of-effect Specials),\nreduces damage from foe's first attack by 5\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes), and\ngrants Special cooldown count-2 to unit before\nunit's first follow-up attack during combat.\n\n【Hexblade】\nCalculates damage using the lower of foe's\nDef or Res during combat for 1 turn (including\ndamage dealt by Specials before combat).\n\n【Atk Liberate】\nGrants bonus to Atk during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSID_H_魔刃使い・追撃鼓動_NOSKW",
+    "value": "$aAt start of player phase or enemy phase, grants\n【Hexblade】and【Atk Liberate】to unit and\nsword, lance, axe, bow, dagger, or beast allies\nwithin 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+4 to unit, unit deals\n+5 damage (excluding area-of-effect Specials),\nreduces damage from foe's first attack by 5\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes), and\ngrants Special cooldown count-2 to unit before\nunit's first follow-up attack during combat."
+  },
+  {
+    "key": "MSID_H_魔刃使い・追撃鼓動_SKWINFO",
+    "value": "【Hexblade】\nMSKW_魔刃_Data_v1100a_color\n【Atk Liberate】\nMSKW_攻撃の解放_短_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_魔刃_Data_v1100a_color",
+    "value": "Calculates damage using the lower of foe's\nDef or Res during combat for 1 turn (including\ndamage dealt by Specials before combat)."
+  },
+  {
+    "key": "MSKW_攻撃の解放_短_Data_v1100a_color",
+    "value": "Grants bonus to Atk during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSID_H_真奮激・不治の幻煙",
+    "value": "$aFoe cannot recover HP during or after combat.\n\nAt start of player phase or enemy phase, grants\n【Truly Incited】to unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+4 to unit, unit deals\n+5 damage (excluding area-of-effect Specials),\nreduces damage from foe's first attack by 5\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes), reduces\nthe percentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% (excluding\narea-of-effect Specials), and neutralizes foe's\nnon-Special \"if foe would reduce unit's HP to 0,\nunit survives with 1 HP\" effects during combat.\n\nAfter combat, for target and foes within\n2 spaces of target, inflicts【Deep Wounds】\nand a penalty that neutralizes non-Special\n\"if foe would reduce unit's HP to 0, unit survives\nwith 1 HP\" effects through their next actions,\nand neutralizes【Imbue】on target and those\nfoes.\n\n【Truly Incited】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8).\n\n【Deep Wounds】\nUnit's HP cannot be healed through its\nnext action.\n\n【Imbue】\nReduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack)."
+  },
+  {
+    "key": "MSID_H_真奮激・不治の幻煙_NOSKW",
+    "value": "$aFoe cannot recover HP during or after combat.\n\nAt start of player phase or enemy phase, grants\n【Truly Incited】to unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+4 to unit, unit deals\n+5 damage (excluding area-of-effect Specials),\nreduces damage from foe's first attack by 5\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes), reduces\nthe percentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% (excluding\narea-of-effect Specials), and neutralizes foe's\nnon-Special \"if foe would reduce unit's HP to 0,\nunit survives with 1 HP\" effects during combat.\n\nAfter combat, for target and foes within\n2 spaces of target, inflicts【Deep Wounds】\nand a penalty that neutralizes non-Special\n\"if foe would reduce unit's HP to 0, unit survives\nwith 1 HP\" effects through their next actions,\nand neutralizes【Imbue】on target and those\nfoes."
+  },
+  {
+    "key": "MSID_H_真奮激・不治の幻煙_SKWINFO",
+    "value": "【Truly Incited】\nMSKW_真奮激_Data_v1100a_color\n【Deep Wounds】\nMSKW_回復不可_Data_v1100a_color\n【Imbue】\nMSKW_治癒_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_治癒_Data_v1100a_color_SKWINFO",
+    "value": "【Deep Wounds】\nMSKW_回復不可_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_治癒_Data_v1100a_color",
+    "value": "Reduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack)."
+  },
+  {
+    "key": "MSID_H_霹靂閃電・追撃鼓動",
+    "value": "At start of turn, unit can move 1 extra space\n(that turn only; does not stack).\n\nGrants Atk/Spd/Def/Res+X to unit (X = 2 ×\nnumber of spaces from start position to end\nposition of whoever initiated combat; max 6),\nunit deals +5 damage (excluding area-of-effect\nSpecials), reduces damage from foe's first\nattack by 5 (\"first attack\" normally means only\nthe first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes), and grants Special cooldown count-2\nto unit before unit's first follow-up attack\nduring combat."
+  },
+  {
+    "key": "MSID_H_響・魔の神髄・枷",
+    "value": "$aAt start of turn and after unit acts (if Canto\ntriggers, after Canto), inflicts【Res Shackle】\non closest foes and foes within 2 spaces of\nthose foes through their next actions.\n\nUnit deals damage = unit's max Special\ncooldown count value × 2 (excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by unit's max Special cooldown\ncount value (excluding area-of-effect Specials),\nand grants Special cooldown count-1 to unit\nbefore unit's first attack during combat.\n\n【Res Shackle】\nInflicts penalty on unit's Res during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSID_H_響・魔の神髄・枷_NOSKW",
+    "value": "$aAt start of turn and after unit acts (if Canto\ntriggers, after Canto), inflicts【Res Shackle】\non closest foes and foes within 2 spaces of\nthose foes through their next actions.\n\nUnit deals damage = unit's max Special\ncooldown count value × 2 (excluding\narea-of-effect Specials), reduces damage from\nfoe's attacks by unit's max Special cooldown\ncount value (excluding area-of-effect Specials),\nand grants Special cooldown count-1 to unit\nbefore unit's first attack during combat."
+  },
+  {
+    "key": "MSID_H_響・魔の神髄・枷_SKWINFO",
+    "value": "【Res Shackle】\nMSKW_魔防の枷_短_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_魔防の枷_短_Data_v1100a_color",
+    "value": "Inflicts penalty on unit's Res during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSID_H_夏夜の夢の角改",
+    "value": "$aGrants Atk+3.\nEnables【Canto (Dist. +1; Max ４)】.\nEffect:【Beast (Cavalry 2)】\n\nAt start of player phase or enemy phase, grants\n【Drain Cancel】,【Bulwark】, and\n【Resonance: Shields】to unit and allies within\n2 spaces of unit for 1 turn, and neutralizes any\nPenalty that takes effect on unit or those allies\nat this time.\n\nGrants Atk+6 to unit, inflicts Atk-6 on foe, unit\nmakes a guaranteed follow-up attack, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's Specials by an additional 15 during\ncombat (excluding area-of-effect Specials).\n\n【Canto (Dist. +1; Max ４)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n【Beast (Cavalry 2)】\nAt start of turn, if unit is adjacent to only beast\nor dragon allies or if unit is not adjacent to any\nally, unit transforms (otherwise, unit reverts).\nIf unit transforms, grants Atk+2 to unit, inflicts\nAtk/Def-X on foe during combat (X = number\nof spaces from start position to end position\nof whoever initiated combat + 3; max 6), and\nalso, if X ≥ 5, reduces damage from foe's first\nattack by 30% during combat.\n\n【Drain Cancel】\nGrants Atk/Spd/Def/Res+4 to unit during\ncombat.\n\nWhen a foe triggers both \"grants the Bonus\neffects active on foe\" and \"neutralizes any\nBonus active on foe\" effects from skills such\nas Essence Drain on unit with this status active,\nprevents those effects on unit and other targets\nand neutralizes any Bonus effects active on\nthat foe (does not neutralize Bonus effects\napplied at the same time).\n\n【Bulwark】\nFoes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills).\n\n【Resonance: Shields】\nGrants Def/Res+4 during combat and the\nfollowing effect: \"During unit's first combat\nin player phase or enemy phase, foe cannot\nmake a follow-up attack.\""
+  },
+  {
+    "key": "MSID_H_夏夜の夢の角改_NOSKW",
+    "value": "$aGrants Atk+3.\nEnables【Canto (Dist. +1; Max ４)】.\nEffect:【Beast (Cavalry 2)】\n\nAt start of player phase or enemy phase, grants\n【Drain Cancel】,【Bulwark】, and\n【Resonance: Shields】to unit and allies within\n2 spaces of unit for 1 turn, and neutralizes any\nPenalty that takes effect on unit or those allies\nat this time.\n\nGrants Atk+6 to unit, inflicts Atk-6 on foe, unit\nmakes a guaranteed follow-up attack, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's Specials by an additional 15 during\ncombat (excluding area-of-effect Specials)."
+  },
+  {
+    "key": "MSID_H_夏夜の夢の角改_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1100a_color\n【Beast (Cavalry 2)】\nMSKW_化身騎馬2_Data_v1100a_color\n【Drain Cancel】\nMSKW_状態奪取無効_短_Data_v1100a_color\n【Bulwark】\nMSKW_防壁_短_Data_v1100a_color\n【Resonance: Shields】\nMSKW_双界効果・盾_短_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_化身騎馬2_Data_v1100a_color",
+    "value": "At start of turn, if unit is adjacent to only beast\nor dragon allies or if unit is not adjacent to any\nally, unit transforms (otherwise, unit reverts).\nIf unit transforms, grants Atk+2 to unit, inflicts\nAtk/Def-X on foe during combat (X = number\nof spaces from start position to end position\nof whoever initiated combat + 3; max 6), and\nalso, if X ≥ 5, reduces damage from foe's first\nattack by 30% during combat."
+  },
+  {
+    "key": "MSKW_防壁_短_Data_v1100a_color",
+    "value": "Foes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills)."
+  },
+  {
+    "key": "MSKW_双界効果・盾_短_Data_v1100a_color",
+    "value": "Grants Def/Res+4 during combat and the\nfollowing effect: \"During unit's first combat\nin player phase or enemy phase, foe cannot\nmake a follow-up attack.\""
+  },
+  {
+    "key": "MSID_H_雷神トールハンマー改",
+    "value": "Accelerates Special trigger (cooldown count-1).\n\nGrants Atk/Spd+6 and Def/Res+5 to unit, unit\ndeals +25 damage (excluding area-of-effect\nSpecials), and neutralizes effects that grant\n\"Special cooldown charge +X\" to foe or inflict\n\"Special cooldown charge -X\" on unit during\ncombat. If unit's Spd ≥ foe's Spd-7, unit\nattacks twice during combat."
+  },
+  {
+    "key": "MSID_H_死斧グリトニル改",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nInflicts Atk/Spd/Def-10 on foe, grants Special\ncooldown charge +1 to unit per attack and\ninflicts Special cooldown charge -1 on foe per\nattack (only highest value applied; does not\nstack), and unit makes a guaranteed follow-up\nattack during combat. If foe can counter, if foe\ninitiates combat, or if unit's Def > foe's Def,\ntriggers【Potent Follow X%】during combat\n(if unit cannot perform follow-up and attack\ntwice, X = 100; otherwise, X = 50).\n\n【Potent Follow X%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = X% of unit's normal\nattack damage (if unit cannot make a follow-up\nattack, this effect triggers when the standard\nfollow-up attack would occur; this effect is\ntreated like a follow-up attack, so effects like\n\"reduce damage by X%\" still apply, but this\neffect is not affected by effects that prevent\nfollow-ups or \"attacks twice\" effects; only\nhighest value applied; does not stack)."
+  },
+  {
+    "key": "MSID_H_死斧グリトニル改_NOSKW",
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nInflicts Atk/Spd/Def-10 on foe, grants Special\ncooldown charge +1 to unit per attack and\ninflicts Special cooldown charge -1 on foe per\nattack (only highest value applied; does not\nstack), and unit makes a guaranteed follow-up\nattack during combat. If foe can counter, if foe\ninitiates combat, or if unit's Def > foe's Def,\ntriggers【Potent Follow X%】during combat\n(if unit cannot perform follow-up and attack\ntwice, X = 100; otherwise, X = 50)."
+  },
+  {
+    "key": "MSID_H_死斧グリトニル改_SKWINFO",
+    "value": "【Potent Follow X%】\nMSKW_神速追撃：ダメージ○％_Data_v1100a_color"
+  },
+  {
+    "key": "MSID_H_軍師の諫言の杖改",
+    "value": "$aCalculates damage from staff like other\nweapons.\n\nAt start of turn, grants Special cooldown\ncount-2 to unit and certain target ally.\n\nFor unit and certain target ally, at start of\nplayer phase or enemy phase, grants\nAtk/Def/Res+6,【Rally Spectrum】, and \"unit\nmakes a guaranteed follow-up attack during\ncombat\" for 1 turn, and also, if at least one ally\nhas been defeated, grants【Vantage】,【Union】,\nand \"foe cannot make a follow-up attack\" for 1\nturn.\n\n(If support partner is on player team, targets\nany support partner; otherwise, targets ally\nwith the highest Def at start of battle,\nexcluding unit.)\n\nGrants Atk/Spd/Def/Res+5 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and grants Special\ncooldown count-1 to unit before unit's first\nattack during combat.\n\n【Rally Spectrum】\nGrants Atk/Spd/Def/Res+5 to unit during\ncombat and if unit's attack can trigger unit's\nSpecial, grants Special cooldown count-X to\nunit before unit's first attack during combat\n(X = 1 if unit can trigger the \"unit attacks twice\"\neffect or if unit's maximum Special cooldown\ncount is reduced (Special trigger is accelerated);\notherwise, X = 2).\n\n【Vantage】\nIf foe initiates combat, unit can counterattack\nbefore foe's first attack.\n\n【Union】\nGrants Atk/Spd/Def/Res+X to unit during\ncombat (X = number of allies on the map\nwith Union active, including unit, × 2; max 8).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Union to target ally\nor targeting ally for 1 turn.\n\nIf unit initiates combat, grants Union to allies\nwithin 3 spaces of unit after combat for 1 turn.\n\nIf ally within 3 spaces of unit initiates combat,\ngrants Union to that ally after their combat for\n1 turn."
+  },
+  {
+    "key": "MSID_H_軍師の諫言の杖改_NOSKW",
+    "value": "$aCalculates damage from staff like other\nweapons.\n\nAt start of turn, grants Special cooldown\ncount-2 to unit and certain target ally.\n\nFor unit and certain target ally, at start of\nplayer phase or enemy phase, grants\nAtk/Def/Res+6,【Rally Spectrum】, and \"unit\nmakes a guaranteed follow-up attack during\ncombat\" for 1 turn, and also, if at least one ally\nhas been defeated, grants【Vantage】,【Union】,\nand \"foe cannot make a follow-up attack\" for 1\nturn.\n\n(If support partner is on player team, targets\nany support partner; otherwise, targets ally\nwith the highest Def at start of battle,\nexcluding unit.)\n\nGrants Atk/Spd/Def/Res+5 to unit, reduces\ndamage from foe's attacks by 15 (excluding\narea-of-effect Specials), and grants Special\ncooldown count-1 to unit before unit's first\nattack during combat."
+  },
+  {
+    "key": "MSID_H_軍師の諫言の杖改_SKWINFO",
+    "value": "【Rally Spectrum】\nMSKW_七色の叫び_短_Data_v1100a_color\n【Vantage】\nMSKW_待ち伏せ_短_Data_v1100a_color\n【Union】\nMSKW_団結_Data_v1100a_color"
+  },
+  {
+    "key": "MSKW_七色の叫び_短_Data_v1100a_color",
+    "value": "Grants Atk/Spd/Def/Res+5 to unit during\ncombat and if unit's attack can trigger unit's\nSpecial, grants Special cooldown count-X to\nunit before unit's first attack during combat\n(X = 1 if unit can trigger the \"unit attacks twice\"\neffect or if unit's maximum Special cooldown\ncount is reduced (Special trigger is accelerated);\notherwise, X = 2)."
+  },
+  {
+    "key": "MSKW_待ち伏せ_短_Data_v1100a_color",
+    "value": "If foe initiates combat, unit can counterattack\nbefore foe's first attack."
+  },
+  {
+    "key": "MSKW_団結_Data_v1100a_color",
+    "value": "Grants Atk/Spd/Def/Res+X to unit during\ncombat (X = number of allies on the map\nwith Union active, including unit, × 2; max 8).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Union to target ally\nor targeting ally for 1 turn.\n\nIf unit initiates combat, grants Union to allies\nwithin 3 spaces of unit after combat for 1 turn.\n\nIf ally within 3 spaces of unit initiates combat,\ngrants Union to that ally after their combat for\n1 turn."
+  },
+  {
+    "key": "MID_STAGE_SELECT_SCENARIO_MAIN_PART_11",
+    "value": "Book XI"
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_C1101",
+    "value": "Book XI, Chapter 1"
+  },
+  {
+    "key": "MID_CHAPTER_C1101",
+    "value": "Ragnarök: Stage 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB011",
+    "value": "Chapter 1: Part 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB012",
+    "value": "Chapter 1: Part 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB013",
+    "value": "Chapter 1: Part 3"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB014",
+    "value": "Chapter 1: Part 4"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB015",
+    "value": "Chapter 1: Part 5"
+  },
+  {
+    "key": "MID_STAGE_SB011",
+    "value": "Creator of All Speaks On"
+  },
+  {
+    "key": "MID_STAGE_SB012",
+    "value": "Next, the Wolf Comes"
+  },
+  {
+    "key": "MID_STAGE_SB013",
+    "value": "Devouring of Three Realms"
+  },
+  {
+    "key": "MID_STAGE_SB014",
+    "value": "The Realm of Man Again"
+  },
+  {
+    "key": "MID_STAGE_SB015",
+    "value": "Embla's Will"
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_C1102",
+    "value": "Book XI, Chapter 2"
+  },
+  {
+    "key": "MID_CHAPTER_C1102",
+    "value": "Annihilation"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB021",
+    "value": "Chapter 2: Part 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB022",
+    "value": "Chapter 2: Part 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB023",
+    "value": "Chapter 2: Part 3"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB024",
+    "value": "Chapter 2: Part 4"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB025",
+    "value": "Chapter 2: Part 5"
+  },
+  {
+    "key": "MID_STAGE_SB021",
+    "value": "Premonition of Defeat"
+  },
+  {
+    "key": "MID_STAGE_SB022",
+    "value": "Young Seeker"
+  },
+  {
+    "key": "MID_STAGE_SB023",
+    "value": "The Fiery Wind"
+  },
+  {
+    "key": "MID_STAGE_SB024",
+    "value": "Bluest of Roses"
+  },
+  {
+    "key": "MID_STAGE_SB025",
+    "value": "Devourer of Realms"
+  },
+  {
+    "key": "MID_STAGE_HONOR_T0231",
+    "value": "Rose Tempest"
+  },
+  {
+    "key": "MID_STAGE_T0231",
+    "value": "Celebration"
+  },
+  {
+    "key": "MID_STAGE_HONOR_T0232",
+    "value": "Demon Bear"
+  },
+  {
+    "key": "MID_STAGE_T0232",
+    "value": "Buccar"
+  },
+  {
+    "key": "MID_CHAPTER_ST_C0B01",
+    "value": "Chapters 1 & 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_S0B01",
+    "value": "Chapter 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_S0B02",
+    "value": "Chapter 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_S1B02",
+    "value": "Chapters 1 & 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB_0113",
+    "value": "113th Assault"
+  },
+  {
+    "key": "MID_CHAPTER_C0808_BEFORE_URL",
+    "value": "Book VIII Midpoint"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB336",
+    "value": "Skill Studies 336"
+  },
+  {
+    "key": "MID_STAGE_PB336",
+    "value": "Blue Rose and Silver Hail"
+  }
+]

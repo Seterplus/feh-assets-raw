@@ -456,12 +456,52 @@
     "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\nAccelerates Special trigger (cooldown count-1).\n\nIf a Rally or movement Assist skill is used by\nunit, grants another action to unit (once per\nturn; if another effect that grants action to unit\nhas been activated at the same time, this effect\nis also considered to have been triggered).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, restores 20 HP to allies\nwithin 2 spaces of both unit and target ally or\nunit and targeting ally after movement\n(including unit and that ally), and then\nneutralizes remaining negative status\neffects (does not stack even if effect ranges of\nunit and ally overlap).\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials), and also, if decreasing\nthe Spd difference necessary to make a\nfollow-up attack by 10 would allow unit to\ntrigger a follow-up attack (excluding\nguaranteed or prevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\nEffect:【Dagger ７】"
   },
   {
+    "key": "MSID_H_生命の花嫁のベル_SKWINFO",
+    "value": "【Canto (Dist.; Max ３, Min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1005b_bride\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1005b_bride\n【Dagger ７】\nMSKW_暗器_７_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1005b_bride",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)"
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1005b_bride",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
+  },
+  {
+    "key": "MSKW_暗器_７_Data_v1005b_bride",
+    "value": "After combat, if unit attacked, inflicts\nDef/Res-７ on target and foes within\n2 spaces of target through their next actions."
+  },
+  {
     "key": "MSID_H_不離の花嫁の花束",
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nIf a skill compares unit's Res to a foe's or ally's\nRes, treats unit's Res as if granted +5.\n\nAt start of player phase or enemy phase, grants\nAtk/Def/Res+6,【Fringe Bonus】,【Bulwark】, and\n【Imbue】to unit and allies within 3 spaces of\nunit for 1 turn.\n\nGrants Atk/Def/Res+16 to unit, unit deals +25\ndamage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), inflicts\nSpecial cooldown charge -1 on foe per attack\n(only highest value applied; does not stack),\nand grants Special cooldown count-X to unit\nbefore unit's first attack during combat (X =\nthe number of allies within 3 rows or 3 columns\ncentered on unit; max 3).\n\n【Fringe Bonus】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently.\n\n【Bulwark】\nFoes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills).\n\n【Imbue】\nReduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack).\n\n【Deep Wounds】\nUnit's HP cannot be healed through its\nnext action."
   },
   {
     "key": "MSID_H_不離の花嫁の花束_NOSKW",
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nIf a skill compares unit's Res to a foe's or ally's\nRes, treats unit's Res as if granted +5.\n\nAt start of player phase or enemy phase, grants\nAtk/Def/Res+6,【Fringe Bonus】,【Bulwark】, and\n【Imbue】to unit and allies within 3 spaces of\nunit for 1 turn.\n\nGrants Atk/Def/Res+16 to unit, unit deals +25\ndamage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), inflicts\nSpecial cooldown charge -1 on foe per attack\n(only highest value applied; does not stack),\nand grants Special cooldown count-X to unit\nbefore unit's first attack during combat (X =\nthe number of allies within 3 rows or 3 columns\ncentered on unit; max 3)."
+  },
+  {
+    "key": "MSID_H_不離の花嫁の花束_SKWINFO",
+    "value": "【Fringe Bonus】\nMSKW_真強化増幅_Data_v1005b_bride\n【Bulwark】\nMSKW_防壁_短_Data_v1005b_bride\n【Imbue】\nMSKW_治癒_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_治癒_Data_v1005b_bride_SKWINFO",
+    "value": "【Deep Wounds】\nMSKW_回復不可_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_真強化増幅_Data_v1005b_bride",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently."
+  },
+  {
+    "key": "MSKW_防壁_短_Data_v1005b_bride",
+    "value": "Foes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills)."
+  },
+  {
+    "key": "MSKW_治癒_Data_v1005b_bride",
+    "value": "Reduces the effect of【Deep Wounds】on unit by\n50% during combat, and restores 40% of unit's\nmaximum HP as unit's combat begins for 1 turn\n(triggers after effects that deal damage as\ncombat begins; only highest value applied;\ndoes not stack)."
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1005b_bride",
+    "value": "Unit's HP cannot be healed through its\nnext action."
   },
   {
     "key": "MSID_H_魔器・花嫁のケーキ",
@@ -472,6 +512,14 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase, grants\nDef/Res+6,【Empathy】, and \"neutralizes foe's\nbonuses during combat\" to unit and allies within\n2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials),\nreduces damage from foe's Specials by an\nadditional 15 (excluding area-of-effect\nSpecials), and reduces the percentage of foe's\nnon-Special \"reduce damage by X%\" skills by\n50% during combat (excluding area-of-effect\nSpecials)."
   },
   {
+    "key": "MSID_H_魔器・花嫁のケーキ_SKWINFO",
+    "value": "【Empathy】\nMSKW_多感_補足短_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1005b_bride",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7)."
+  },
+  {
     "key": "MSID_H_真やさしいゆめ",
     "value": "$aGrants another action to target ally, and if\nCanto has already been triggered by target\nally, re-enables Canto.\n\nAt start of player phase or enemy phase, grants\n【Reflex】and【Empathy】to unit and allies within\n3 spaces of unit for 1 turn.\n\nAfter start-of-turn effects trigger on player\nphase, and after start-of-turn effects trigger on\nenemy phase (except for in Summoner Duels),\nfor unit and allies within 3 spaces of unit,\nneutralizes stat penalties and two【Penalty】\neffects (does not apply to Penalty effects that\nare applied at the same time; neutralizes the\nfirst applicable Penalty effects on unit's or\nally's list of active effects).\n\n(Cannot target an ally with Sing or Dance.\nThis skill treated as Sing or Dance.)\n\n【Reflex】\nReduces damage from foe's first attack by 7\nduring combat (\"first attack\" normally means\nonly the first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes) and unit's next attack deals damage =\ntotal damage reduced from foe's first attack\n(by any source, including other skills; resets at\nend of combat). (For 1 turn.)\n\n【Empathy】\nGrants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7).\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
@@ -480,12 +528,36 @@
     "value": "$aGrants another action to target ally, and if\nCanto has already been triggered by target\nally, re-enables Canto.\n\nAt start of player phase or enemy phase, grants\n【Reflex】and【Empathy】to unit and allies within\n3 spaces of unit for 1 turn.\n\nAfter start-of-turn effects trigger on player\nphase, and after start-of-turn effects trigger on\nenemy phase (except for in Summoner Duels),\nfor unit and allies within 3 spaces of unit,\nneutralizes stat penalties and two【Penalty】\neffects (does not apply to Penalty effects that\nare applied at the same time; neutralizes the\nfirst applicable Penalty effects on unit's or\nally's list of active effects).\n\n(Cannot target an ally with Sing or Dance.\nThis skill treated as Sing or Dance.)"
   },
   {
+    "key": "MSID_H_真やさしいゆめ_SKWINFO",
+    "value": "【Reflex】\nMSKW_反射_Data_v1005b_bride\n【Empathy】\nMSKW_多感_補足短_Data_v1005b_bride\n【Penalty】\nMSKW_不利な状態異常_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_反射_Data_v1005b_bride",
+    "value": "Reduces damage from foe's first attack by 7\nduring combat (\"first attack\" normally means\nonly the first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes) and unit's next attack deals damage =\ntotal damage reduced from foe's first attack\n(by any source, including other skills; resets at\nend of combat). (For 1 turn.)"
+  },
+  {
+    "key": "MSKW_不利な状態異常_Data_v1005b_bride",
+    "value": "All effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
+  },
+  {
     "key": "MSID_H_真魔弾",
     "value": "$aBoosts damage by 80% of unit's Spd and\ncalculates damage using the lower of foe's\nDef or Res when Special triggers.\n\nAt start of player phase or enemy phase,\ngrants【Truly Incited】and【Dodge】to unit and\nallies within 2 spaces of unit for 1 turn.\n\nReduces damage from foe's attacks by 40%\n(excluding area-of-effect Specials) and grants\nSpecial cooldown count-X to unit before unit's\nfirst attack and before unit's first follow-up\nattack during combat (on turns 1 through 4,\nX = 3; otherwise, X = 1).\n\nOn turns 1 through 4, or if decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】during combat.\n\n【Truly Incited】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8).\n\n【Dodge】\nIf unit's Spd > foe's Spd, reduces damage from\nattacks during combat and from area-of-effect\nSpecials (excluding Røkkr area-of-effect\nSpecials) by percentage = difference between\nstats × 4 (max 40%).\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
   {
     "key": "MSID_H_真魔弾_NOSKW",
     "value": "$aBoosts damage by 80% of unit's Spd and\ncalculates damage using the lower of foe's\nDef or Res when Special triggers.\n\nAt start of player phase or enemy phase,\ngrants【Truly Incited】and【Dodge】to unit and\nallies within 2 spaces of unit for 1 turn.\n\nReduces damage from foe's attacks by 40%\n(excluding area-of-effect Specials) and grants\nSpecial cooldown count-X to unit before unit's\nfirst attack and before unit's first follow-up\nattack during combat (on turns 1 through 4,\nX = 3; otherwise, X = 1).\n\nOn turns 1 through 4, or if decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】during combat."
+  },
+  {
+    "key": "MSID_H_真魔弾_SKWINFO",
+    "value": "【Truly Incited】\nMSKW_真奮激_Data_v1005b_bride\n【Dodge】\nMSKW_回避_短_Data_v1005b_bride\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1005b_bride",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8)."
+  },
+  {
+    "key": "MSKW_回避_短_Data_v1005b_bride",
+    "value": "If unit's Spd > foe's Spd, reduces damage from\nattacks during combat and from area-of-effect\nSpecials (excluding Røkkr area-of-effect\nSpecials) by percentage = difference between\nstats × 4 (max 40%)."
   },
   {
     "key": "MSID_H_近反・攻守魔の絆",
@@ -502,6 +574,26 @@
   {
     "key": "MSID_H_速さ守備の魅惑_NOSKW",
     "value": "$aWhen unit is equipped with Sing or Dance as an\nAssist skill, triggers the following: enables\n【Canto (Dist. +1; Max ４, Min ２)】; at start of\nturn, and after unit acts (if Canto triggers, after\nCanto), inflicts Spd/Def-7,【Sabotage】,\n【Spd Shackle】, and【Def Shackle】on closest\nfoes and any foe within 2 spaces of those foes\nthrough their next actions; inflicts Spd/Def-4 on\nfoe, unit deals +15 damage (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's first attack by 7 during combat\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes), and also,\nif unit's Spd > foe's Spd, neutralizes effects\nthat guarantee foe's follow-up attacks and\neffects that prevent unit's follow-up attacks\nduring combat."
+  },
+  {
+    "key": "MSID_H_速さ守備の魅惑_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４, Min ２)】\nMSKW_再移動（マス間の距離＋１、最低、最大）_補足短_２_４_Data_v1005b_bride\n【Sabotage】\nMSKW_混乱_短_Data_v1005b_bride\n【Spd Shackle】\nMSKW_速さの枷_短_Data_v1005b_bride\n【Def Shackle】\nMSKW_守備の枷_短_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１、最低、最大）_補足短_２_４_Data_v1005b_bride",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1 (max ４;\nmin ２; if unit used a movement skill\nthat warped them, unit can move ２ space(s).)"
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1005b_bride",
+    "value": "Inflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently."
+  },
+  {
+    "key": "MSKW_速さの枷_短_Data_v1005b_bride",
+    "value": "Inflicts penalty on unit's Spd during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSKW_守備の枷_短_Data_v1005b_bride",
+    "value": "Inflicts penalty on unit's Def during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
   },
   {
     "key": "MSID_H_速守の看破・俯瞰",
@@ -522,6 +614,14 @@
   {
     "key": "MSID_H_比翼アシュ_NOSKW",
     "value": "$aGrants【Reflex】to unit and allies within 2\nspaces of unit for 1 turn.\n\nApplies【Divine Vein (Stone)】to unit's space and\nspaces within 2 spaces of unit for 2 turns."
+  },
+  {
+    "key": "MSID_H_比翼アシュ_SKWINFO",
+    "value": "【Reflex】\nMSKW_反射_Data_v1005b_bride\n【Divine Vein (Stone)】\nMSKW_天脈・護_Data_v1005b_bride"
+  },
+  {
+    "key": "MSKW_天脈・護_Data_v1005b_bride",
+    "value": "Applies the following effects on space for unit\nand allies: Grants Def/Res+6 during combat,\nreduces damage from foe's Specials by 10\nduring combat (excluding area-of-effect\nSpecials), and reduces damage from\narea-of-effect Specials by 50% (excluding\nRøkkr area-of-effect Specials). (Divine Vein\neffects do not stack; replaces any existing\nDivine Vein effect; Divine Vein effects applied\nsimultaneously cancel each other out. Does not\ncount as defensive terrain.)"
   },
   {
     "key": "MID_CHAPTER_TITLE_CX123",

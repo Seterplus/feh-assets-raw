@@ -640,6 +640,18 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase, grants\nAtk/Spd+6,【Draconic Hex】, and【Hexblade】to\nunit and allies within 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials),\nreduces damage from foe's Specials by an\nadditional 15 (excluding area-of-effect\nSpecials), and reduces the percentage of foe's\nnon-Special \"reduce damage by X%\" skills by\n50% during combat (excluding area-of-effect\nSpecials)."
   },
   {
+    "key": "MSID_H_魔器・神竜王の剣_SKWINFO",
+    "value": "【Draconic Hex】\nMSKW_竜呪_Data_v1007b_engage\n【Hexblade】\nMSKW_魔刃_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_竜呪_Data_v1007b_engage",
+    "value": "Inflicts Atk/Spd/Def/Res-5 on foe during\ncombat and inflicts penalty on each of those\nstats = 5 - current penalty on each of those\nstats during combat for 1 turn (min 0;\ncalculates each stat penalty independently)."
+  },
+  {
+    "key": "MSKW_魔刃_Data_v1007b_engage",
+    "value": "Calculates damage using the lower of foe's\nDef or Res during combat for 1 turn (including\ndamage dealt by Specials before combat)."
+  },
+  {
     "key": "MSID_H_鍛錬の斧",
     "value": "At start of player phase or enemy phase, grants\nAtk/Def+6 to unit and allies within 3 spaces of\nunit for 1 turn.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+X damage (excluding area-of-effect Specials),\nand reduces damage from foe's attacks by\n50% of X during combat (excluding\narea-of-effect Specials; X = highest total\nbonuses among unit and allies within 3 spaces\nof unit)."
   },
@@ -656,6 +668,18 @@
     "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Def-7,\n【Spd Shackle】, and【Def Shackle】on closest\nfoes and foes within 2 spaces of those foes\nthrough their next actions.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+20 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials)."
   },
   {
+    "key": "MSID_H_枷の斧_SKWINFO",
+    "value": "【Spd Shackle】\nMSKW_速さの枷_短_Data_v1007b_engage\n【Def Shackle】\nMSKW_守備の枷_短_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_速さの枷_短_Data_v1007b_engage",
+    "value": "Inflicts penalty on unit's Spd during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
+    "key": "MSKW_守備の枷_短_Data_v1007b_engage",
+    "value": "Inflicts penalty on unit's Def during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
+  },
+  {
     "key": "MSID_H_枷の斧＋",
     "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Def-7,\n【Spd Shackle】, and【Def Shackle】on closest\nfoes and foes within 2 spaces of those foes\nthrough their next actions.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+20 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\n【Spd Shackle】\nInflicts penalty on unit's Spd during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8).\n\n【Def Shackle】\nInflicts penalty on unit's Def during combat =\nnumber of Penalty effects active on unit + 4,\nexcluding stat penalties (max 8)."
   },
@@ -664,12 +688,32 @@
     "value": "$aAt start of turn, and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Def-7,\n【Spd Shackle】, and【Def Shackle】on closest\nfoes and foes within 2 spaces of those foes\nthrough their next actions.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+20 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials)."
   },
   {
+    "key": "MSID_H_枷の斧＋_SKWINFO",
+    "value": "【Spd Shackle】\nMSKW_速さの枷_短_Data_v1007b_engage\n【Def Shackle】\nMSKW_守備の枷_短_Data_v1007b_engage"
+  },
+  {
     "key": "MSID_H_真絆・神竜破",
     "value": "$aWhen Special triggers, boosts damage by unit's\nSpd.\n\nUnit can counterattack regardless of foe's\nrange.\n\nAt start of player phase or, if defending in\nAether Raids, at the start of turn 1 of enemy\nphase, if there is no support partner on the\nmap, grants【Bonded】to allies with the highest\nAtk at start of battle (\"at start of battle\"\nexcludes increases to Atk granted after ally is\ndeployed, such as Legendary Effects, Mythic\nEffects, Bonus Heroes, Great Talent, etc.).\n\nAt start of player phase or enemy phase,\ngrants【Divinely Inspiring】and \"increases Spd\ndifference necessary for foe to make a\nfollow-up attack by 10 during combat\" to unit\nand allies within 3 spaces of unit for 1 turn.\n\nFor support partner and for allies with the\n【Bonded】effect active, reduces damage from\nfoe's attacks by 40% during combat (excluding\narea-of-effect Specials; counts as if damage\nreduction is from a Special; this effect triggers\nonly once per turn if foe initiates combat and\nthe number of spaces from ally's space to foe's\nspace ≤ 3; this effect triggers any number of\ntimes if ally initiates combat or if foe initiates\ncombat and the number of spaces from ally's\nspace to foe's space ≥ 4).\n\nReduces damage from foe's attacks by 40%\nduring combat (excluding area-of-effect\nSpecials), and also, if decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】.\n\n【Bonded】\nGrants a status that can trigger certain skill\neffects to unit for 1 turn.\n\n【Divinely Inspiring】\nGrants bonus to unit's Atk/Spd/Def/Res =\nX × 3 (X = number of allies with the Divinely\nInspiring effect within 3 spaces of unit,\nexcluding unit; max 2), grants Special\ncooldown count-X to unit before foe's first\nattack, and when unit deals damage to foe\nduring combat, restores X × 4 HP to unit\nduring combat.\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
   {
     "key": "MSID_H_真絆・神竜破_NOSKW",
     "value": "$aWhen Special triggers, boosts damage by unit's\nSpd.\n\nUnit can counterattack regardless of foe's\nrange.\n\nAt start of player phase or, if defending in\nAether Raids, at the start of turn 1 of enemy\nphase, if there is no support partner on the\nmap, grants【Bonded】to allies with the highest\nAtk at start of battle (\"at start of battle\"\nexcludes increases to Atk granted after ally is\ndeployed, such as Legendary Effects, Mythic\nEffects, Bonus Heroes, Great Talent, etc.).\n\nAt start of player phase or enemy phase,\ngrants【Divinely Inspiring】and \"increases Spd\ndifference necessary for foe to make a\nfollow-up attack by 10 during combat\" to unit\nand allies within 3 spaces of unit for 1 turn.\n\nFor support partner and for allies with the\n【Bonded】effect active, reduces damage from\nfoe's attacks by 40% during combat (excluding\narea-of-effect Specials; counts as if damage\nreduction is from a Special; this effect triggers\nonly once per turn if foe initiates combat and\nthe number of spaces from ally's space to foe's\nspace ≤ 3; this effect triggers any number of\ntimes if ally initiates combat or if foe initiates\ncombat and the number of spaces from ally's\nspace to foe's space ≥ 4).\n\nReduces damage from foe's attacks by 40%\nduring combat (excluding area-of-effect\nSpecials), and also, if decreasing the Spd\ndifference necessary to make a follow-up\nattack by 10 would allow unit to trigger a\nfollow-up attack (excluding guaranteed or\nprevented follow-ups), triggers\n【Potent Follow 100%】."
+  },
+  {
+    "key": "MSID_H_真絆・神竜破_SKWINFO",
+    "value": "【Bonded】\nMSKW_縁_Data_v1007b_engage\n【Divinely Inspiring】\nMSKW_神竜の結束_Data_v1007b_engage\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_縁_Data_v1007b_engage",
+    "value": "Grants a status that can trigger certain skill\neffects to unit for 1 turn."
+  },
+  {
+    "key": "MSKW_神竜の結束_Data_v1007b_engage",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nX × 3 (X = number of allies with the Divinely\nInspiring effect within 3 spaces of unit,\nexcluding unit; max 2), grants Special\ncooldown count-X to unit before foe's first\nattack, and when unit deals damage to foe\nduring combat, restores X × 4 HP to unit\nduring combat."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1007b_engage",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
   {
     "key": "MSID_H_竜の炎茨",
@@ -684,6 +728,14 @@
     "value": "$aUnit can counterattack regardless of foe's range.\n\nAt start of player phase or enemy phase, grants\n【Divinely Inspiring】,【Bulwark】, and \"reduces\ndamage from area-of-effect Specials by 80%\n(excluding Røkkr area-of-effect Specials)\" to\nunit and allies within 3 spaces of unit for 1 turn.\n\nIf the number of allies within 3 spaces of\nunit ≥ 3, after start-of-turn effects trigger\non enemy phase or after combat initiated by\nfoe, neutralizes any penalties on unit (excludes\nPenalty effects being applied at the same time).\n\nGrants Atk/Spd/Def/Res+9 to unit, unit deals\n+X damage (excluding area-of-effect Specials),\nand reduces damage dealt to unit by X during\ncombat (including from area-of-effect\nSpecials; excluding Røkkr area-of-effect\nSpecials; if this skill's effect that only triggers\nfor player's team once per map has already\nbeen triggered at start of combat, X = 20;\notherwise, X = 10).\n\nIf the number of allies within 3 spaces of unit\n≥ 3 and foe initiates combat, if unit's HP > 1\nand foe would reduce unit's HP to 0 during\ncombat, unit survives with 1 HP, and after\ncombat, restores 99 HP to unit (effect only\ntriggers for player's team once per map and\ndoes not stack with non-Special effects that\nallow unit to survive with 1 HP if foe's attack\nwould reduce unit's HP to 0; when any other\nsuch effect triggers on a unit granted this\neffect, this effect will trigger too)."
   },
   {
+    "key": "MSID_H_真紋章の奇跡_SKWINFO",
+    "value": "【Divinely Inspiring】\nMSKW_神竜の結束_Data_v1007b_engage\n【Bulwark】\nMSKW_防壁_短_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_防壁_短_Data_v1007b_engage",
+    "value": "Foes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills)."
+  },
+  {
     "key": "MSID_H_攻速無欠・生命",
     "value": "Grants HP+7.\n\nAt start of combat, if unit's HP ≥ 25% or unit is\nwithin 3 spaces of an ally, grants Atk/Spd+9 to\nunit, unit deals +7 damage (excluding\narea-of-effect Specials), and reduces damage from\nfoe's first attack by 7 during combat (\"first\nattack\" normally means only the first strike; for\neffects that grant \"unit attacks twice,\" it means\nthe first and second strikes), and also, if unit's\nSpd > foe's Spd, neutralizes effects that\nguarantee foe's follow-up attacks and effects\nthat prevent unit's follow-up attacks during\ncombat.\n\nAt start of combat, if unit's HP ≥ 25% and unit\nis within 3 spaces of an ally, grants an\nadditional Atk/Spd+3 to unit during combat.\n\nAt start of combat, if unit's HP ≥ 25% or unit is\nwithin 3 spaces of an ally, restores 7 HP to unit\nafter combat."
   },
@@ -696,6 +748,22 @@
     "value": "$aUnit can move through foes' spaces.\n\nIf a Rally or movement Assist skill is used by\nunit, grants【Coax】to target ally for 1 turn.\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Atk/Spd+6,\n【Empathy】, and【Time's Gate】to unit,\ntarget or targeting ally, and allies within 2\nspaces of unit and target or targeting ally after\nmovement for 1 turn, and grants Special\ncooldown-1 to unit and those allies (once per\nturn).\n\nFor unit and allies with the【Coax】effect\nactive on the map, deals +X damage during\ncombat (X = highest total Atk+Spd bonuses\namong unit and allies with the【Coax】\neffect active + 10; excluding area-of-effect\nSpecials), and if Savior has not triggered,\nattacks twice during combat.\n\nFor allies with the【Empathy】effect active\nbut without the【Coax】effect active on the\nmap, deals +10 damage during combat\n(excluding area-of-effect Specials).\n\nInflicts Atk/Spd/Res-5 on foes, reduces damage\nfrom foe's attacks by 15 (excluding\narea-of-effect Specials), neutralizes effects\nthat guarantee foe's follow-up attacks and\neffects that prevent unit's follow-up attacks,\nand grants Special cooldown charge +1 to unit\nper attack during combat (only highest value\napplied; does not stack)."
   },
   {
+    "key": "MSID_H_光の女神の娘_SKWINFO",
+    "value": "【Coax】\nMSKW_おねだり_Data_v1007b_engage\n【Empathy】\nMSKW_多感_補足短_Data_v1007b_engage\n【Time's Gate】\nMSKW_時の門_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_おねだり_Data_v1007b_engage",
+    "value": "Grants a status that can trigger certain skill\neffects to unit."
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1007b_engage",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of Bonus effects, excluding\nstat bonuses, and Penalty effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7)."
+  },
+  {
+    "key": "MSKW_時の門_Data_v1007b_engage",
+    "value": "Allies within 4 spaces of unit can move to\na space adjacent to unit (that turn only)."
+  },
+  {
     "key": "MSID_H_霹靂閃電・鬼没",
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\n\nAt start of turn, unit can move 1 extra space\n(that turn only; does not stack).\n\nGrants Atk/Spd/Def/Res+X to unit (X = 2 ×\nnumber of spaces from start position to end\nposition of whoever initiated combat; max 6),\nunit deals +5 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's first\nattack by 5 during combat (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes).\n\n【Canto (Dist. +1; Max ４)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
   },
@@ -704,12 +772,28 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\n\nAt start of turn, unit can move 1 extra space\n(that turn only; does not stack).\n\nGrants Atk/Spd/Def/Res+X to unit (X = 2 ×\nnumber of spaces from start position to end\nposition of whoever initiated combat; max 6),\nunit deals +5 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's first\nattack by 5 during combat (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes)."
   },
   {
+    "key": "MSID_H_霹靂閃電・鬼没_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_４_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_４_Data_v1007b_engage",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
+  },
+  {
     "key": "MSID_H_影助・引戻・十紋章",
     "value": "$aWhen Canto triggers, enables unit to use\n【Reposition】on ally (this effect is not treated as\nan Assist skill; if similar effects are active, this\neffect does not trigger).\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+4\nduring combat and restores 7 HP after combat.\n\nUnit deals +5 damage (excluding area-of-effect\nSpecials) and reduces damage from foe's first\nattack by 5 during combat (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes).\n\n【Reposition】\nRange = 1. Target moves to opposite side\nof unit."
   },
   {
     "key": "MSID_H_影助・引戻・十紋章_NOSKW",
     "value": "$aWhen Canto triggers, enables unit to use\n【Reposition】on ally (this effect is not treated as\nan Assist skill; if similar effects are active, this\neffect does not trigger).\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+4\nduring combat and restores 7 HP after combat.\n\nUnit deals +5 damage (excluding area-of-effect\nSpecials) and reduces damage from foe's first\nattack by 5 during combat (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes)."
+  },
+  {
+    "key": "MSID_H_影助・引戻・十紋章_SKWINFO",
+    "value": "【Reposition】\nMSKW_引き戻し_Data_v1007b_engage"
+  },
+  {
+    "key": "MSKW_引き戻し_Data_v1007b_engage",
+    "value": "Range = 1. Target moves to opposite side\nof unit."
   },
   {
     "key": "MID_CHAPTER_TITLE_C1009",

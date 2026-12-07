@@ -608,12 +608,32 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\nEffective against dragon foes.\n\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res.\n\nAt start of player phase or enemy phase,\ngrants Atk/Res+6,【Fire Emblem】, and \"grants\nSpecial cooldown charge +1 per attack during\ncombat (only highest value applied; does not\nstack)\" to unit and allies within 3 spaces of unit\nfor 1 turn.\n\nFor unit and allies within 3 spaces of unit,\nprevents the neutralization of stat bonuses\nand【Bonus】effects after start-of-turn skills\ntrigger on unit's player phase or enemy phase\nor when foe uses a Duo or Harmonized skill\n(does not prevent effects that designate a\nspecific status to be canceled).\n\nGrants Atk/Spd/Def/Res+15 to unit, unit\ndeals +25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 (excluding area-of-effect\nSpecials) during combat, and also, if foe's\nattack can trigger foe's Special and unit's\nRes ≥ foe's Res+5, triggers the following\neffects during combat: inflicts Special cooldown\ncount+1 on foe before foe's first attack and,\nif foe \"attacks twice,\" before foe's second\nstrike also (cannot exceed the foe's maximum\nSpecial cooldown)."
   },
   {
+    "key": "MSID_H_覚醒のブレス_SKWINFO",
+    "value": "【Fire Emblem】\nMSKW_炎の紋章_Data_v1002c_legend\n【Bonus】\nMSKW_有利な状態_Data_v1002c_legend"
+  },
+  {
+    "key": "MSKW_炎の紋章_Data_v1002c_legend",
+    "value": "Neutralizes \"effective against\" bonuses for all\nmovement types.\n\nGrants bonus to unit's Atk/Spd/Def/Res =\nhighest bonus on each stat between unit and\nallies within 2 spaces of unit (calculates each\nstat bonus independently) and reduces damage\nfrom foe's first attack by 10 during combat\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks\ntwice,\" it means the first and second strikes)."
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1002c_legend",
+    "value": "All effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
+  },
+  {
     "key": "MSID_H_重装の双氷",
     "value": "$aWhen Special triggers, boosts damage by\nunit's Res.\n\nReduces damage from foe's attacks by 40%\nduring combat (twice per combat; excluding\narea-of-effect Specials).\n\nAt start of turn, grants Atk/Res\n【Great Talent】+2 to unit. After combat, if\nunit's Special triggered, grants Atk/Res\n【Great Talent】+4 to unit.\n\n(This skill grants max of【Great Talent】+10.)\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_重装の双氷_NOSKW",
     "value": "$aWhen Special triggers, boosts damage by\nunit's Res.\n\nReduces damage from foe's attacks by 40%\nduring combat (twice per combat; excluding\narea-of-effect Specials).\n\nAt start of turn, grants Atk/Res\n【Great Talent】+2 to unit. After combat, if\nunit's Special triggered, grants Atk/Res\n【Great Talent】+4 to unit.\n\n(This skill grants max of【Great Talent】+10.)"
+  },
+  {
+    "key": "MSID_H_重装の双氷_SKWINFO",
+    "value": "【Great Talent】\nMSKW_大器_Data_v1002c_legend"
+  },
+  {
+    "key": "MSKW_大器_Data_v1002c_legend",
+    "value": "Adds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_真新たなる神竜王",

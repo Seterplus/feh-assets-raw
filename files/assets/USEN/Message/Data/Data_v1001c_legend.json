@@ -984,12 +984,44 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nIf a Rally or movement Assist skill is used by\nunit, grants another action to unit (once per\nturn).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, inflicts Spd/Res-7,\n【Sabotage】, and【Exposure】on closest foes\nto both unit and target ally or unit and targeting\nally after movement and foes within 2 spaces\nof those foes through their next actions.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit\ndeals +25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nneutralizes effects that inflict \"Special\ncooldown charge -X\" on unit during combat,\nand also, if decreasing the Spd difference\nnecessary to make a follow-up attack by 10\nwould allow unit to trigger a follow-up attack\n(excluding guaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat."
   },
   {
+    "key": "MSID_H_導き手の書_SKWINFO",
+    "value": "【Sabotage】\nMSKW_混乱_短_Data_v1001c_legend\n【Exposure】\nMSKW_弱点露呈_Data_v1001c_legend\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1001c_legend",
+    "value": "Inflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently."
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1001c_legend",
+    "value": "Foe's attacks deal +10 damage."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1001c_legend",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
+  },
+  {
     "key": "MSID_H_可憐なる夜の杖",
     "value": "$aCalculates damage from staff like other\nweapons. Accelerates Special trigger\n(cooldown count-1; max cooldown count\nvalue cannot be reduced below 1).\n\nFor foes within 3 rows or 3 columns centered\non unit, inflicts Atk/Spd/Def/Res-5, reduces\nthe percentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% (excluding\narea-of-effect Specials), and neutralizes foe's\nnon-Special \"if foe would reduce unit's HP to 0,\nunit survives with 1 HP\" effects during combat.\n\nGrants Atk/Spd/Def/Res+10 to unit, unit\ndeals +25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\nUnit can use the following【Style】:\n―――――――― Freeze Style ――――――――\nUnit can attack foes within 6 spaces of unit\nand 3 rows or 3 columns centered on unit\nregardless of unit's range.\n(Damage dealt by unit's attacks and damage\nfrom foe's attacks during that combat are\nreduced to 0, and foes' Savior effects will\nnot trigger (Røkkr take at least 1 damage).)\n\nAfter combat, inflicts【Gravity】,【Isolation】, and\nstatus preventing counterattacks on foe\nthrough its next action, and grants another\naction to unit.\n\nUnit cannot move or attack structures,\nafter-combat movement effects do not occur,\nand remaining movement granted from Canto\nis treated as 0. Unit suffers a counterattack if\nany of the following conditions are met: foe is\narmored with Range = 2, foe can counterattack\nregardless of unit's range, or foe's Range is the\nsame as the distance between unit and foe.\nSkill effect's Range is treated as 2.\nThis Style can be used only once per turn.\n――――――――――――――――――――――――\n\n【Style】\nChange Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style.\n\n【Gravity】\nRestricts target's movement to 1 space through\nits next action.\n\n【Isolation】\nTarget cannot use or be the target of Assist\nskills through its next action. (Target can\nneither use nor be the target of skills like\nDance and Sing, skills that neutralize penalties,\nlike Restore and Harsh Command+, etc.)"
   },
   {
     "key": "MSID_H_可憐なる夜の杖_NOSKW",
     "value": "$aCalculates damage from staff like other\nweapons. Accelerates Special trigger\n(cooldown count-1; max cooldown count\nvalue cannot be reduced below 1).\n\nFor foes within 3 rows or 3 columns centered\non unit, inflicts Atk/Spd/Def/Res-5, reduces\nthe percentage of foe's non-Special \"reduce\ndamage by X%\" skills by 50% (excluding\narea-of-effect Specials), and neutralizes foe's\nnon-Special \"if foe would reduce unit's HP to 0,\nunit survives with 1 HP\" effects during combat.\n\nGrants Atk/Spd/Def/Res+10 to unit, unit\ndeals +25 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\nUnit can use the following【Style】:\n―――――――― Freeze Style ――――――――\nUnit can attack foes within 6 spaces of unit\nand 3 rows or 3 columns centered on unit\nregardless of unit's range.\n(Damage dealt by unit's attacks and damage\nfrom foe's attacks during that combat are\nreduced to 0, and foes' Savior effects will\nnot trigger (Røkkr take at least 1 damage).)\n\nAfter combat, inflicts【Gravity】,【Isolation】, and\nstatus preventing counterattacks on foe\nthrough its next action, and grants another\naction to unit.\n\nUnit cannot move or attack structures,\nafter-combat movement effects do not occur,\nand remaining movement granted from Canto\nis treated as 0. Unit suffers a counterattack if\nany of the following conditions are met: foe is\narmored with Range = 2, foe can counterattack\nregardless of unit's range, or foe's Range is the\nsame as the distance between unit and foe.\nSkill effect's Range is treated as 2.\nThis Style can be used only once per turn.\n――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_可憐なる夜の杖_SKWINFO",
+    "value": "【Style】\nMSKW_スタイル_短_Data_v1001c_legend\n【Gravity】\nMSKW_グラビティ_Data_v1001c_legend\n【Isolation】\nMSKW_補助不可_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1001c_legend",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style."
+  },
+  {
+    "key": "MSKW_グラビティ_Data_v1001c_legend",
+    "value": "Restricts target's movement to 1 space through\nits next action."
+  },
+  {
+    "key": "MSKW_補助不可_Data_v1001c_legend",
+    "value": "Target cannot use or be the target of Assist\nskills through its next action. (Target can\nneither use nor be the target of skills like\nDance and Sing, skills that neutralize penalties,\nlike Restore and Harsh Command+, etc.)"
   },
   {
     "key": "MSID_H_計略・女神の舞",
@@ -1004,12 +1036,56 @@
     "value": "$aIf an Assist skill is used, unit's Special cooldown\ncount does not go down.\n\nWhen Special triggers, boosts damage by\n70% of the greater of unit's or foe's Atk\n(calculates damage from staff after combat\ndamage is added).\n\nReduces damage from foe's first attack by\n40% during combat (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes).\n\nAt start of player phase or enemy phase,\ngrants【Atk Liberate】and【Spd Liberate】to\nunit and allies within 2 spaces of unit for 1 turn."
   },
   {
+    "key": "MSID_H_業火疾風の招福_SKWINFO",
+    "value": "【Atk Liberate】\nMSKW_攻撃の解放_Data_v1001c_legend\n【Spd Liberate】\nMSKW_速さの解放_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001c_legend_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001c_legend_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001c_legend",
+    "value": "Grants bonus to Atk during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001c_legend",
+    "value": "Grants bonus to Spd during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1001c_legend",
+    "value": "All effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
+  },
+  {
     "key": "MSID_H_可憐な花",
     "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nIf unit initiates combat, after combat, inflicts\n【Undefended】and【Discord】on target and foes\nwithin 2 spaces of target through their\nnext actions, and applies【Divine Vein (Haze)】\non target's space and on each space within\n2 spaces of target's space for 1 turn.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and\nneutralizes effects that inflict \"Special\ncooldown charge -X\" on unit during combat,\nand also, if decreasing the Spd difference\nnecessary to make a follow-up attack by 10\nwould allow unit to trigger a follow-up attack\n(excluding guaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat.\n\n【Canto (Dist.; Max ３, Min １)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)\n\n【Undefended】\nUnit cannot be protected by Savior through\ntheir next action.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5).\n\n【Divine Vein (Haze)】\nApplies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses during combat.\n\n【Potent Follow 100%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
   },
   {
     "key": "MSID_H_可憐な花_NOSKW",
     "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nIf unit initiates combat, after combat, inflicts\n【Undefended】and【Discord】on target and foes\nwithin 2 spaces of target through their\nnext actions, and applies【Divine Vein (Haze)】\non target's space and on each space within\n2 spaces of target's space for 1 turn.\n\nGrants Atk/Spd/Def/Res+5 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and\nneutralizes effects that inflict \"Special\ncooldown charge -X\" on unit during combat,\nand also, if decreasing the Spd difference\nnecessary to make a follow-up attack by 10\nwould allow unit to trigger a follow-up attack\n(excluding guaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat."
+  },
+  {
+    "key": "MSID_H_可憐な花_SKWINFO",
+    "value": "【Canto (Dist.; Max ３, Min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1001c_legend\n【Undefended】\nMSKW_護られ不可_Data_v1001c_legend\n【Discord】\nMSKW_不和_短_Data_v1001c_legend\n【Divine Vein (Haze)】\nMSKW_天脈・瘴気_短_Data_v1001c_legend\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1001c_legend",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)"
+  },
+  {
+    "key": "MSKW_護られ不可_Data_v1001c_legend",
+    "value": "Unit cannot be protected by Savior through\ntheir next action."
+  },
+  {
+    "key": "MSKW_不和_短_Data_v1001c_legend",
+    "value": "Inflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5)."
+  },
+  {
+    "key": "MSKW_天脈・瘴気_短_Data_v1001c_legend",
+    "value": "Applies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses during combat."
   },
   {
     "key": "MSID_H_指導1",
@@ -1020,12 +1096,28 @@
     "value": "$aAt start of turn, for allies within 2 spaces of\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 4 (excluding effects from【Phantom】),\ngrants【Great Talent】+1 to ally's\ncorresponding stat.\n\nIf a Rally or movement Assist skill is used by\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 4 (excluding effects from【Phantom】),\ngrants【Great Talent】+1 to target ally's\ncorresponding stat (for staff Assist skills,\nstat value is determined after Assist skill\nis used).\n\n(This skill grants max of【Great Talent】+3.)"
   },
   {
+    "key": "MSID_H_指導1_SKWINFO",
+    "value": "【Phantom】\nMSKW_虚勢_Data_v1001c_legend\n【Great Talent】\nMSKW_大器_Data_v1001c_legend"
+  },
+  {
+    "key": "MSKW_虚勢_Data_v1001c_legend",
+    "value": "If a skill effect compares unit's stats to foe or\nally stats, treats unit's stats as if granted +X."
+  },
+  {
+    "key": "MSKW_大器_Data_v1001c_legend",
+    "value": "Adds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
+  },
+  {
     "key": "MSID_H_指導2",
     "value": "$aAt start of turn, for allies within 2 spaces of\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 7 (excluding effects from【Phantom】),\ngrants【Great Talent】+2 to ally's\ncorresponding stat.\n\nIf a Rally or movement Assist skill is used by\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 7 (excluding effects from【Phantom】),\ngrants【Great Talent】+2 to target ally's\ncorresponding stat (for staff Assist skills,\nstat value is determined after Assist skill\nis used).\n\n(This skill grants max of【Great Talent】+6.)\n\n【Phantom】\nIf a skill effect compares unit's stats to foe or\nally stats, treats unit's stats as if granted +X.\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_指導2_NOSKW",
     "value": "$aAt start of turn, for allies within 2 spaces of\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 7 (excluding effects from【Phantom】),\ngrants【Great Talent】+2 to ally's\ncorresponding stat.\n\nIf a Rally or movement Assist skill is used by\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 7 (excluding effects from【Phantom】),\ngrants【Great Talent】+2 to target ally's\ncorresponding stat (for staff Assist skills,\nstat value is determined after Assist skill\nis used).\n\n(This skill grants max of【Great Talent】+6.)"
+  },
+  {
+    "key": "MSID_H_指導2_SKWINFO",
+    "value": "【Phantom】\nMSKW_虚勢_Data_v1001c_legend\n【Great Talent】\nMSKW_大器_Data_v1001c_legend"
   },
   {
     "key": "MSID_H_指導3",
@@ -1036,12 +1128,20 @@
     "value": "$aAt start of turn, for allies within 2 spaces of\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 10 (excluding effects from【Phantom】),\ngrants【Great Talent】+3 to ally's\ncorresponding stat.\n\nIf a Rally or movement Assist skill is used by\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 10 (excluding effects from【Phantom】),\ngrants【Great Talent】+3 to target ally's\ncorresponding stat (for staff Assist skills,\nstat value is determined after Assist skill\nis used).\n\n(This skill grants max of【Great Talent】+9.)"
   },
   {
+    "key": "MSID_H_指導3_SKWINFO",
+    "value": "【Phantom】\nMSKW_虚勢_Data_v1001c_legend\n【Great Talent】\nMSKW_大器_Data_v1001c_legend"
+  },
+  {
     "key": "MSID_H_指導4",
     "value": "$aAt start of turn, for allies within 2 spaces of\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 10 (excluding effects from【Phantom】),\ngrants【Great Talent】+3 to ally's\ncorresponding stat.\n\nIf a Rally or movement Assist skill is used by\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 10 (excluding effects from【Phantom】),\ngrants【Great Talent】+3 to target ally's\ncorresponding stat (for staff Assist skills,\nstat value is determined after Assist skill\nis used).\n\nGrants Atk/Spd/Def/Res+X to unit (X =\nmaximum value of【Great Talent】among allies\non the map; max 9; calculates each stat bonus\nindependently), unit deals +5 damage (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's first attack by 5 during combat\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks\ntwice,\" it means the first and second strikes).\n\n(This skill grants max of【Great Talent】+9.)\n\n【Phantom】\nIf a skill effect compares unit's stats to foe or\nally stats, treats unit's stats as if granted +X.\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_指導4_NOSKW",
     "value": "$aAt start of turn, for allies within 2 spaces of\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 10 (excluding effects from【Phantom】),\ngrants【Great Talent】+3 to ally's\ncorresponding stat.\n\nIf a Rally or movement Assist skill is used by\nunit, if unit's Atk, Spd, Def, or Res ≥ ally's\nstat - 10 (excluding effects from【Phantom】),\ngrants【Great Talent】+3 to target ally's\ncorresponding stat (for staff Assist skills,\nstat value is determined after Assist skill\nis used).\n\nGrants Atk/Spd/Def/Res+X to unit (X =\nmaximum value of【Great Talent】among allies\non the map; max 9; calculates each stat bonus\nindependently), unit deals +5 damage (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's first attack by 5 during combat\n(\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks\ntwice,\" it means the first and second strikes).\n\n(This skill grants max of【Great Talent】+9.)"
+  },
+  {
+    "key": "MSID_H_指導4_SKWINFO",
+    "value": "【Phantom】\nMSKW_虚勢_Data_v1001c_legend\n【Great Talent】\nMSKW_大器_Data_v1001c_legend"
   },
   {
     "key": "MSID_H_紋章ベレト",

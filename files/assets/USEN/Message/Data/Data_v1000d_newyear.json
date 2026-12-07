@@ -8,12 +8,24 @@
     "value": "$aGrants bonus to Atk during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8). (For 1 turn.)"
   },
   {
+    "key": "MID_ENHANCE_FORMAL_HELP_100_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1000d_newyear",
+    "value": "All effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
+  },
+  {
     "key": "MID_ENHANCE_FORMAL_HELP_101",
     "value": "$aGrants bonus to Res during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8). (For 1 turn.)\n\n【Bonus】\nAll effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
   },
   {
     "key": "MID_ENHANCE_FORMAL_HELP_101_NOSKW",
     "value": "$aGrants bonus to Res during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8). (For 1 turn.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_101_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1000d_newyear"
   },
   {
     "key": "MID_ENHANCE_HELP_100",
@@ -880,6 +892,14 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\nNeutralizes \"effective against flying\" bonuses.\n\nFor foes within 3 rows or 3 columns centered\non unit, inflicts Atk/Spd/Def/Res-5, inflicts\nadditional penalty on foe's Atk/Spd/Def/Res =\ncurrent bonus on each of foe's stats × 2\n(calculates each stat penalty independently),\nand reduces the percentage of foe's\nnon-Special \"reduce damage by X%\" skills by\n50% during combat (excluding area-of-effect\nSpecials).\n\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby X (excluding area-of-effect Specials),\nreduces damage from foe's Specials by an\nadditional X (excluding area-of-effect Specials;\nif unit has weapon-triangle disadvantage,\nX = 20% of unit's Spd; otherwise, X = 50%\nof unit's Spd), and neutralizes effects that\ninflict \"Special cooldown charge -X\" on unit\nduring combat.\n\nUnit can use the following【Style】:\n――――― Weapon Triangle: Red Style ―――――\nWhen determining weapon triangle, counts\nunit as red (does not affect skill effects\nthat trigger based on attribute, such as \"if\nin combat against a red foe\"). This Style can\nbe used only once per turn.\n―――――――――――――――――――――――――"
   },
   {
+    "key": "MSID_H_天の女神姉妹の祭器_SKWINFO",
+    "value": "【Style】\nMSKW_スタイル_短_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1000d_newyear",
+    "value": "Change Style using the Style button at the\nbottom of the screen.\n\nA unit's Style is only active when that unit\nis taking an action. Style use is disabled when\nunit is deployed using Pair Up or when unit is\nequipped with multiple skills that have a Style."
+  },
+  {
     "key": "MSID_H_愛しき姉の羽子板",
     "value": "$aEnables【Canto (Rem.; Min １)】.\n\nNeutralizes \"effective against flying\" bonuses.\nGrants Spd+3. Unit can counterattack\nregardless of foe's range.\n\nGrants Atk/Spd+5 to allies within 3 spaces\nof unit during combat and those allies can\ncounterattack regardless of foe's range.\n\nFor allies within 3 spaces of unit, if ally's\nHP > 1 and foe would reduce ally's HP to 0\nduring combat, ally survives with 1 HP, and\nafter combat, restores 40 HP and grants\nAtk/Spd【Great Talent】+10 to ally (effect only\ntriggers for player's team once per map\nand does not stack with non-Special effects\nthat allow unit to survive with 1 HP if foe's\nattack would reduce unit's HP to 0; when any\nother such effect triggers on an ally granted\nthis effect, this effect will trigger too).\n\nGrants Atk/Spd/Def/Res+15 to unit, neutralizes\nfoe's bonuses, unit deals +X damage (excluding\narea-of-effect Specials; X = 15 + total value of\nAtk and Spd【Great Talent】), reduces damage\nfrom foe's first attack by 15 (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes), and neutralizes effects that\nguarantee foe's follow-up attacks and effects\nthat prevent unit's follow-up attacks\nduring combat.\n\n(This skill grants max of【Great Talent】+10.)\n\n【Canto (Rem.; Min １)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = any\nmovement not already used that turn (min. １;\nif unit used a movement skill that warped\nthem, unit can move １ space(s)).\n(Once per turn. Only highest value applied.\nDoes not stack.)\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
@@ -888,12 +908,40 @@
     "value": "$aEnables【Canto (Rem.; Min １)】.\n\nNeutralizes \"effective against flying\" bonuses.\nGrants Spd+3. Unit can counterattack\nregardless of foe's range.\n\nGrants Atk/Spd+5 to allies within 3 spaces\nof unit during combat and those allies can\ncounterattack regardless of foe's range.\n\nFor allies within 3 spaces of unit, if ally's\nHP > 1 and foe would reduce ally's HP to 0\nduring combat, ally survives with 1 HP, and\nafter combat, restores 40 HP and grants\nAtk/Spd【Great Talent】+10 to ally (effect only\ntriggers for player's team once per map\nand does not stack with non-Special effects\nthat allow unit to survive with 1 HP if foe's\nattack would reduce unit's HP to 0; when any\nother such effect triggers on an ally granted\nthis effect, this effect will trigger too).\n\nGrants Atk/Spd/Def/Res+15 to unit, neutralizes\nfoe's bonuses, unit deals +X damage (excluding\narea-of-effect Specials; X = 15 + total value of\nAtk and Spd【Great Talent】), reduces damage\nfrom foe's first attack by 15 (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes), and neutralizes effects that\nguarantee foe's follow-up attacks and effects\nthat prevent unit's follow-up attacks\nduring combat.\n\n(This skill grants max of【Great Talent】+10.)"
   },
   {
+    "key": "MSID_H_愛しき姉の羽子板_SKWINFO",
+    "value": "【Canto (Rem.; Min １)】\nMSKW_再移動（残り、最低）_補足短_１_Data_v1000d_newyear\n【Great Talent】\nMSKW_大器_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_再移動（残り、最低）_補足短_１_Data_v1000d_newyear",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = any\nmovement not already used that turn (min. １;\nif unit used a movement skill that warped\nthem, unit can move １ space(s)).\n(Once per turn. Only highest value applied.\nDoes not stack.)"
+  },
+  {
+    "key": "MSKW_大器_Data_v1000d_newyear",
+    "value": "Adds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
+  },
+  {
     "key": "MSID_H_一年の計の扇子",
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nIf defending in Aether Raids, at the start\nof enemy phase, grants【Foresight Snare】\nto allies closest to the bottom of the map\nwithin 3 columns centered on unit for 1 turn.\n\nIf not defending in Aether Raids, at the start\nof enemy phase, if there is only one ally\n(excluding unit) with the highest Def among\nallies closest to foes, grants\n【Foresight Snare】to that ally for 1 turn.\n\nFor foes within 3 rows or 3 columns centered\non unit, inflicts Atk/Def/Res-5 during combat,\nand also, if foe's attack can trigger their Special\nand if foe's Res at the start of battle ≤ 39,\ninflicts Special cooldown count+1 on foe before\nfoe's first attack during combat (cannot exceed\nthe foe's maximum Special cooldown; \"at start\nof battle\" excludes increases to Res granted\nafter foe is deployed, such as Legendary\nEffects, Mythic Effects, Bonus Heroes, Great\nTalent, etc.).\n\nGrants Atk/Def/Res+11 to unit, unit deals +25\ndamage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), and\ngrants Special cooldown count-X to unit\nbefore unit's first attack during combat (X =\nnumber of Penalty effects active on foe,\nexcluding stat penalties; max 2).\n\n【Foresight Snare】\nIf foe initiates combat and there were no\ncombat instances on the current turn yet\n(player phase and enemy phase are counted\nseparately), triggers the following effects:\n- Cancels foe's attack, completing their action.\n- Inflicts【Isolation】and status preventing\ncounterattacks on foe through foe's next\naction.\n- Cancels Foresight Snare granted to your army.\n\n(These effect trigger after Aether Raids traps\nbut before Savior; does not trigger in Pawns\nof Loki).\n\n【Isolation】\nTarget cannot use or be the target of Assist\nskills through its next action. (Target can\nneither use nor be the target of skills like\nDance and Sing, skills that neutralize penalties,\nlike Restore and Harsh Command+, etc.)"
   },
   {
     "key": "MSID_H_一年の計の扇子_NOSKW",
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nIf defending in Aether Raids, at the start\nof enemy phase, grants【Foresight Snare】\nto allies closest to the bottom of the map\nwithin 3 columns centered on unit for 1 turn.\n\nIf not defending in Aether Raids, at the start\nof enemy phase, if there is only one ally\n(excluding unit) with the highest Def among\nallies closest to foes, grants\n【Foresight Snare】to that ally for 1 turn.\n\nFor foes within 3 rows or 3 columns centered\non unit, inflicts Atk/Def/Res-5 during combat,\nand also, if foe's attack can trigger their Special\nand if foe's Res at the start of battle ≤ 39,\ninflicts Special cooldown count+1 on foe before\nfoe's first attack during combat (cannot exceed\nthe foe's maximum Special cooldown; \"at start\nof battle\" excludes increases to Res granted\nafter foe is deployed, such as Legendary\nEffects, Mythic Effects, Bonus Heroes, Great\nTalent, etc.).\n\nGrants Atk/Def/Res+11 to unit, unit deals +25\ndamage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 15\n(excluding area-of-effect Specials), and\ngrants Special cooldown count-X to unit\nbefore unit's first attack during combat (X =\nnumber of Penalty effects active on foe,\nexcluding stat penalties; max 2)."
+  },
+  {
+    "key": "MSID_H_一年の計の扇子_SKWINFO",
+    "value": "【Foresight Snare】\nMSKW_予知の罠_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_予知の罠_Data_v1000d_newyear_SKWINFO",
+    "value": "【Isolation】\nMSKW_補助不可_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_予知の罠_Data_v1000d_newyear",
+    "value": "If foe initiates combat and there were no\ncombat instances on the current turn yet\n(player phase and enemy phase are counted\nseparately), triggers the following effects:\n- Cancels foe's attack, completing their action.\n- Inflicts【Isolation】and status preventing\ncounterattacks on foe through foe's next\naction.\n- Cancels Foresight Snare granted to your army.\n\n(These effect trigger after Aether Raids traps\nbut before Savior; does not trigger in Pawns\nof Loki)."
+  },
+  {
+    "key": "MSKW_補助不可_Data_v1000d_newyear",
+    "value": "Target cannot use or be the target of Assist\nskills through its next action. (Target can\nneither use nor be the target of skills like\nDance and Sing, skills that neutralize penalties,\nlike Restore and Harsh Command+, etc.)"
   },
   {
     "key": "MSID_H_午年の弓",
@@ -912,6 +960,22 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\n\nAt start of turn, inflicts【Triangle Adept】and\n【Exposure】on closest foes and foes within 2\nspaces of those foes through their next actions.\n\nGrants Atk/Spd/Def/Res+9 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat. If\n【Exposure】is active on foe, if unit has\nweapon-triangle advantage, or if foe initiates\ncombat, unit attacks twice during combat."
   },
   {
+    "key": "MSID_H_天に代わりて・近_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_４_Data_v1000d_newyear\n【Triangle Adept】\nMSKW_相性激化_Data_v1000d_newyear\n【Exposure】\nMSKW_弱点露呈_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_４_Data_v1000d_newyear",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
+  },
+  {
+    "key": "MSKW_相性激化_Data_v1000d_newyear",
+    "value": "If unit has weapon-triangle advantage, boosts Atk\nby 20% through its next action, and if unit has\nweapon-triangle disadvantage, reduces Atk by 20%\nthrough its next action."
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1000d_newyear",
+    "value": "Foe's attacks deal +10 damage."
+  },
+  {
     "key": "MSID_H_天舞い立つ",
     "value": "Unit can move through foes' spaces.\n\nFor each foe within 5 spaces of unit, unit can\nmove to any of the nearest spaces adjacent\nto that foe (unless space is impassable terrain).\n\nInflicts Atk/Spd/Def-4 on foe, neutralizes\neffects that grant \"Special cooldown charge\n+X\" to foe, unit deals damage = 20% of the\ngreater of unit's Spd or Def (excluding\narea-of-effect Specials), and reduces damage\nfrom foe's attacks by 20% of the greater of\nunit's Spd or Def during combat (excluding\narea-of-effect Specials)."
   },
@@ -924,6 +988,14 @@
     "value": "$aFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd+5, reduces\ndamage from foe's first attack by 5 (\"first\nattack\" normally means only the first strike; for\neffects that grant \"unit attacks twice,\" it means\nthe first and second strikes), and reduces the\neffect of【Deep Wounds】by 50% during\ncombat, and also, restores 40% of max HP as\ncombat begins (triggers after effects that deal\ndamage as combat begins; only highest value\napplied; does not stack)."
   },
   {
+    "key": "MSID_H_攻速十紋章・治癒_SKWINFO",
+    "value": "【Deep Wounds】\nMSKW_回復不可_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1000d_newyear",
+    "value": "Unit's HP cannot be healed through its\nnext action."
+  },
+  {
     "key": "MSID_H_攻撃魔防の解放",
     "value": "$aAt start of player phase or enemy phase,\ngrants【Atk Liberate】and【Res Liberate】to\nunit and allies closest to foes (excluding unit)\nfor 1 turn.\n\nGrants Atk/Res+4 to unit during combat.\n\nFor unit and allies on the map with the\n【Atk Liberate】or【Res Liberate】effects\nactive, deals damage during combat = number\nof【Bonus】effects active on unit or ally + 5,\nexcluding stat bonuses (max 10; excluding\narea-of-effect Specials).\n\n【Atk Liberate】\nGrants bonus to Atk during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8).\n\n【Res Liberate】\nGrants bonus to Res during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8).\n\n【Bonus】\nAll effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
   },
@@ -932,12 +1004,48 @@
     "value": "$aAt start of player phase or enemy phase,\ngrants【Atk Liberate】and【Res Liberate】to\nunit and allies closest to foes (excluding unit)\nfor 1 turn.\n\nGrants Atk/Res+4 to unit during combat.\n\nFor unit and allies on the map with the\n【Atk Liberate】or【Res Liberate】effects\nactive, deals damage during combat = number\nof【Bonus】effects active on unit or ally + 5,\nexcluding stat bonuses (max 10; excluding\narea-of-effect Specials)."
   },
   {
+    "key": "MSID_H_攻撃魔防の解放_SKWINFO",
+    "value": "【Atk Liberate】\nMSKW_攻撃の解放_Data_v1000d_newyear\n【Res Liberate】\nMSKW_魔防の解放_Data_v1000d_newyear\n【Bonus】\nMSKW_有利な状態_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1000d_newyear_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_魔防の解放_Data_v1000d_newyear_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1000d_newyear",
+    "value": "Grants bonus to Atk during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_魔防の解放_Data_v1000d_newyear",
+    "value": "Grants bonus to Res during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
     "key": "MSID_H_比翼バルドル",
     "value": "$aNeutralizes any【Penalty】and grants\nAtk/Spd/Def/Res+6,【Fringe Bonus】, and\n【Cancel Affinity】to unit and allies within 3\nspaces of unit for 1 turn.\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard).\n\n【Fringe Bonus】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently.\n\n【Cancel Affinity】\nIf unit has weapon-triangle disadvantage,\nreverses weapon-triangle advantage granted\nby foe's skills for 1 turn."
   },
   {
     "key": "MSID_H_比翼バルドル_NOSKW",
     "value": "$aNeutralizes any【Penalty】and grants\nAtk/Spd/Def/Res+6,【Fringe Bonus】, and\n【Cancel Affinity】to unit and allies within 3\nspaces of unit for 1 turn."
+  },
+  {
+    "key": "MSID_H_比翼バルドル_SKWINFO",
+    "value": "【Penalty】\nMSKW_不利な状態異常_Data_v1000d_newyear\n【Fringe Bonus】\nMSKW_真強化増幅_Data_v1000d_newyear\n【Cancel Affinity】\nMSKW_相性相殺_Data_v1000d_newyear"
+  },
+  {
+    "key": "MSKW_不利な状態異常_Data_v1000d_newyear",
+    "value": "All effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
+  },
+  {
+    "key": "MSKW_真強化増幅_Data_v1000d_newyear",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = highest bonus on each stat between\nunit and allies within 2 spaces of unit for 1 turn.\nCalculates each stat bonus independently."
+  },
+  {
+    "key": "MSKW_相性相殺_Data_v1000d_newyear",
+    "value": "If unit has weapon-triangle disadvantage,\nreverses weapon-triangle advantage granted\nby foe's skills for 1 turn."
   },
   {
     "key": "MID_CHAPTER_TITLE_CX118",

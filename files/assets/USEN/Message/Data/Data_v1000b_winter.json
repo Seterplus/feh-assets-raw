@@ -448,6 +448,18 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAfter unit acts (if Canto triggers, after Canto),\ninflicts Atk/Res-7,【Exposure】, and【Panic】on\nclosest foes and foes within 2 spaces of those\nfoes through their next actions.\n\nAfter Canto (including cases where action is\nended due to Canto Control), if unit has used\nan Assist skill on the current turn, grants\nanother action to unit, and re-enables Canto\n(once per turn; does not trigger when affected\nby effects of traps in Aether Raids during\nCanto).\n\nGrants Atk/Spd/Def/Res+15 to unit, unit\ndeals +25 damage (including area-of-effect\nSpecials), and reduces damage from foe's\nattacks by 15 during combat (excluding\narea-of-effect Specials).\n\nIf unit initiates combat after moving to a\ndifferent space, triggers the following effects\ndepending on unit's equipped Special:\nIf unit has an area-of-effect Special equipped,\ngrants Special cooldown count-X to unit before\nSpecial triggers before combat; if unit's attack\ncan trigger unit's Special (excluding\narea-of-effect Specials), grants Special\ncooldown count-X to unit before unit's first\nattack during combat. (X = number of spaces\nfrom start position to end position of unit;\nmax 3.)"
   },
   {
+    "key": "MSID_H_冬夜に輝く希望の星_SKWINFO",
+    "value": "【Exposure】\nMSKW_弱点露呈_Data_v1000b_winter\n【Panic】\nMSKW_パニック_短_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1000b_winter",
+    "value": "Foe's attacks deal +10 damage."
+  },
+  {
+    "key": "MSKW_パニック_短_Data_v1000b_winter",
+    "value": "Converts bonuses on unit into penalties."
+  },
+  {
     "key": "MSID_H_聖夜告げる角笛",
     "value": "Accelerates Special trigger (cooldown count-1).\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Def/Res+X (for\nunit, X = 16; for allies, X = 5), neutralizes\npenalties, and reduces damage from foe's\nattacks by Y during combat (for unit, Y = 15;\nfor allies, Y = 7; excluding area-of-effect\nSpecials), and also, unit's or ally's next attack\ndeals damage = 40% of foe's first-attack\ndamage prior to reductions (resets at end of\ncombat; only highest value applied; does not\nstack), and after combat, restores 7 HP.\n\nReduces damage from foe's Special by 15\nduring combat (excluding area-of-effect\nSpecials) and grants Special cooldown count-Z\nto unit before foe's first attack during combat\n(Z = number of allies within 3 rows or 3\ncolumns centered on unit; max 3; if unit is\nwithin 2 spaces of a structure that a foe can\ndestroy, value is treated as 3.)"
   },
@@ -460,12 +472,28 @@
     "value": "$aFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+5\nand grants Special cooldown count-1 before\nunit's or ally's first attack during their combat,\nand also, if unit's or ally's Spd > foe's Spd,\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's or ally's follow-up attacks during combat.\n\nUnit deals +20 damage (excluding\narea-of-effect Specials) and reduces\ndamage from foe's attacks by 10 during\ncombat (excluding area-of-effect Specials).\n\nEffect:【Dagger ５】"
   },
   {
+    "key": "MSID_H_冬祭の飾り_SKWINFO",
+    "value": "【Dagger ５】\nMSKW_暗器_５_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_暗器_５_Data_v1000b_winter",
+    "value": "After combat, if unit attacked, inflicts\nDef/Res-５ on target and foes within\n2 spaces of target through their next actions."
+  },
+  {
     "key": "MSID_H_冬祭の飾り＋",
     "value": "$aFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+5\nand grants Special cooldown count-1 before\nunit's or ally's first attack during their combat,\nand also, if unit's or ally's Spd > foe's Spd,\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's or ally's follow-up attacks during combat.\n\nUnit deals +20 damage (excluding\narea-of-effect Specials) and reduces\ndamage from foe's attacks by 10 during\ncombat (excluding area-of-effect Specials).\n\nEffect:【Dagger ７】\n\n【Dagger ７】\nAfter combat, if unit attacked, inflicts\nDef/Res-７ on target and foes within\n2 spaces of target through their next actions."
   },
   {
     "key": "MSID_H_冬祭の飾り＋_NOSKW",
     "value": "$aFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+5\nand grants Special cooldown count-1 before\nunit's or ally's first attack during their combat,\nand also, if unit's or ally's Spd > foe's Spd,\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's or ally's follow-up attacks during combat.\n\nUnit deals +20 damage (excluding\narea-of-effect Specials) and reduces\ndamage from foe's attacks by 10 during\ncombat (excluding area-of-effect Specials).\n\nEffect:【Dagger ７】"
+  },
+  {
+    "key": "MSID_H_冬祭の飾り＋_SKWINFO",
+    "value": "【Dagger ７】\nMSKW_暗器_７_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_暗器_７_Data_v1000b_winter",
+    "value": "After combat, if unit attacked, inflicts\nDef/Res-７ on target and foes within\n2 spaces of target through their next actions."
   },
   {
     "key": "MSID_H_真執着",
@@ -476,12 +504,40 @@
     "value": "$aGrants Atk/Spd/Def/Res+9.\n\nIf support partner is on the map, unit can move\nthrough foes' spaces and unit can move to a\nspace within 2 spaces of any support partner\nwithin 3 spaces.\n\nIf support partner is not on the map, at start of\nturn, grants \"unit can move 1 extra space\" to\nunit for 1 turn (that turn only; does not stack).\n\nAt start of player phase or enemy phase,\ngrants【Potent Follow】and【Anathema】to\nunit and allies within 2 spaces of unit for 1 turn.\n\nUnit deals damage during combat = number of\ntimes unit has attacked in the current combat\n× 5 (excluding area-of-effect Specials;\nincluding current attack).\n\nIf unit's Res > foe's Res, or if unit is within 2\nspaces of support partner, or if there is a\nsupport partner with Support Rank of S+ on\nthe map, unit attacks twice during combat.\n\nIf unit's HP > 1 and foe would reduce unit's\nHP to 0, unit survives with 1 HP (once per\ncombat; does not stack with non-Special\neffects that allow unit to survive with 1 HP\nif foe's attack would reduce HP to 0)."
   },
   {
+    "key": "MSID_H_真執着_SKWINFO",
+    "value": "【Potent Follow】\nMSKW_神速追撃_Data_v1000b_winter\n【Anathema】\nMSKW_赤の呪い_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_神速追撃_Data_v1000b_winter_SKWINFO",
+    "value": "【Potent Follow X%】\nMSKW_神速追撃：ダメージ○％_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_神速追撃_Data_v1000b_winter",
+    "value": "If decreasing the Spd difference necessary to\nmake a follow-up attack by 25 would allow\nunit to trigger a follow-up attack (excluding\nguaranteed or prevented follow-ups),\ntriggers【Potent Follow X%】during combat\n(if unit cannot perform follow-up and attack\ntwice, X = 80; otherwise, X = 40)."
+  },
+  {
+    "key": "MSKW_赤の呪い_Data_v1000b_winter",
+    "value": "Inflicts Spd/Def/Res-4 on foes within 3 spaces\nof unit during combat."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ○％_Data_v1000b_winter",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = X% of unit's normal\nattack damage (if unit cannot make a follow-up\nattack, this effect triggers when the standard\nfollow-up attack would occur; this effect is\ntreated like a follow-up attack, so effects like\n\"reduce damage by X%\" still apply, but this\neffect is not affected by effects that prevent\nfollow-ups or \"attacks twice\" effects; only\nhighest value applied; does not stack)."
+  },
+  {
     "key": "MSID_H_真自己研鑽",
     "value": "$aUnit can counterattack regardless of foe's range.\n\nAt start of turn, grants Atk/Spd/Def\n【Great Talent】+3 to unit and allies within\n2 spaces of unit.\n\nFor unit and allies on the map, deals damage\n= value of Def【Great Talent】(max 9; excluding\narea-of-effect Specials) and reduces damage\nfrom foe's attacks by value of Def\n【Great Talent】(max 9; excluding area-of-effect\nSpecials).\n\nGrants Atk/Spd/Def+10 to unit, increases\nSpd difference necessary for foe to make a\nfollow-up attack by 10, neutralizes effects that\nguarantee foe's follow-up attacks and effects\nthat prevent unit's follow-up attacks, and\nreduces the percentage of foe's non-Special\n\"reduce damage by X%\" skills by 50% during\ncombat (excluding area-of-effect Specials).\n\n(This skill grants max of【Great Talent】+18\nfor unit and【Great Talent】+9 for allies.)\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_真自己研鑽_NOSKW",
     "value": "$aUnit can counterattack regardless of foe's range.\n\nAt start of turn, grants Atk/Spd/Def\n【Great Talent】+3 to unit and allies within\n2 spaces of unit.\n\nFor unit and allies on the map, deals damage\n= value of Def【Great Talent】(max 9; excluding\narea-of-effect Specials) and reduces damage\nfrom foe's attacks by value of Def\n【Great Talent】(max 9; excluding area-of-effect\nSpecials).\n\nGrants Atk/Spd/Def+10 to unit, increases\nSpd difference necessary for foe to make a\nfollow-up attack by 10, neutralizes effects that\nguarantee foe's follow-up attacks and effects\nthat prevent unit's follow-up attacks, and\nreduces the percentage of foe's non-Special\n\"reduce damage by X%\" skills by 50% during\ncombat (excluding area-of-effect Specials).\n\n(This skill grants max of【Great Talent】+18\nfor unit and【Great Talent】+9 for allies.)"
+  },
+  {
+    "key": "MSID_H_真自己研鑽_SKWINFO",
+    "value": "【Great Talent】\nMSKW_大器_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_大器_Data_v1000b_winter",
+    "value": "Adds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_守備魔防の詠唱",
@@ -496,12 +552,40 @@
     "value": "$aFoes with Range = 1 cannot move through\nspaces adjacent to unit (does not affect foes\nwith Pass skills). Foes with Range = 2 cannot\nmove through spaces within 2 spaces of unit\n(does not affect foes with Pass skills).\n\nFoes cannot warp into spaces within 4 spaces\nof unit (does not affect foes with Pass skills\nor warp effects from structures, like camps\nand fortresses in Rival Domains).\n\nAt start of turn, inflicts【Share Spoils+】\non closest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nInflicts Atk/Res-5 on foe, foe cannot make a\nfollow-up attack, inflicts Special cooldown\ncharge -1 on foe per attack (only highest\nvalue applied; does not stack), and reduces\ndamage from foe's attacks by 20% of unit's\nRes during combat (excluding area-of-effect\nSpecials). When unit's Special triggers,\ncalculates damage using 150% of unit's Res\ninstead of the value of unit's Atk (excluding\narea-of-effect Specials)."
   },
   {
+    "key": "MSID_H_お疲れ様です！_SKWINFO",
+    "value": "【Share Spoils+】\nMSKW_戦果移譲・広域_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1000b_winter",
+    "value": "Inflicts Atk/Spd/Def/Res-5 on unit during\ncombat and neutralizes \"reduces damage\nby X%\" effects from unit's non-Special skills\n(excluding area-of-effect Specials).\n\nOnce per turn for the entire map, if foe\ninitiates combat and if unit is defeated in\ncombat, grants another action to that foe\nafter combat (this effect has priority over\nother similar effects aside from Share Spoils;\nif this status and Share Spoils are both active\nat the same time, they are both treated as\nhaving been triggered; other similar effects\naside from Share Spoils are treated as not\nhaving triggered)."
+  },
+  {
     "key": "MSID_H_攻撃魔防の共感",
     "value": "$aIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Atk/Res+6,\n【Empathy】, and \"reduces the percentage of\nfoe's non-Special 'reduce damage by X%'\nskills by 50% during combat (excluding\narea-of-effect Specials)\" to unit and target\nally or unit and targeting ally for 1 turn, and\ngrants Special cooldown-1 to unit and target\nally or unit and targeting ally once per turn.\n\nAllies on the map with【Empathy】active deal\n+7 damage during combat (excluding area-of-\neffect Specials).\n\nInflicts Atk/Def/Res-4 on foe and unit deals\n+X+7 damage during combat (excluding\narea-of-effect Specials; X = highest total\nAtk+Res bonuses among unit and allies with\n【Empathy】active).\n\n【Empathy】\nGrants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of【Bonus】effects, excluding\nstat bonuses, and【Penalty】effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7).\n\n【Bonus】\nAll effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance).\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
   {
     "key": "MSID_H_攻撃魔防の共感_NOSKW",
     "value": "$aIf a Rally or movement Assist skill is used by\nunit or targets unit, grants Atk/Res+6,\n【Empathy】, and \"reduces the percentage of\nfoe's non-Special 'reduce damage by X%'\nskills by 50% during combat (excluding\narea-of-effect Specials)\" to unit and target\nally or unit and targeting ally for 1 turn, and\ngrants Special cooldown-1 to unit and target\nally or unit and targeting ally once per turn.\n\nAllies on the map with【Empathy】active deal\n+7 damage during combat (excluding area-of-\neffect Specials).\n\nInflicts Atk/Def/Res-4 on foe and unit deals\n+X+7 damage during combat (excluding\narea-of-effect Specials; X = highest total\nAtk+Res bonuses among unit and allies with\n【Empathy】active)."
+  },
+  {
+    "key": "MSID_H_攻撃魔防の共感_SKWINFO",
+    "value": "【Empathy】\nMSKW_多感_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_多感_Data_v1000b_winter_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1000b_winter\n【Penalty】\nMSKW_不利な状態異常_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_多感_Data_v1000b_winter",
+    "value": "Grants bonus to unit's Atk/Spd/Def/Res =\nnumber of types of【Bonus】effects, excluding\nstat bonuses, and【Penalty】effects, excluding\nstat penalties, active on player team and\nenemy team during combat (max 7)."
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1000b_winter",
+    "value": "All effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
+  },
+  {
+    "key": "MSKW_不利な状態異常_Data_v1000b_winter",
+    "value": "All effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
   {
     "key": "MSID_H_共に未来を導いて",
@@ -512,12 +596,52 @@
     "value": "$aEnables【Canto (Dist.; Max ３, Min １)】.\n\nDisables foe's effects that \"calculate damage\nusing the lower of foe's Def or Res\" during\ncombat (including area-of-effect Specials).\n\nAfter foes' start-of-turn skills trigger, for the\nclosest foes in cardinal directions of unit, if\nunit's Res ≥ foe's Res+X (X = distance from\nunit to foe × 3, -5) and【Time's Grip】is not\nactive on foe, that foe's action ends\nimmediately and inflicts【Time's Grip】\nand【Gravity】on that foe.\n\nFor allies within 3 rows or 3 columns centered\non unit, grants Atk/Spd/Def/Res+5, ally deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and grants\nSpecial cooldown count-1 to ally before ally's\nfirst attack during combat.\n\nGrants Atk/Spd/Def/Res+5 to unit, deals\ndamage = 20% of unit's Res (including\narea-of-effect Specials), reduces damage from\nfoe's attacks by 7 (excluding area-of-effect\nSpecials), unit makes a guaranteed follow-up\nattack during combat."
   },
   {
+    "key": "MSID_H_共に未来を導いて_SKWINFO",
+    "value": "【Canto (Dist.; Max ３, Min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1000b_winter\n【Time's Grip】\nMSKW_時の陥穽_Data_v1000b_winter\n【Gravity】\nMSKW_グラビティ_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1000b_winter",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nunit moved prior to taking action (max ３;\nmin １; if unit used a movement skill\nthat warped them, unit can move １ space(s).)"
+  },
+  {
+    "key": "MSKW_時の陥穽_Data_v1000b_winter",
+    "value": "Inflicts Atk/Spd/Def/Res-4 during combat.\nNeutralizes unit's skills during allies' combat\nthrough unit's next action."
+  },
+  {
+    "key": "MSKW_グラビティ_Data_v1000b_winter",
+    "value": "Restricts target's movement to 1 space through\nits next action."
+  },
+  {
     "key": "MSID_H_速魔十牽制・謀策",
     "value": "$aAt start of player phase or enemy phase, if\nany foes within 3 rows or 3 columns centered\non unit have Res < unit's Res+5, inflicts【Ploy】\nand【Exposure】on those foes through their\nnext actions.\n\nInflicts Spd/Res-4 on foes within 3 rows or 3\ncolumns centered on unit and those foes suffer\nguaranteed follow-up attacks during combat.\n\n【Ploy】\nNeutralizes【Bonus Doubler】,【Treachery】,\nand【Grand Strategy】effects active on unit\nduring combat through unit's next action.\n\n【Exposure】\nFoe's attacks deal +10 damage.\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Treachery】\nUnit deals additional damage = total bonuses\non unit for 1 turn.\n\n【Grand Strategy】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current penalty on each of unit's\nstats × 2 for 1 turn. (Example: if unit has -7\npenalty to Atk, grants Atk+14, for a net bonus\nof Atk+7.) Calculates each stat bonus\nindependently.\n\nUnit's negative effects that last \"through\nunit's next action\" will remain in effect until\nthis status (Grand Strategy) is neutralized."
   },
   {
     "key": "MSID_H_速魔十牽制・謀策_NOSKW",
     "value": "$aAt start of player phase or enemy phase, if\nany foes within 3 rows or 3 columns centered\non unit have Res < unit's Res+5, inflicts【Ploy】\nand【Exposure】on those foes through their\nnext actions.\n\nInflicts Spd/Res-4 on foes within 3 rows or 3\ncolumns centered on unit and those foes suffer\nguaranteed follow-up attacks during combat."
+  },
+  {
+    "key": "MSID_H_速魔十牽制・謀策_SKWINFO",
+    "value": "【Ploy】\nMSKW_謀策_Data_v1000b_winter\n【Exposure】\nMSKW_弱点露呈_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1000b_winter_SKWINFO",
+    "value": "【Bonus Doubler】\nMSKW_強化増幅_Data_v1000b_winter\n【Treachery】\nMSKW_強化ダメージ＋_Data_v1000b_winter\n【Grand Strategy】\nMSKW_神軍師の策_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1000b_winter",
+    "value": "Neutralizes【Bonus Doubler】,【Treachery】,\nand【Grand Strategy】effects active on unit\nduring combat through unit's next action."
+  },
+  {
+    "key": "MSKW_強化増幅_Data_v1000b_winter",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently."
+  },
+  {
+    "key": "MSKW_強化ダメージ＋_Data_v1000b_winter",
+    "value": "Unit deals additional damage = total bonuses\non unit for 1 turn."
+  },
+  {
+    "key": "MSKW_神軍師の策_Data_v1000b_winter",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = current penalty on each of unit's\nstats × 2 for 1 turn. (Example: if unit has -7\npenalty to Atk, grants Atk+14, for a net bonus\nof Atk+7.) Calculates each stat bonus\nindependently.\n\nUnit's negative effects that last \"through\nunit's next action\" will remain in effect until\nthis status (Grand Strategy) is neutralized."
   },
   {
     "key": "MSID_H_盾の護り手・遠・双",
@@ -528,6 +652,14 @@
     "value": "$aIf foe with Range = 2 initiates combat against\nan ally within 2 spaces of unit, triggers\n【Savior】on unit.\n\nIf foe's Range = 2, grants Def/Res+4 to unit\nduring combat, any \"reduces damage by X%\"\neffect that can be triggered only once per\ncombat by unit's equipped Special skill can\nbe triggered up to twice per combat (excludes\nboosted Special effects from engaging; only\nhighest value applied; does not stack), and\nrestores 7 HP to unit when unit deals damage\nto foe during combat (triggers even if 0 damage\nis dealt)."
   },
   {
+    "key": "MSID_H_盾の護り手・遠・双_SKWINFO",
+    "value": "【Savior】\nMSKW_護り手_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_護り手_Data_v1000b_winter",
+    "value": "Unit takes ally's space, enters combat in ally's\nplace, and receives all after-combat effects.\n\nSavior will not trigger if ally is on terrain that\nunit cannot move to or if multiple units are able\nto use Savior during the same combat. If Savior\ntriggers, after-combat movement effects do\nnot occur."
+  },
+  {
     "key": "MSID_H_靴の護り手・理・双",
     "value": "$aIf sword, lance, axe, bow, dagger, or beast foe\ninitiates combat against an ally within 2 spaces\nof unit, triggers【Savior】on unit.\n\nIf foe uses sword, lance, axe, bow, dagger, or\nbeast damage, grants Spd/Def+4 to unit,\ndisables foe's effects that \"calculate damage\nusing the lower of foe's Def or Res\" (including\narea-of-effect Specials), any \"reduces damage\nby X%\" effect that can be triggered only once\nper combat by unit's equipped Special skill can\nbe triggered up to twice per combat (excludes\nboosted Special effects from engaging; only\nhighest value applied; does not stack), and\nrestores 7 HP to unit when unit deals damage\nto foe during combat.\n\n【Savior】\nUnit takes ally's space, enters combat in ally's\nplace, and receives all after-combat effects.\n\nSavior will not trigger if ally is on terrain that\nunit cannot move to or if multiple units are able\nto use Savior during the same combat. If Savior\ntriggers, after-combat movement effects do\nnot occur."
   },
@@ -536,12 +668,32 @@
     "value": "$aIf sword, lance, axe, bow, dagger, or beast foe\ninitiates combat against an ally within 2 spaces\nof unit, triggers【Savior】on unit.\n\nIf foe uses sword, lance, axe, bow, dagger, or\nbeast damage, grants Spd/Def+4 to unit,\ndisables foe's effects that \"calculate damage\nusing the lower of foe's Def or Res\" (including\narea-of-effect Specials), any \"reduces damage\nby X%\" effect that can be triggered only once\nper combat by unit's equipped Special skill can\nbe triggered up to twice per combat (excludes\nboosted Special effects from engaging; only\nhighest value applied; does not stack), and\nrestores 7 HP to unit when unit deals damage\nto foe during combat."
   },
   {
+    "key": "MSID_H_靴の護り手・理・双_SKWINFO",
+    "value": "【Savior】\nMSKW_護り手_Data_v1000b_winter"
+  },
+  {
     "key": "MSID_H_双界アイビー",
     "value": "$aGrants【Resonance: Blades】and\n【Resonance: Shields】to unit and allies from\nthe same titles as unit.\n\nApplies【Divine Vein (Haze)】on closest\nfoes' spaces and on each space within\n2 spaces of those spaces for 2 turns.\n\n【Resonance: Blades】\nGrants Atk/Spd+4 during combat for 1 turn.\n\n【Resonance: Shields】\nGrants Def/Res+4 during combat and the\nfollowing effect for 1 turn: \"During unit's first\ncombat in player phase or enemy phase, foe\ncannot make a follow-up attack.\"\n\n【Divine Vein (Haze)】\nApplies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses (from skills like\nFortify, Rally, etc.) during combat. (Divine\nVein effects do not stack; replaces any\nexisting Divine Vein effect; Divine Vein\neffects applied simultaneously cancel\neach other out.)"
   },
   {
     "key": "MSID_H_双界アイビー_NOSKW",
     "value": "$aGrants【Resonance: Blades】and\n【Resonance: Shields】to unit and allies from\nthe same titles as unit.\n\nApplies【Divine Vein (Haze)】on closest\nfoes' spaces and on each space within\n2 spaces of those spaces for 2 turns."
+  },
+  {
+    "key": "MSID_H_双界アイビー_SKWINFO",
+    "value": "【Resonance: Blades】\nMSKW_双界効果・刃_Data_v1000b_winter\n【Resonance: Shields】\nMSKW_双界効果・盾_Data_v1000b_winter\n【Divine Vein (Haze)】\nMSKW_天脈・瘴気_Data_v1000b_winter"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1000b_winter",
+    "value": "Grants Atk/Spd+4 during combat for 1 turn."
+  },
+  {
+    "key": "MSKW_双界効果・盾_Data_v1000b_winter",
+    "value": "Grants Def/Res+4 during combat and the\nfollowing effect for 1 turn: \"During unit's first\ncombat in player phase or enemy phase, foe\ncannot make a follow-up attack.\""
+  },
+  {
+    "key": "MSKW_天脈・瘴気_Data_v1000b_winter",
+    "value": "Applies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses (from skills like\nFortify, Rally, etc.) during combat. (Divine\nVein effects do not stack; replaces any\nexisting Divine Vein effect; Divine Vein\neffects applied simultaneously cancel\neach other out.)"
   },
   {
     "key": "MID_CHAPTER_TITLE_CX117",

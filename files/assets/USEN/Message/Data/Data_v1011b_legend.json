@@ -812,12 +812,52 @@
     "value": "$aUnit can counterattack regardless of foe's range.\n\nAt start of player phase or enemy phase, grants\n【Atk Liberate】,【Def Liberate】, and【Reflex】\nto unit and allies within 3 spaces of unit for\n1 turn.\n\nAfter start-of-turn effects trigger on enemy\nphase, if unit's space has no Divine Vein effect\napplied by unit's team, applies\n【Divine Vein (Ice)】to that space for 1 turn\n(excludes warp spaces in Rival Domains).\n\nIf foe initiates combat against an ally on the\nmap and the ally is defeated in combat, applies\n【Divine Vein (Ice)】to unit's space and\nthat ally's space after combat for 1 turn\n(excludes warp spaces in Rival Domains).\n\nGrants Atk/Spd/Def/Res+10 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), and\nneutralizes effects that inflict \"Special\ncooldown charge -X\" on unit during combat.\n\nIf unit's space has a Divine Vein effect applied\nby unit's team, damage from foe's attacks is\nreduced to 0 during combat (excluding\narea-of-effect Specials; Røkkr take at least\n1 damage).\n\nIf unit's space has a Divine Vein effect applied\nby unit's team after combat, neutralizes that\nDivine Vein effect. (If a Divine Vein effect is\napplied, destroyed, and neutralized at the same\ntime, application, destruction, and neutralization\nof the effect are processed in order.)"
   },
   {
+    "key": "MSID_H_人の心を_SKWINFO",
+    "value": "【Atk Liberate】\nMSKW_攻撃の解放_短_Data_v1011b_legend\n【Def Liberate】\nMSKW_守備の解放_短_Data_v1011b_legend\n【Reflex】\nMSKW_反射_Data_v1011b_legend\n【Divine Vein (Ice)】\nMSKW_天脈・氷_短_Data_v1011b_legend"
+  },
+  {
+    "key": "MSKW_攻撃の解放_短_Data_v1011b_legend",
+    "value": "Grants bonus to Atk during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_守備の解放_短_Data_v1011b_legend",
+    "value": "Grants bonus to Def during combat = number\nof Bonus effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_反射_Data_v1011b_legend",
+    "value": "Reduces damage from foe's first attack by 7\nduring combat (\"first attack\" normally means\nonly the first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes) and unit's next attack deals damage =\ntotal damage reduced from foe's first attack\n(by any source, including other skills; resets at\nend of combat). (For 1 turn.)"
+  },
+  {
+    "key": "MSKW_天脈・氷_短_Data_v1011b_legend",
+    "value": "Applies the following status on space: Foes\ntreat space as impassable terrain while status\nis active, but status is destructible (with 1 HP).\nAllies can move into and occupy space. If any\nallies occupy spaces with Divine Vein (Ice)\napplied, attacks targeting those spaces will hit\nthe ally over destroying the Divine Vein (Ice).\n(Does not trigger in Pawns of Loki.)"
+  },
+  {
     "key": "MSID_H_死の王の名において",
     "value": "$aAt start of player phase or enemy phase, grants\n【Truly Incited】and【Creation Pulse】to unit\nand allies within 2 spaces of unit for 1 turn.\n\nAt start of turn, applies【Divine Vein (Haze)】on\nclosest foes' spaces and on each space within\n2 spaces of those spaces for 1 turn.\n\nIf unit initiates combat, applies\n【Divine Vein (Haze)】on target's space and\non each space within 2 spaces of target's\nspace for 1 turn after combat.\n\nAfter Canto (including cases where action is\nended due to Canto Control), if unit entered\ncombat on the current turn, grants another\naction to unit, and re-enables Canto (once per\nturn; does not trigger when affected by effects\nof traps in Aether Raids during Canto).\n\nGrants Atk/Spd/Def/Res+5, deals +7 damage\n(excluding area-of-effect Specials), reduces\ndamage from foe's attacks by 7 (excluding\narea-of-effect Specials), and grants Special\ncooldown count-2 to unit before unit's first\nfollow-up attack during combat.\n\nIf foe does not use magic or staff,\ninflicts Atk/Spd/Def/Res-X on foe during\ncombat (X = value of foe's【Great Talent】;\ncalculates each stat independently).\n\n【Truly Incited】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8).\n\n【Creation Pulse】\nIf unit's attack can trigger unit's Special, grants\nSpecial cooldown count-X before unit's first\nattack during combat (X = number of Penalty\neffects active on foe, excluding stat penalties;\nmax 2).\n(For 1 turn.)\n\n【Divine Vein (Haze)】\nApplies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses during combat.\n\n【Great Talent】\nAdds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_死の王の名において_NOSKW",
     "value": "$aAt start of player phase or enemy phase, grants\n【Truly Incited】and【Creation Pulse】to unit\nand allies within 2 spaces of unit for 1 turn.\n\nAt start of turn, applies【Divine Vein (Haze)】on\nclosest foes' spaces and on each space within\n2 spaces of those spaces for 1 turn.\n\nIf unit initiates combat, applies\n【Divine Vein (Haze)】on target's space and\non each space within 2 spaces of target's\nspace for 1 turn after combat.\n\nAfter Canto (including cases where action is\nended due to Canto Control), if unit entered\ncombat on the current turn, grants another\naction to unit, and re-enables Canto (once per\nturn; does not trigger when affected by effects\nof traps in Aether Raids during Canto).\n\nGrants Atk/Spd/Def/Res+5, deals +7 damage\n(excluding area-of-effect Specials), reduces\ndamage from foe's attacks by 7 (excluding\narea-of-effect Specials), and grants Special\ncooldown count-2 to unit before unit's first\nfollow-up attack during combat.\n\nIf foe does not use magic or staff,\ninflicts Atk/Spd/Def/Res-X on foe during\ncombat (X = value of foe's【Great Talent】;\ncalculates each stat independently).\n"
+  },
+  {
+    "key": "MSID_H_死の王の名において_SKWINFO",
+    "value": "【Truly Incited】\nMSKW_真奮激_Data_v1011b_legend\n【Creation Pulse】\nMSKW_開闢の鼓動_補足短_Data_v1011b_legend\n【Divine Vein (Haze)】\nMSKW_天脈・瘴気_短_Data_v1011b_legend\n【Great Talent】\nMSKW_大器_Data_v1011b_legend"
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1011b_legend",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8)."
+  },
+  {
+    "key": "MSKW_開闢の鼓動_補足短_Data_v1011b_legend",
+    "value": "If unit's attack can trigger unit's Special, grants\nSpecial cooldown count-X before unit's first\nattack during combat (X = number of Penalty\neffects active on foe, excluding stat penalties;\nmax 2).\n(For 1 turn.)"
+  },
+  {
+    "key": "MSKW_天脈・瘴気_短_Data_v1011b_legend",
+    "value": "Applies the following effects on space:\nInflicts Atk/Spd/Def/Res-5 on foe and\nneutralizes foe's bonuses during combat."
+  },
+  {
+    "key": "MSKW_大器_Data_v1011b_legend",
+    "value": "Adds value of Great Talent (+X) to specified\nstats (until end of battle; max value of X is\ndetermined by the stat reaching the limit of 99,\neach stat calculated separately and cannot\nexceed max value for each skill; stat increases\nare not treated as Bonus effects)."
   },
   {
     "key": "MSID_H_サイレスガード・広",

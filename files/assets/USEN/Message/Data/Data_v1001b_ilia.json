@@ -20,6 +20,14 @@
     "value": "$aGrants bonus to Spd during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8). (For 1 turn.)"
   },
   {
+    "key": "MID_ENHANCE_FORMAL_HELP_104_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1001b_ilia",
+    "value": "All effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance)."
+  },
+  {
     "key": "MID_ENHANCE_HELP_102",
     "value": "Status effect that can trigger other skill effects"
   },
@@ -600,12 +608,44 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\n\nIf a skill compares unit's Spd to a foe's or ally's\nSpd, treats unit's Spd as if granted +7.\n\nAt start of player phase or enemy phase, grants\n【Reflex】,【Dodge】, and【Truly Incited】to unit\nand allies within 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials),\nreduces damage from foe's Specials by an\nadditional 15 (excluding area-of-effect\nSpecials), and neutralizes effects that inflict\n\"Special cooldown charge -X\" on unit during\ncombat. If decreasing the Spd difference\nnecessary to make a follow-up attack by 10\nwould allow unit to trigger a follow-up attack\n(excluding guaranteed or prevented follow-ups),\ntriggers【Potent Follow 100%】during combat."
   },
   {
+    "key": "MSID_H_イリアの長剣_SKWINFO",
+    "value": "【Reflex】\nMSKW_反射_Data_v1001b_ilia\n【Dodge】\nMSKW_回避_短_Data_v1001b_ilia\n【Truly Incited】\nMSKW_真奮激_Data_v1001b_ilia\n【Potent Follow 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_反射_Data_v1001b_ilia",
+    "value": "Reduces damage from foe's first attack by 7\nduring combat (\"first attack\" normally means\nonly the first strike; for effects that grant \"unit\nattacks twice,\" it means the first and second\nstrikes) and unit's next attack deals damage =\ntotal damage reduced from foe's first attack\n(by any source, including other skills; resets at\nend of combat). (For 1 turn.)"
+  },
+  {
+    "key": "MSKW_回避_短_Data_v1001b_ilia",
+    "value": "If unit's Spd > foe's Spd, reduces damage from\nattacks during combat and from area-of-effect\nSpecials (excluding Røkkr area-of-effect\nSpecials) by percentage = difference between\nstats × 4 (max 40%)."
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1001b_ilia",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = number of spaces from start\nposition to end position of whoever\ninitiated combat × 2 (max 8)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1001b_ilia",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = 100% of\nunit's normal attack damage (if unit cannot\nmake a follow-up attack, this effect triggers\nwhen the standard follow-up attack would\noccur; this effect is treated like a follow-up\nattack, so effects like \"reduce damage by\nX%\" still apply, but this effect is not affected\nby effects that prevent follow-ups or\n\"attacks twice\" effects; only highest\nvalue applied; does not stack)."
+  },
+  {
     "key": "MSID_H_イリアの長槍",
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nGrants Res+3.\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+Z\n(for unit, Z = 15; for allies, Z = 5) and deals +Y\ndamage (excluding area-of-effect Specials; for\nunit, Y = 25; for allies, Y = 10) during combat,\nand also, if decreasing the Spd difference\nnecessary to make a follow-up attack by 25\nwould allow unit or ally to trigger a follow-up\nattack (excluding guaranteed or prevented\nfollow-ups), triggers【Potent Follow X%】during\ncombat (if unit or ally cannot perform follow-up\nand attack twice, X = 100; otherwise, X = 50).\n\nReduces damage from foe's attacks by 15\nduring combat (excluding area-of-effect\nSpecials). If unit initiates combat, unit can make\na follow-up attack before foe's next attack.\n\n【Canto (Dist. +1; Max ４)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n【Potent Follow X%】\nTriggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = X% of unit's normal\nattack damage (if unit cannot make a follow-up\nattack, this effect triggers when the standard\nfollow-up attack would occur; this effect is\ntreated like a follow-up attack, so effects like\n\"reduce damage by X%\" still apply, but this\neffect is not affected by effects that prevent\nfollow-ups or \"attacks twice\" effects; only\nhighest value applied; does not stack)."
   },
   {
     "key": "MSID_H_イリアの長槍_NOSKW",
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nGrants Res+3.\n\nFor unit and allies within 3 rows or 3 columns\ncentered on unit, grants Atk/Spd/Def/Res+Z\n(for unit, Z = 15; for allies, Z = 5) and deals +Y\ndamage (excluding area-of-effect Specials; for\nunit, Y = 25; for allies, Y = 10) during combat,\nand also, if decreasing the Spd difference\nnecessary to make a follow-up attack by 25\nwould allow unit or ally to trigger a follow-up\nattack (excluding guaranteed or prevented\nfollow-ups), triggers【Potent Follow X%】during\ncombat (if unit or ally cannot perform follow-up\nand attack twice, X = 100; otherwise, X = 50).\n\nReduces damage from foe's attacks by 15\nduring combat (excluding area-of-effect\nSpecials). If unit initiates combat, unit can make\na follow-up attack before foe's next attack."
+  },
+  {
+    "key": "MSID_H_イリアの長槍_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia\n【Potent Follow X%】\nMSKW_神速追撃：ダメージ○％_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)"
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ○％_Data_v1001b_ilia",
+    "value": "Triggers an additional follow-up attack\nimmediately after unit's standard follow-up\nattack and deals damage = X% of unit's normal\nattack damage (if unit cannot make a follow-up\nattack, this effect triggers when the standard\nfollow-up attack would occur; this effect is\ntreated like a follow-up attack, so effects like\n\"reduce damage by X%\" still apply, but this\neffect is not affected by effects that prevent\nfollow-ups or \"attacks twice\" effects; only\nhighest value applied; does not stack)."
   },
   {
     "key": "MSID_H_イリアの戦斧",
@@ -616,6 +656,18 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\nAccelerates Special trigger (cooldown count-1).\n\nAt start of turn and after unit acts (if Canto\ntriggers, after Canto), inflicts Spd/Def-7,\n【Frozen】, and【Sabotage】on closest foes and\nfoes within 2 spaces of those foes through\ntheir next actions.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), reduces damage from foe's attacks\nby 15 (excluding area-of-effect Specials), and\nreduces damage from foe's Specials by an\nadditional 15 during combat (excluding\narea-of-effect Specials), and also, when unit's\nSpecial triggers, neutralizes foe's \"reduces\ndamage by X%\" effects from non-Special\nskills (excluding area-of-effect Specials)."
   },
   {
+    "key": "MSID_H_イリアの戦斧_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia\n【Frozen】\nMSKW_凍結_短_Data_v1001b_ilia\n【Sabotage】\nMSKW_混乱_短_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_凍結_短_Data_v1001b_ilia",
+    "value": "Increases Spd difference necessary for unit to\nmake a follow-up attack by X and decreases\nSpd difference necessary for foe to make a\nfollow-up attack by X during combat (if foe's\nDef > unit's Def, X = 10 + difference between\nDef stats × 2; otherwise, X = 10)."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1001b_ilia",
+    "value": "Inflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = highest penalty on each\nstat between unit and allies within 2 spaces\nof unit. Calculates each stat penalty\nindependently."
+  },
+  {
     "key": "MSID_H_武門の妹二人の剛弓",
     "value": "$aAccelerates Special trigger (cooldown count-1).\nEffective against flying foes.\n\nIf a Rally or movement Assist skill is used by\nunit, grants【Coax】to target for 1 turn\nand grants another action to unit (once per\nturn).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, inflicts Atk/Spd/Def-7,\n【Exposure】, and【Panic】on closest foes to both\nunit and target ally or unit and targeting ally\nafter movement and foes within 2 spaces of\nthose foes through their next actions.\n\nAllies on the map with【Coax】active deal\n+7 damage during combat (excluding\narea-of-effect Specials). If Savior has not\ntriggered, those allies attack twice\nduring combat.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), grants Special cooldown charge\n+1 to unit per attack (only highest value\napplied; does not stack), and reduces damage\nfrom foe's attacks by 15 during combat\n(excluding area-of-effect Specials). If unit's\nSpd > foe's Spd or if unit is not adjacent to an\nally with an active【Coax】effect, unit attacks\ntwice during combat.\n\n【Coax】\nGrants a status that can trigger certain skill\neffects to unit.\n\n【Exposure】\nFoe's attacks deal +10 damage.\n\n【Panic】\nConverts bonuses on unit into penalties."
   },
@@ -624,12 +676,40 @@
     "value": "$aAccelerates Special trigger (cooldown count-1).\nEffective against flying foes.\n\nIf a Rally or movement Assist skill is used by\nunit, grants【Coax】to target for 1 turn\nand grants another action to unit (once per\nturn).\n\nIf a Rally or movement Assist skill is used by\nunit or targets unit, inflicts Atk/Spd/Def-7,\n【Exposure】, and【Panic】on closest foes to both\nunit and target ally or unit and targeting ally\nafter movement and foes within 2 spaces of\nthose foes through their next actions.\n\nAllies on the map with【Coax】active deal\n+7 damage during combat (excluding\narea-of-effect Specials). If Savior has not\ntriggered, those allies attack twice\nduring combat.\n\nGrants Atk/Spd/Def/Res+15 to unit, unit deals\n+25 damage (excluding area-of-effect\nSpecials), grants Special cooldown charge\n+1 to unit per attack (only highest value\napplied; does not stack), and reduces damage\nfrom foe's attacks by 15 during combat\n(excluding area-of-effect Specials). If unit's\nSpd > foe's Spd or if unit is not adjacent to an\nally with an active【Coax】effect, unit attacks\ntwice during combat."
   },
   {
+    "key": "MSID_H_武門の妹二人の剛弓_SKWINFO",
+    "value": "【Coax】\nMSKW_おねだり_Data_v1001b_ilia\n【Exposure】\nMSKW_弱点露呈_Data_v1001b_ilia\n【Panic】\nMSKW_パニック_短_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_おねだり_Data_v1001b_ilia",
+    "value": "Grants a status that can trigger certain skill\neffects to unit."
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1001b_ilia",
+    "value": "Foe's attacks deal +10 damage."
+  },
+  {
+    "key": "MSKW_パニック_短_Data_v1001b_ilia",
+    "value": "Converts bonuses on unit into penalties."
+  },
+  {
     "key": "MSID_H_うたうせいひつ",
     "value": "$aGrants another action to target ally, and if\nCanto has already been triggered by target\nally, re-enables Canto.\n\nAt start of player phase or enemy phase, grants\n【Draconic Hex】and【Preempt Pulse】to unit and\nallies within 3 spaces of unit for 1 turn.\n\nAt start of turn, grants \"unit can move 1 extra\nspace\" (that turn only; does not stack) to target\nallies within 3 spaces of unit (if support partner\nother than cavalry with a Range = 2 is on player\nteam, targets any support partner; otherwise,\ntargets ally with the highest Atk at start of battle,\nexcluding unit and cavalry allies with Range = 2;\n\"at start of battle\" excludes increases to Atk\ngranted after ally is deployed, such as Legendary\nEffects, Mythic Effects, Bonus Heroes, Great\nTalent, etc.).\n\n(Cannot target an ally with Sing or Dance. This\nskill treated as Sing or Dance.)\n\n【Draconic Hex】\nInflicts Atk/Spd/Def/Res-5 on foe during\ncombat and inflicts penalty on each of those\nstats = 5 - current penalty on each of those\nstats during combat for 1 turn (min 0;\ncalculates each stat penalty independently).\n\n【Preempt Pulse】\nGrants Special cooldown count-1 to unit\nbefore unit's first attack during combat."
   },
   {
     "key": "MSID_H_うたうせいひつ_NOSKW",
     "value": "$aGrants another action to target ally, and if\nCanto has already been triggered by target\nally, re-enables Canto.\n\nAt start of player phase or enemy phase, grants\n【Draconic Hex】and【Preempt Pulse】to unit and\nallies within 3 spaces of unit for 1 turn.\n\nAt start of turn, grants \"unit can move 1 extra\nspace\" (that turn only; does not stack) to target\nallies within 3 spaces of unit (if support partner\nother than cavalry with a Range = 2 is on player\nteam, targets any support partner; otherwise,\ntargets ally with the highest Atk at start of battle,\nexcluding unit and cavalry allies with Range = 2;\n\"at start of battle\" excludes increases to Atk\ngranted after ally is deployed, such as Legendary\nEffects, Mythic Effects, Bonus Heroes, Great\nTalent, etc.).\n\n(Cannot target an ally with Sing or Dance. This\nskill treated as Sing or Dance.)"
+  },
+  {
+    "key": "MSID_H_うたうせいひつ_SKWINFO",
+    "value": "【Draconic Hex】\nMSKW_竜呪_Data_v1001b_ilia\n【Preempt Pulse】\nMSKW_初撃の鼓動_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_竜呪_Data_v1001b_ilia",
+    "value": "Inflicts Atk/Spd/Def/Res-5 on foe during\ncombat and inflicts penalty on each of those\nstats = 5 - current penalty on each of those\nstats during combat for 1 turn (min 0;\ncalculates each stat penalty independently)."
+  },
+  {
+    "key": "MSKW_初撃の鼓動_Data_v1001b_ilia",
+    "value": "Grants Special cooldown count-1 to unit\nbefore unit's first attack during combat."
   },
   {
     "key": "MSID_H_ウィークショット",
@@ -644,12 +724,40 @@
     "value": "$aAt start of player phase or enemy phase, grants\n【Atk Liberate】,【Spd Liberate】, and\n\"neutralizes 'effective against flying' bonuses\" to\nunit and allies within 2 spaces of unit for 1 turn.\n\nGrants Atk/Spd/Def/Res+9 to unit, unit deals\n+7 damage (excluding area-of-effect Specials),\nreduces damage from foe's attacks by 7\n(excluding area-of-effect Specials), inflicts\nSpecial cooldown charge -1 on foe per attack\n(only highest value applied; does not stack),\nand grants Special cooldown count-X to unit\nbefore unit's first attack and before unit's first\nfollow-up attack during combat (X = number of\nstaff and flying allies on the map, including unit;\nmax 3). Restores 7 HP to unit after combat."
   },
   {
+    "key": "MSID_H_真・赤い竜騎士_SKWINFO",
+    "value": "【Atk Liberate】\nMSKW_攻撃の解放_Data_v1001b_ilia\n【Spd Liberate】\nMSKW_速さの解放_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001b_ilia_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001b_ilia_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001b_ilia",
+    "value": "Grants bonus to Atk during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001b_ilia",
+    "value": "Grants bonus to Spd during combat = number\nof【Bonus】effects active on unit, excluding\nstat bonuses, + 4 (max 8)."
+  },
+  {
     "key": "MSID_H_攻撃速さの領空",
     "value": "$aEnables【Canto (２)】.\n\nIf unit initiates combat or is within 3 spaces of\nan ally, grants Atk/Spd+10 to unit and unit\ndeals +X damage during combat (excluding\narea-of-effect Specials; if any space within\n2 spaces of unit or foe has a Divine Vein effect\napplied, is defensive terrain, or counts as\ndifficult or impassable terrain for units other\nthan flying, X = 12; otherwise, X = 7), and\nrestores 7 HP to unit after combat.\n\n【Canto (２)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move ２ space(s).\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
   },
   {
     "key": "MSID_H_攻撃速さの領空_NOSKW",
     "value": "$aEnables【Canto (２)】.\n\nIf unit initiates combat or is within 3 spaces of\nan ally, grants Atk/Spd+10 to unit and unit\ndeals +X damage during combat (excluding\narea-of-effect Specials; if any space within\n2 spaces of unit or foe has a Divine Vein effect\napplied, is defensive terrain, or counts as\ndifficult or impassable terrain for units other\nthan flying, X = 12; otherwise, X = 7), and\nrestores 7 HP to unit after combat."
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空_SKWINFO",
+    "value": "【Canto (２)】\nMSKW_再移動_２_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動_２_Data_v1001b_ilia",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move ２ space(s).\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
   },
   {
     "key": "MSID_H_蒼穹・鬼没",
@@ -660,6 +768,14 @@
     "value": "$aEnables【Canto (Dist. +1; Max ４)】.\n\nIf unit initiates combat or if there is an ally\nwithin 3 columns or 3 rows centered on\nunit, grants Atk/Spd+10 to unit, unit deals\n+X×4 damage (excluding area-of-effect\nSpecials), and reduces damage from foe's first\nattack by X×3 during combat (\"first attack\"\nnormally means only the first strike; for effects\nthat grant \"unit attacks twice,\" it means the first\nand second strikes; X = number of allies within\n3 rows or 3 columns centered on unit; max 3)."
   },
   {
+    "key": "MSID_H_蒼穹・鬼没_SKWINFO",
+    "value": "【Canto (Dist. +1; Max ４)】\nMSKW_再移動（マス間の距離＋１）_４_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_４_Data_v1001b_ilia",
+    "value": "After an attack, Assist skill, or structure\ndestruction, unit can move spaces = number\nof spaces from start position to end position\nof unit before the above, +1. (Max ４.)\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)"
+  },
+  {
     "key": "MSID_H_速守十牽制・謀策",
     "value": "$aAt start of player phase or enemy phase, if any\nfoes within 3 rows or 3 columns centered on\nunit have Res < unit's Res+5, inflicts【Ploy】\nand【Exposure】on those foes through their\nnext actions.\n\nInflicts Spd/Def-4 on foes within 3 rows or 3\ncolumns centered on unit, and those foes suffer\nguaranteed follow-up attacks during combat.\n\n【Ploy】\nNeutralizes【Bonus Doubler】,【Treachery】,\nand【Grand Strategy】effects active on unit\nduring combat through unit's next action.\n\n【Exposure】\nFoe's attacks deal +10 damage.\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Treachery】\nUnit deals additional damage = total bonuses\non unit for 1 turn.\n\n【Grand Strategy】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current penalty on each of unit's\nstats × 2 for 1 turn. (Example: if unit has -7\npenalty to Atk, grants Atk+14, for a net bonus\nof Atk+7.) Calculates each stat bonus\nindependently.\n\nUnit's negative effects that last \"through\nunit's next action\" will remain in effect until\nthis status (Grand Strategy) is neutralized."
   },
@@ -668,12 +784,48 @@
     "value": "$aAt start of player phase or enemy phase, if any\nfoes within 3 rows or 3 columns centered on\nunit have Res < unit's Res+5, inflicts【Ploy】\nand【Exposure】on those foes through their\nnext actions.\n\nInflicts Spd/Def-4 on foes within 3 rows or 3\ncolumns centered on unit, and those foes suffer\nguaranteed follow-up attacks during combat."
   },
   {
+    "key": "MSID_H_速守十牽制・謀策_SKWINFO",
+    "value": "【Ploy】\nMSKW_謀策_Data_v1001b_ilia\n【Exposure】\nMSKW_弱点露呈_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1001b_ilia_SKWINFO",
+    "value": "【Bonus Doubler】\nMSKW_強化増幅_Data_v1001b_ilia\n【Treachery】\nMSKW_強化ダメージ＋_Data_v1001b_ilia\n【Grand Strategy】\nMSKW_神軍師の策_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1001b_ilia",
+    "value": "Neutralizes【Bonus Doubler】,【Treachery】,\nand【Grand Strategy】effects active on unit\nduring combat through unit's next action."
+  },
+  {
+    "key": "MSKW_強化増幅_Data_v1001b_ilia",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently."
+  },
+  {
+    "key": "MSKW_強化ダメージ＋_Data_v1001b_ilia",
+    "value": "Unit deals additional damage = total bonuses\non unit for 1 turn."
+  },
+  {
+    "key": "MSKW_神軍師の策_Data_v1001b_ilia",
+    "value": "Grants bonus to Atk/Spd/Def/Res during\ncombat = current penalty on each of unit's\nstats × 2 for 1 turn. (Example: if unit has -7\npenalty to Atk, grants Atk+14, for a net bonus\nof Atk+7.) Calculates each stat bonus\nindependently.\n\nUnit's negative effects that last \"through\nunit's next action\" will remain in effect until\nthis status (Grand Strategy) is neutralized."
+  },
+  {
     "key": "MSID_H_双界ヒルダ",
     "value": "$aGrants【Resonance: Blades】to unit and allies\nfrom the same titles as unit.\n\nInflicts【Frozen】and【Share Spoils+】on closest\nfoes and any foe within 2 spaces of those foes\nthrough their next actions.\n\n【Resonance: Blades】\nGrants Atk/Spd+4 during combat for 1 turn.\n\n【Frozen】\nIncreases Spd difference necessary for unit to\nmake a follow-up attack by X and decreases\nSpd difference necessary for foe to make a\nfollow-up attack by X during combat (if foe's\nDef > unit's Def, X = 10 + difference between\nDef stats × 2; otherwise, X = 10).\n\n【Share Spoils+】\nInflicts Atk/Spd/Def/Res-5 on unit during\ncombat and neutralizes \"reduces damage\nby X%\" effects from unit's non-Special skills\n(excluding area-of-effect Specials).\n\nOnce per turn for the entire map, if foe\ninitiates combat and if unit is defeated in\ncombat, grants another action to that foe\nafter combat (this effect has priority over\nother similar effects aside from Share Spoils;\nif this status and Share Spoils are both active\nat the same time, they are both treated as\nhaving been triggered; other similar effects\naside from Share Spoils are treated as not\nhaving triggered)."
   },
   {
     "key": "MSID_H_双界ヒルダ_NOSKW",
     "value": "$aGrants【Resonance: Blades】to unit and allies\nfrom the same titles as unit.\n\nInflicts【Frozen】and【Share Spoils+】on closest\nfoes and any foe within 2 spaces of those foes\nthrough their next actions."
+  },
+  {
+    "key": "MSID_H_双界ヒルダ_SKWINFO",
+    "value": "【Resonance: Blades】\nMSKW_双界効果・刃_Data_v1001b_ilia\n【Frozen】\nMSKW_凍結_短_Data_v1001b_ilia\n【Share Spoils+】\nMSKW_戦果移譲・広域_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1001b_ilia",
+    "value": "Grants Atk/Spd+4 during combat for 1 turn."
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1001b_ilia",
+    "value": "Inflicts Atk/Spd/Def/Res-5 on unit during\ncombat and neutralizes \"reduces damage\nby X%\" effects from unit's non-Special skills\n(excluding area-of-effect Specials).\n\nOnce per turn for the entire map, if foe\ninitiates combat and if unit is defeated in\ncombat, grants another action to that foe\nafter combat (this effect has priority over\nother similar effects aside from Share Spoils;\nif this status and Share Spoils are both active\nat the same time, they are both treated as\nhaving been triggered; other similar effects\naside from Share Spoils are treated as not\nhaving triggered)."
   },
   {
     "key": "MID_CHAPTER_TITLE_CX119",
